@@ -1,0 +1,122 @@
+
+> fire-emblem-adventures@1.3.1 test:e2e
+> playwright test tests/e2e/shop-equip-clarity.spec.ts --workers=1 --grep native purchase choice
+
+[WebServer] (node:92212) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 3 tests using 1 worker
+
+(node:92217) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+SHOP_DIAG started 1795909159796
+SHOP_DIAG goto 1795909159803
+SHOP_DIAG resume start 1795909161800
+SHOP_DIAG prepared 1795909166492
+SHOP_DIAG offer Fortify 1795909166492
+SHOP_DIAG activate Fortify 1795909166678
+SHOP_DIAG activated Fortify 1795909167099
+SHOP_DIAG activate Manage equipment 1795909168143
+SHOP_DIAG activated Manage equipment 1795909168554
+SHOP_DIAG activate Prev 1795909168555
+SHOP_DIAG activated Prev 1795909168951
+SHOP_DIAG activate Manage equipment 1795909169756
+SHOP_DIAG activated Manage equipment 1795909170143
+SHOP_DIAG activate Forge 1795909170143
+SHOP_DIAG activated Forge 1795909170503
+SHOP_DIAG reload 1795909170676
+SHOP_DIAG resume start 1795909172845
+SHOP_DIAG resumed 1795909177091
+SHOP_DIAG activate More weapons 1795909177462
+SHOP_DIAG activated More weapons 1795909177846
+SHOP_DIAG activate More weapons 1795909178024
+SHOP_DIAG activated More weapons 1795909178392
+SHOP_DIAG activate Mend 1795909178551
+SHOP_DIAG activated Mend 1795909178922
+SHOP_DIAG activate Cancel 1795909179130
+SHOP_DIAG activated Cancel 1795909179503
+SHOP_DIAG activate Mend 1795909179858
+SHOP_DIAG activated Mend 1795909180193
+SHOP_DIAG activate Replace 1795909180193
+SHOP_DIAG activated Replace 1795909180596
+SHOP_DIAG activate Continue 1795909180798
+SHOP_DIAG activated Continue 1795909181166
+SHOP_DIAG activate Deploy → 1795909181166
+SHOP_DIAG activated Deploy → 1795909181871
+  ✓  1 tests/e2e/shop-equip-clarity.spec.ts:29:3 › shop equip 1280 › native purchase choice, owned equip, forge and replacement persist into deployment (22.6s)
+SHOP_DIAG started 1795909182442
+SHOP_DIAG goto 1795909182449
+SHOP_DIAG resume start 1795909184161
+SHOP_DIAG prepared 1795909188348
+SHOP_DIAG offer Fortify 1795909188349
+SHOP_DIAG activate Fortify 1795909188505
+SHOP_DIAG activated Fortify 1795909188903
+SHOP_DIAG activate Manage equipment 1795909189823
+SHOP_DIAG activated Manage equipment 1795909190184
+SHOP_DIAG activate Prev 1795909190184
+SHOP_DIAG activated Prev 1795909190569
+SHOP_DIAG activate Equip 1795909190744
+SHOP_DIAG activated Equip 1795909191121
+SHOP_DIAG activate Manage equipment 1795909191274
+SHOP_DIAG activated Manage equipment 1795909191605
+SHOP_DIAG activate Forge 1795909191605
+SHOP_DIAG activated Forge 1795909191980
+SHOP_DIAG reload 1795909192136
+SHOP_DIAG resume start 1795909194047
+SHOP_DIAG resumed 1795909197897
+SHOP_DIAG activate More weapons 1795909198207
+SHOP_DIAG activated More weapons 1795909198562
+SHOP_DIAG activate More weapons 1795909198715
+SHOP_DIAG activated More weapons 1795909199041
+SHOP_DIAG activate Mend 1795909199199
+SHOP_DIAG activated Mend 1795909199529
+SHOP_DIAG activate Cancel 1795909199707
+SHOP_DIAG activated Cancel 1795909200070
+SHOP_DIAG activate Mend 1795909200373
+SHOP_DIAG activated Mend 1795909200704
+SHOP_DIAG activate Replace 1795909200704
+SHOP_DIAG activated Replace 1795909201093
+SHOP_DIAG activate Continue 1795909201273
+SHOP_DIAG activated Continue 1795909201639
+SHOP_DIAG activate Deploy → 1795909201639
+SHOP_DIAG activated Deploy → 1795909202267
+  ✓  2 tests/e2e/shop-equip-clarity.spec.ts:29:3 › shop equip 667 › native purchase choice, owned equip, forge and replacement persist into deployment (20.4s)
+SHOP_DIAG started 1795909202833
+SHOP_DIAG goto 1795909202841
+SHOP_DIAG resume start 1795909204644
+SHOP_DIAG prepared 1795909208810
+SHOP_DIAG offer Fortify 1795909208811
+SHOP_DIAG activate Fortify 1795909208984
+SHOP_DIAG activated Fortify 1795909209408
+SHOP_DIAG activate Manage equipment 1795909210365
+SHOP_DIAG activated Manage equipment 1795909210737
+SHOP_DIAG activate Prev 1795909210737
+SHOP_DIAG activated Prev 1795909211116
+SHOP_DIAG activate Equip 1795909211297
+SHOP_DIAG activated Equip 1795909211664
+SHOP_DIAG activate Manage equipment 1795909211820
+SHOP_DIAG activated Manage equipment 1795909212171
+SHOP_DIAG activate Forge 1795909212171
+SHOP_DIAG activated Forge 1795909212543
+SHOP_DIAG reload 1795909212693
+SHOP_DIAG resume start 1795909214638
+SHOP_DIAG resumed 1795909218381
+SHOP_DIAG activate More weapons 1795909218683
+SHOP_DIAG activated More weapons 1795909219024
+SHOP_DIAG activate More weapons 1795909219177
+SHOP_DIAG activated More weapons 1795909219499
+SHOP_DIAG activate Mend 1795909219646
+SHOP_DIAG activated Mend 1795909219985
+SHOP_DIAG activate Cancel 1795909220163
+SHOP_DIAG activated Cancel 1795909220529
+SHOP_DIAG activate Mend 1795909220830
+SHOP_DIAG activated Mend 1795909221163
+SHOP_DIAG activate Replace 1795909221163
+SHOP_DIAG activated Replace 1795909221545
+SHOP_DIAG activate Continue 1795909221725
+SHOP_DIAG activated Continue 1795909222090
+SHOP_DIAG activate Deploy → 1795909222090
+SHOP_DIAG activated Deploy → 1795909222700
+  ✓  3 tests/e2e/shop-equip-clarity.spec.ts:29:3 › shop equip 844 › native purchase choice, owned equip, forge and replacement persist into deployment (20.4s)
+
+  3 passed (1.1m)

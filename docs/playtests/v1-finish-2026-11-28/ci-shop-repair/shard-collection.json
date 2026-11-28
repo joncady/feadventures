@@ -1,0 +1,60 @@
+{
+  "total": 184,
+  "unique": 184,
+  "counts": [
+    49,
+    43,
+    46,
+    46
+  ],
+  "shopCases": [
+    {
+      "shard": 3,
+      "id": "63a054b4763c512f7715-7a9fee92a4fc1dba9826:",
+      "title": "shop-equip-clarity.spec.ts > Escape dismisses the owned shop modal but passes through while Campaign is paused by developer overlay",
+      "file": "shop-equip-clarity.spec.ts"
+    },
+    {
+      "shard": 3,
+      "id": "63a054b4763c512f7715-177a6c5d2fad0ab3bb6f:",
+      "title": "shop-equip-clarity.spec.ts > shop equip 1280 > native purchase choice, owned equip and forge persist through reload",
+      "file": "shop-equip-clarity.spec.ts"
+    },
+    {
+      "shard": 3,
+      "id": "63a054b4763c512f7715-383a729e2458c29a9595:",
+      "title": "shop-equip-clarity.spec.ts > shop equip 1280 > full inventory cancel and replacement preserve the equipped item through deployment",
+      "file": "shop-equip-clarity.spec.ts"
+    },
+    {
+      "shard": 3,
+      "id": "63a054b4763c512f7715-50865569663a6124f706:",
+      "title": "shop-equip-clarity.spec.ts > shop equip 667 > native purchase choice, owned equip and forge persist through reload",
+      "file": "shop-equip-clarity.spec.ts"
+    },
+    {
+      "shard": 3,
+      "id": "63a054b4763c512f7715-f4d2390f28900ddee640:",
+      "title": "shop-equip-clarity.spec.ts > shop equip 667 > full inventory cancel and replacement preserve the equipped item through deployment",
+      "file": "shop-equip-clarity.spec.ts"
+    },
+    {
+      "shard": 3,
+      "id": "63a054b4763c512f7715-e18711b39f3e16d9db0b:",
+      "title": "shop-equip-clarity.spec.ts > shop equip 844 > native purchase choice, owned equip and forge persist through reload",
+      "file": "shop-equip-clarity.spec.ts"
+    },
+    {
+      "shard": 3,
+      "id": "63a054b4763c512f7715-ed6c397321286c91765f:",
+      "title": "shop-equip-clarity.spec.ts > shop equip 844 > full inventory cancel and replacement preserve the equipped item through deployment",
+      "file": "shop-equip-clarity.spec.ts"
+    },
+    {
+      "shard": 3,
+      "id": "63a054b4763c512f7715-feceb0bf8bb296a17ec3:",
+      "title": "shop-equip-clarity.spec.ts > immediate equip choice > Equip now checkpoints immediately and MAX items remain freely equippable with no gold",
+      "file": "shop-equip-clarity.spec.ts"
+    }
+  ]
+}

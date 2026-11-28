@@ -1,0 +1,958 @@
+{
+  "CI": true,
+  "workersPerRunner": 1,
+  "total": 184,
+  "unique": 184,
+  "missing": 0,
+  "duplicates": 0,
+  "shards": [
+    {
+      "shard": 1,
+      "testCount": 49,
+      "shopCount": 0,
+      "specs": [
+        {
+          "id": "fb6226869d233dbcf80d-4a8f8eb2ce04432625ea",
+          "file": "allied-units.spec.ts",
+          "title": "allied soldiers attract mage fire, take resistance damage and ignore friendly projectiles"
+        },
+        {
+          "id": "fb6226869d233dbcf80d-eaa45e91dd5be58e9bf7",
+          "file": "allied-units.spec.ts",
+          "title": "allies fight enemies, do not count toward waves and their death does not end the run"
+        },
+        {
+          "id": "1b40241f82150e7b533e-7404fd54d5d1d7fca874",
+          "file": "animations.spec.ts",
+          "title": "legacy hero has exact directional frames and melee action is not overwritten by idle"
+        },
+        {
+          "id": "ca067b79780d33b86c22-08e364e6c032662acc6b",
+          "file": "async-readiness.spec.ts",
+          "title": "async game readiness polls resolved false values until readiness is true"
+        },
+        {
+          "id": "4145cd118f7d01513cbf-1d0281aeefeeabfaa242",
+          "file": "audio-settings.spec.ts",
+          "title": "audio categories are independent, recorded voices load, and device speech is removed"
+        },
+        {
+          "id": "4145cd118f7d01513cbf-5d2f16af4a9f2af6be08",
+          "file": "audio-settings.spec.ts",
+          "title": "down diagonal movement selects the correct verified sprite rows"
+        },
+        {
+          "id": "4145cd118f7d01513cbf-59de88374292c9aad826",
+          "file": "audio-settings.spec.ts",
+          "title": "melee attacks route sword, axe and lance to distinct loaded effects"
+        },
+        {
+          "id": "4145cd118f7d01513cbf-482859b099b41cfb0443",
+          "file": "audio-settings.spec.ts",
+          "title": "dialogue advance uses the effects volume and stops immediately when effects are muted"
+        },
+        {
+          "id": "3f3c0302a155d4293533-fd4af223bd3abb7b073a",
+          "file": "authored-map-runtime.spec.ts",
+          "title": "authored chapter 1 actual geometry, deployment and hidden spawns"
+        },
+        {
+          "id": "3f3c0302a155d4293533-9e845e73367821e549b1",
+          "file": "authored-map-runtime.spec.ts",
+          "title": "authored chapter 2 actual geometry, deployment and hidden spawns"
+        },
+        {
+          "id": "3f3c0302a155d4293533-63f745d32dc001f21155",
+          "file": "authored-map-runtime.spec.ts",
+          "title": "authored chapter 3 actual geometry, deployment and hidden spawns"
+        },
+        {
+          "id": "3f3c0302a155d4293533-9a6d66c02ae346143be4",
+          "file": "authored-map-runtime.spec.ts",
+          "title": "authored chapter 4 actual geometry, deployment and hidden spawns"
+        },
+        {
+          "id": "3f3c0302a155d4293533-c599a7b39c2fcba86a46",
+          "file": "authored-map-runtime.spec.ts",
+          "title": "authored chapter 5 actual geometry, deployment and hidden spawns"
+        },
+        {
+          "id": "3f3c0302a155d4293533-76fe447f1850118720cb",
+          "file": "authored-map-runtime.spec.ts",
+          "title": "authored chapter 6 actual geometry, deployment and hidden spawns"
+        },
+        {
+          "id": "3f3c0302a155d4293533-3a4ead04a6b0588a7916",
+          "file": "authored-map-runtime.spec.ts",
+          "title": "authored chapter 7 actual geometry, deployment and hidden spawns"
+        },
+        {
+          "id": "3f3c0302a155d4293533-5dad502c48268f1090e8",
+          "file": "authored-map-runtime.spec.ts",
+          "title": "authored chapter 8 actual geometry, deployment and hidden spawns"
+        },
+        {
+          "id": "3f3c0302a155d4293533-d3e17a178df6f1ecdfcd",
+          "file": "authored-map-runtime.spec.ts",
+          "title": "authored chapter 9 actual geometry, deployment and hidden spawns"
+        },
+        {
+          "id": "3f3c0302a155d4293533-84999a36ecef4d8045d6",
+          "file": "authored-map-runtime.spec.ts",
+          "title": "authored chapter 10 actual geometry, deployment and hidden spawns"
+        },
+        {
+          "id": "3f3c0302a155d4293533-95055ab3c320cad3b7a2",
+          "file": "authored-map-runtime.spec.ts",
+          "title": "authored chapter2 rejects terrain deployment"
+        },
+        {
+          "id": "3f3c0302a155d4293533-7c270c92b5720ca97dd8",
+          "file": "authored-map-runtime.spec.ts",
+          "title": "authored chapter4 rejects terrain deployment"
+        },
+        {
+          "id": "3f3c0302a155d4293533-5ccee8ae946aa5e79218",
+          "file": "authored-map-runtime.spec.ts",
+          "title": "authored chapter6 rejects terrain deployment"
+        },
+        {
+          "id": "3f3c0302a155d4293533-be6b46b3d3f4844dd0ca",
+          "file": "authored-map-runtime.spec.ts",
+          "title": "authored castle barricades preserve ground flight projectile and breach rules"
+        },
+        {
+          "id": "acc8ad95f02db799b948-b9593c7cfa467dbb716f",
+          "file": "black-keep.spec.ts",
+          "title": "chunk-built Black Keep deploys and ground hero crosses both doors toward boss"
+        },
+        {
+          "id": "0427ba903928b8d9b0da-83419ce6eb20ce35cfed",
+          "file": "campaign-dialogue.spec.ts",
+          "title": "dialogue emphasizes the speaker and advances to preparations through keyboard and pointer"
+        },
+        {
+          "id": "62ff114f687bdb6059e0-227f4e739d256f9cf5d8",
+          "file": "campaign-save.spec.ts",
+          "title": "reload resumes prep checkpoint and developer jumps preserve it"
+        },
+        {
+          "id": "62ff114f687bdb6059e0-90e6c75830c8564ed8e7",
+          "file": "campaign-save.spec.ts",
+          "title": "developer overlay pauses live battle and preserves a preexisting pause"
+        },
+        {
+          "id": "62ff114f687bdb6059e0-58119cecb6228deda49e",
+          "file": "campaign-save.spec.ts",
+          "title": "disabled browser storage does not prevent a fresh campaign"
+        },
+        {
+          "id": "ba824951ebd2097fff00-d8a6527aa3baebf224ee",
+          "file": "campaign.spec.ts",
+          "title": "four-mission campaign carries party progress and equipment through shop and victory"
+        },
+        {
+          "id": "ba824951ebd2097fff00-2355835b623cd775f807",
+          "file": "campaign.spec.ts",
+          "title": "traveling party cannot shove the controlled hero while attacking and wave progression does not require archer cleanup"
+        },
+        {
+          "id": "ba824951ebd2097fff00-5c83af3edb7bdd8a798a",
+          "file": "campaign.spec.ts",
+          "title": "an objective victory reached inside Arena update shuts down cleanly before publishing the old camera"
+        },
+        {
+          "id": "ba824951ebd2097fff00-94c3c04dda1751e9f309",
+          "file": "campaign.spec.ts",
+          "title": "campaign defeat restores pre-mission HP equipment XP and exact treasury without duplicating pickups"
+        },
+        {
+          "id": "ba824951ebd2097fff00-4b9cdc845a1d74911d36",
+          "file": "campaign.spec.ts",
+          "title": "staff support ignores hostile retaliation and party companions share controlled hit grace"
+        },
+        {
+          "id": "ba824951ebd2097fff00-11e91b2be0e746c4c05b",
+          "file": "campaign.spec.ts",
+          "title": "posted archers can shoot outside their movement AOE without chasing beyond it"
+        },
+        {
+          "id": "e67bd7e5a983f8cd137e-da4c1d5e8be610896bf5",
+          "file": "character-death-voice.spec.ts",
+          "title": "controlled and companion deaths emit once, queue recorded voices without overlap, and survive the final defeat"
+        },
+        {
+          "id": "e67bd7e5a983f8cd137e-cc07175869b88bbdbee5",
+          "file": "character-death-voice.spec.ts",
+          "title": "death voices obey enabled, volume and master mute settings and clear queued voices on mute"
+        },
+        {
+          "id": "e67bd7e5a983f8cd137e-fc775a8234a894fe400d",
+          "file": "character-death-voice.spec.ts",
+          "title": "a real final controlled death plays through defeat and retry cancels the previous run voice"
+        },
+        {
+          "id": "6b51ea54a95aff327696-82ad6e0c79648fbe12ed",
+          "file": "combat.spec.ts",
+          "title": "waits for audio assets, toggles mute, and restores ranged and hit audio"
+        },
+        {
+          "id": "61a992e4ecbe9c6dd25c-c588b5d0b06b76b4003a",
+          "file": "companion-carried-stats.spec.ts",
+          "title": "deployment companions retain saved growth and equipped physical or magical power before any kill or switch"
+        },
+        {
+          "id": "1e8c2059b66889da2610-d029d92ac81c760f441a",
+          "file": "companion-facing-range.spec.ts",
+          "title": "rightward tome action cannot mirror later healer leftward walking, idle or control transfers"
+        },
+        {
+          "id": "1e8c2059b66889da2610-a44f48cceb7c007df7fe",
+          "file": "companion-facing-range.spec.ts",
+          "title": "Nosferatu approaches targets beyond220px and begins an attack once inside its actual range"
+        },
+        {
+          "id": "09b2dda116d4bd3b8db0-6649df983273806c8db0",
+          "file": "control-preferences.spec.ts",
+          "title": "native remapping rejects conflicts, persists, and controls real combat without firing during capture"
+        },
+        {
+          "id": "09b2dda116d4bd3b8db0-437cd19d0659eaa4535f",
+          "file": "control-preferences.spec.ts",
+          "title": "dialogue input respects the shared controls capture guard"
+        },
+        {
+          "id": "3582fd537fb18fab98a9-6239468b3a808a145d1d",
+          "file": "deployment-spacing.spec.ts",
+          "title": "deployment panels leave all four courtyards clear at 809px"
+        },
+        {
+          "id": "3582fd537fb18fab98a9-d1e161b7dda8aa7c0d49",
+          "file": "deployment-spacing.spec.ts",
+          "title": "deployment panels leave all four courtyards clear at 1440px"
+        },
+        {
+          "id": "a6f71398ea3eb0e708a2-38c2187ce74c14ba4710",
+          "file": "enemy-animation-audit.spec.ts",
+          "title": "every enemy walks without mirrored diagonals and holds correctly oriented actions"
+        },
+        {
+          "id": "fb454e7a42915af58408-ff861bda114aa3c2bd1b",
+          "file": "enemy-behavior.spec.ts",
+          "title": "melee has a dodgeable windup and a cooldown between hits"
+        },
+        {
+          "id": "fb454e7a42915af58408-aa7d624e1650930d4ec1",
+          "file": "enemy-behavior.spec.ts",
+          "title": "melee navigates around the building and reaches attack range"
+        },
+        {
+          "id": "fb454e7a42915af58408-a9add195564452c4a069",
+          "file": "enemy-behavior.spec.ts",
+          "title": "archer moves around cover before shooting"
+        },
+        {
+          "id": "fb454e7a42915af58408-72499451fcc5e18d13eb",
+          "file": "enemy-behavior.spec.ts",
+          "title": "an enemy embedded in the upper terrain edge recovers and can be hit by Fire"
+        }
+      ]
+    },
+    {
+      "shard": 2,
+      "testCount": 43,
+      "shopCount": 0,
+      "specs": [
+        {
+          "id": "8a8206b0841084484237-f13819d3a5e236d7cfc6",
+          "file": "first-time-controls.spec.ts",
+          "title": "first battle stays frozen, Skip begins once and persists across reload"
+        },
+        {
+          "id": "8a8206b0841084484237-722374600aa11aec9f3e",
+          "file": "first-time-controls.spec.ts",
+          "title": "finishing the solo guide remembers completion"
+        },
+        {
+          "id": "8a8206b0841084484237-e8e8143514d0adf064a4",
+          "file": "first-time-controls.spec.ts",
+          "title": "replaying from settings preserves manual pause and saved acknowledgement"
+        },
+        {
+          "id": "8a8206b0841084484237-b33c6595bcd07955b65c",
+          "file": "first-time-controls.spec.ts",
+          "title": "all highlighted controls remain outside the card at 667px"
+        },
+        {
+          "id": "8a8206b0841084484237-e32c1e1355e7e80d08aa",
+          "file": "first-time-controls.spec.ts",
+          "title": "all highlighted controls remain outside the card at 844px"
+        },
+        {
+          "id": "8a8206b0841084484237-8202bc302bde6831a621",
+          "file": "first-time-controls.spec.ts",
+          "title": "all highlighted controls remain outside the card at 932px"
+        },
+        {
+          "id": "8a8206b0841084484237-b508eac0619d9748aeb5",
+          "file": "first-time-controls.spec.ts",
+          "title": "portrait gate preserves the guide step and owns keyboard focus"
+        },
+        {
+          "id": "8a8206b0841084484237-99fb3e4d287db5014050",
+          "file": "first-time-controls.spec.ts",
+          "title": "native touch targets and highlights fit the landscape canvas"
+        },
+        {
+          "id": "8b1bb1493a64c9fc3ab6-e91defa0b2883949a072",
+          "file": "game.spec.ts",
+          "title": "loads assets, starts a wave, pauses, dies and restarts cleanly"
+        },
+        {
+          "id": "3ad225d5494821ab5b09-96b0c5916b164c23f9c8",
+          "file": "gold-feedback.spec.ts",
+          "title": "gold clusters near the hero, expires on battle time and uses sourced icons"
+        },
+        {
+          "id": "96ab68a9fbc7c6d48d8a-7256cc8f9a55d9fc555c",
+          "file": "guard-effectiveness.spec.ts",
+          "title": "native guard prevents attacks, slows movement, protects front physical hits and resets"
+        },
+        {
+          "id": "96ab68a9fbc7c6d48d8a-af060e2d38a713100b2c",
+          "file": "guard-effectiveness.spec.ts",
+          "title": "Wind projectile retains weapon effectiveness after switching and ally resolver shares rules"
+        },
+        {
+          "id": "385a4d5d0164b9b8e939-78561e123efbb0980026",
+          "file": "header-accessibility.spec.ts",
+          "title": "independent mobile header matrix and fullscreen restoration"
+        },
+        {
+          "id": "385a4d5d0164b9b8e939-527ba713c1c6ecea7be4",
+          "file": "header-accessibility.spec.ts",
+          "title": "retry recovers real critical failure chrom-animated.png"
+        },
+        {
+          "id": "385a4d5d0164b9b8e939-f35617435a42b7dca169",
+          "file": "header-accessibility.spec.ts",
+          "title": "retry recovers real critical failure ui-parchment.png"
+        },
+        {
+          "id": "385a4d5d0164b9b8e939-6cc57415bb17c22dafad",
+          "file": "header-accessibility.spec.ts",
+          "title": "story and results never advance while controls capture is open"
+        },
+        {
+          "id": "385a4d5d0164b9b8e939-de53cd1cdbd0dc89390f",
+          "file": "header-accessibility.spec.ts",
+          "title": "all twelve mappings and reset, real movement and global pause, reduced motion and capture safety"
+        },
+        {
+          "id": "a14e5cb859f863b789cf-232761c714db9145bf61",
+          "file": "healer-feedback.spec.ts",
+          "title": "native staff attack distinguishes full health and distance, and highlights exactly the healed ally"
+        },
+        {
+          "id": "a14e5cb859f863b789cf-6df99404cc83cd76b0b8",
+          "file": "healer-feedback.spec.ts",
+          "title": "native equipment and hero switching keep party ability icons current; staff still heals its caster"
+        },
+        {
+          "id": "a14e5cb859f863b789cf-bcdb4f005c90c621636d",
+          "file": "healer-feedback.spec.ts",
+          "title": "Shift chooses self while normal Space heals allies, and full HP self never consumes a cast"
+        },
+        {
+          "id": "6e1fe123967021557ee5-c18826fed785ae388b30",
+          "file": "health-pickups.spec.ts",
+          "title": "gold does not consume health drop slots, three health items cap drops and restart clears both"
+        },
+        {
+          "id": "6f902654e8738db9a5c0-9af79dd4e2dc6e87e2df",
+          "file": "hud-compact.spec.ts",
+          "title": "combat information is compact by default and I reveals equipment without changing F controls"
+        },
+        {
+          "id": "c5942faf7cdf81374d67-37bcb6104fa4cdd4a426",
+          "file": "light-feedback.spec.ts",
+          "title": "health recovery and evade use local symbols and expired notices remain hidden"
+        },
+        {
+          "id": "36766ac5a1fa353ffbed-0bb0eca74fa55ffc467a",
+          "file": "mission-results.spec.ts",
+          "title": "village waits for Gangrel, then freezes into results and waits before advancing"
+        },
+        {
+          "id": "36766ac5a1fa353ffbed-d8124e642c4ae79d2bd2",
+          "file": "mission-results.spec.ts",
+          "title": "road does not complete until exit reached; commander arrival preserves earlier attackers"
+        },
+        {
+          "id": "36766ac5a1fa353ffbed-5de7152cf21e2d99df54",
+          "file": "mission-results.spec.ts",
+          "title": "pending victory checkpoint resumes results with no duplicate rewards"
+        },
+        {
+          "id": "36766ac5a1fa353ffbed-2cf2e9c7aaafacc633e7",
+          "file": "mission-results.spec.ts",
+          "title": "objective countdown pauses with combat and defeat-all cannot finish with scheduled or living foes"
+        },
+        {
+          "id": "36766ac5a1fa353ffbed-dac84dc12eeaa0ef85ad",
+          "file": "mission-results.spec.ts",
+          "title": "battle Space held through victory cannot dismiss results until released and pressed again"
+        },
+        {
+          "id": "36766ac5a1fa353ffbed-0196504df4cebb5181ce",
+          "file": "mission-results.spec.ts",
+          "title": "commander waits for a free hostile slot and does not erase the previous wave"
+        },
+        {
+          "id": "00fe0390670e84c20b0a-81e850647b601acaa59f",
+          "file": "mobile-landscape.spec.ts",
+          "title": "portrait touch device gates menu and restores it after rotation; narrow desktop stays usable"
+        },
+        {
+          "id": "00fe0390670e84c20b0a-bd766a59466b1d4838ad",
+          "file": "mobile-landscape.spec.ts",
+          "title": "rotation clears held sticks, resumes running battle and preserves manual pause"
+        },
+        {
+          "id": "00fe0390670e84c20b0a-5e7f6ca73b40b04cfb70",
+          "file": "mobile-landscape.spec.ts",
+          "title": "orientation lock is fullscreen-only and rejected locks retain portrait guidance"
+        },
+        {
+          "id": "40f27f7c8cde4c52e952-aee480ff3a180e9b8689",
+          "file": "mouse-aim.spec.ts",
+          "title": "scaled mouse aim is independent of movement, locks windup and resets on menu"
+        },
+        {
+          "id": "b3d373c26ba42493d6c1-db844c98edecc2a03ed8",
+          "file": "native-interface.spec.ts",
+          "title": "native HUD controls work, music defaults on and Begin battle plays the selected archive cue"
+        },
+        {
+          "id": "7f8c067cae65fd28b531-47122ccb425b6c0de7f3",
+          "file": "navigation-load.spec.ts",
+          "title": "stage 1 capped pursuit remains legal and reports navigation cost"
+        },
+        {
+          "id": "7f8c067cae65fd28b531-7e08537a03f225b19dc3",
+          "file": "navigation-load.spec.ts",
+          "title": "stage 2 capped pursuit remains legal and reports navigation cost"
+        },
+        {
+          "id": "7f8c067cae65fd28b531-5b99d81e670a501bae39",
+          "file": "navigation-load.spec.ts",
+          "title": "stage 3 capped pursuit remains legal and reports navigation cost"
+        },
+        {
+          "id": "7f8c067cae65fd28b531-3232e510746573c0f525",
+          "file": "navigation-load.spec.ts",
+          "title": "stage 4 capped pursuit remains legal and reports navigation cost"
+        },
+        {
+          "id": "7f8c067cae65fd28b531-2f59bb0def4c5683d15c",
+          "file": "navigation-load.spec.ts",
+          "title": "Black Keep capped crowd crosses both doorways toward a living target"
+        },
+        {
+          "id": "0b41cd0c5492611efd86-9a8dd06811bbc5f1fceb",
+          "file": "party-selection.spec.ts",
+          "title": "native party picker selects three companions, keeps soldiers and routes bow/magic/flying combat"
+        },
+        {
+          "id": "0b41cd0c5492611efd86-320b01c7334fdce575b2",
+          "file": "party-selection.spec.ts",
+          "title": "selection acknowledges character and menu/stage music switch without duplicate loops"
+        },
+        {
+          "id": "9b61b5792cd04b93144e-dfb1f0aa8f8e3f0b1848",
+          "file": "pause-controls.spec.ts",
+          "title": "native pause menu contains controls, blocks world actions and safely returns from audio"
+        },
+        {
+          "id": "ca1ec0cc01446a7418d2-c6b4915e61e7a2de99fe",
+          "file": "pegasus.spec.ts",
+          "title": "Sumia flies across terrain, keeps world bounds and uses lance combat with bow weakness"
+        }
+      ]
+    },
+    {
+      "shard": 3,
+      "testCount": 46,
+      "shopCount": 8,
+      "specs": [
+        {
+          "id": "089003c54cf711b1401c-d097da752496cc145938",
+          "file": "phased-party.spec.ts",
+          "title": "phased party retains companions on Back and requires deliberate solo story confirmation"
+        },
+        {
+          "id": "08766a9fbffc25df2662-52d377259e15e8af5608",
+          "file": "phone-fullscreen.spec.ts",
+          "title": "phone viewport fullscreen contains the entire canvas through orientation and browser chrome changes"
+        },
+        {
+          "id": "8bf6fa04856d892ef145-dc842e45288d9e77e4e3",
+          "file": "player-weapons.spec.ts",
+          "title": "Virion fires past the close dead zone, hits enemies, and cleans up on restart"
+        },
+        {
+          "id": "8bf6fa04856d892ef145-b0a679751bde8d99f105",
+          "file": "player-weapons.spec.ts",
+          "title": "triangle applies in both directions and Frederick has longer lance reach"
+        },
+        {
+          "id": "9d90111ba2548557daba-dce6c770317320e776ff",
+          "file": "progression-orders.spec.ts",
+          "title": "kills award shared XP, level growth affects damage/HP and restart resets native HUD"
+        },
+        {
+          "id": "9d90111ba2548557daba-48115906792864cb944c",
+          "file": "progression-orders.spec.ts",
+          "title": "Q toggles defend/attack; defend follows player and ignores distant enemies"
+        },
+        {
+          "id": "4461ec18832b2cc22a66-f6e8cd64988fa9015966",
+          "file": "rally-handoff.spec.ts",
+          "title": "rally expiry retains nearby combat, releases cleared pockets and walks home within a bounded leash"
+        },
+        {
+          "id": "d5460eea70bf022423b6-657e5675c24a47b12a07",
+          "file": "rally-healing.spec.ts",
+          "title": "rally gathers companions not soldiers, restores posts, and urgent healing restores weapon"
+        },
+        {
+          "id": "1610b1e689f836b039f1-8001c27700f6491b2978",
+          "file": "rally-voice.spec.ts",
+          "title": "real R path emits once; repeated keys, cooldown, deployment, ended and no-companion paths do not call"
+        },
+        {
+          "id": "1610b1e689f836b039f1-6ee41351397051a265ac",
+          "file": "rally-voice.spec.ts",
+          "title": "all17 speakers play own randomized clips; volume, mute, overlap, repeat and missing-cache gates hold"
+        },
+        {
+          "id": "1610b1e689f836b039f1-fe6096ef938c32228c2f",
+          "file": "rally-voice.spec.ts",
+          "title": "unavailable rally recordings do not block startup and fall back without borrowing a voice"
+        },
+        {
+          "id": "c0fc11c1fc6587dcb7de-215678a40594212854de",
+          "file": "road-damage.spec.ts",
+          "title": "road tuning increases enemy hits preserves player attacks and current later mission tuning"
+        },
+        {
+          "id": "e09ba4cd34ec717b8d63-085941069c09cbad0fe9",
+          "file": "road-deployment.spec.ts",
+          "title": "narrow road deploys every selected hero using actual native clicks and Space without HUD interception"
+        },
+        {
+          "id": "9955d28c5a453a4c2de2-b20b19b6faed3878bc35",
+          "file": "roster-magic.spec.ts",
+          "title": "roster hero 1 loads, idles, and returns to menu without retained battle state"
+        },
+        {
+          "id": "9955d28c5a453a4c2de2-cae4b98bb0c2a8a823e9",
+          "file": "roster-magic.spec.ts",
+          "title": "roster hero 2 loads, idles, and returns to menu without retained battle state"
+        },
+        {
+          "id": "9955d28c5a453a4c2de2-1e1f3972f84fcbfa4dc8",
+          "file": "roster-magic.spec.ts",
+          "title": "roster hero 3 loads, idles, and returns to menu without retained battle state"
+        },
+        {
+          "id": "9955d28c5a453a4c2de2-e49fa67b80f50cf6381a",
+          "file": "roster-magic.spec.ts",
+          "title": "roster hero 4 loads, idles, and returns to menu without retained battle state"
+        },
+        {
+          "id": "9955d28c5a453a4c2de2-15831eed68a86df59e41",
+          "file": "roster-magic.spec.ts",
+          "title": "roster hero 5 loads, idles, and returns to menu without retained battle state"
+        },
+        {
+          "id": "9955d28c5a453a4c2de2-3338d701daf1579ac6df",
+          "file": "roster-magic.spec.ts",
+          "title": "roster hero 6 loads, idles, and returns to menu without retained battle state"
+        },
+        {
+          "id": "9955d28c5a453a4c2de2-6403c833b5637c08857f",
+          "file": "roster-magic.spec.ts",
+          "title": "roster hero 7 loads, idles, and returns to menu without retained battle state"
+        },
+        {
+          "id": "9955d28c5a453a4c2de2-078af50f4b3463c1717b",
+          "file": "roster-magic.spec.ts",
+          "title": "roster hero 8 loads, idles, and returns to menu without retained battle state"
+        },
+        {
+          "id": "9955d28c5a453a4c2de2-d9188f4b986b209239ce",
+          "file": "roster-magic.spec.ts",
+          "title": "roster hero 9 loads, idles, and returns to menu without retained battle state"
+        },
+        {
+          "id": "9955d28c5a453a4c2de2-16dda1dcda0526a2041e",
+          "file": "roster-magic.spec.ts",
+          "title": "roster hero 10 loads, idles, and returns to menu without retained battle state"
+        },
+        {
+          "id": "9955d28c5a453a4c2de2-b5257c1cdca6bec93133",
+          "file": "roster-magic.spec.ts",
+          "title": "roster hero 11 loads, idles, and returns to menu without retained battle state"
+        },
+        {
+          "id": "9955d28c5a453a4c2de2-f2c5155611720c6cf985",
+          "file": "roster-magic.spec.ts",
+          "title": "roster hero 12 loads, idles, and returns to menu without retained battle state"
+        },
+        {
+          "id": "9955d28c5a453a4c2de2-36dbf42b24e208e3ef8c",
+          "file": "roster-magic.spec.ts",
+          "title": "roster hero 13 loads, idles, and returns to menu without retained battle state"
+        },
+        {
+          "id": "9955d28c5a453a4c2de2-5f280b45e125829f111e",
+          "file": "roster-magic.spec.ts",
+          "title": "roster hero 14 loads, idles, and returns to menu without retained battle state"
+        },
+        {
+          "id": "9955d28c5a453a4c2de2-4c901de51f34d232f563",
+          "file": "roster-magic.spec.ts",
+          "title": "roster hero 15 loads, idles, and returns to menu without retained battle state"
+        },
+        {
+          "id": "9955d28c5a453a4c2de2-417525d2236f531e65ff",
+          "file": "roster-magic.spec.ts",
+          "title": "roster hero 16 loads, idles, and returns to menu without retained battle state"
+        },
+        {
+          "id": "9955d28c5a453a4c2de2-3e5d67b4a54c90c67859",
+          "file": "roster-magic.spec.ts",
+          "title": "roster hero 17 loads, idles, and returns to menu without retained battle state"
+        },
+        {
+          "id": "9955d28c5a453a4c2de2-fbcf71618b40a99e5cef",
+          "file": "roster-magic.spec.ts",
+          "title": "Morgan casts Fire with windup, resistance damage, cover collision and menu cleanup"
+        },
+        {
+          "id": "5a59ab5b6c92b1a67c6e-fb0ea40ae91efc542a63",
+          "file": "selection-presentation.spec.ts",
+          "title": "five-column keyboard focus previews sourced portraits and native party health distinguishes fallen units"
+        },
+        {
+          "id": "5a59ab5b6c92b1a67c6e-73b70fa649c874315376",
+          "file": "selection-presentation.spec.ts",
+          "title": "roster keyboard navigation wraps through the current five-column grid"
+        },
+        {
+          "id": "5a59ab5b6c92b1a67c6e-33b5049e742a02eb905b",
+          "file": "selection-presentation.spec.ts",
+          "title": "Chrom and Lucina use centered face anchors in cards and focused previews"
+        },
+        {
+          "id": "63a054b4763c512f7715-7a9fee92a4fc1dba9826",
+          "file": "shop-equip-clarity.spec.ts",
+          "title": "Escape dismisses the owned shop modal but passes through while Campaign is paused by developer overlay"
+        },
+        {
+          "id": "63a054b4763c512f7715-177a6c5d2fad0ab3bb6f",
+          "file": "shop-equip-clarity.spec.ts",
+          "title": "native purchase choice, owned equip and forge persist through reload"
+        },
+        {
+          "id": "63a054b4763c512f7715-383a729e2458c29a9595",
+          "file": "shop-equip-clarity.spec.ts",
+          "title": "full inventory cancel and replacement preserve the equipped item through deployment"
+        },
+        {
+          "id": "63a054b4763c512f7715-50865569663a6124f706",
+          "file": "shop-equip-clarity.spec.ts",
+          "title": "native purchase choice, owned equip and forge persist through reload"
+        },
+        {
+          "id": "63a054b4763c512f7715-f4d2390f28900ddee640",
+          "file": "shop-equip-clarity.spec.ts",
+          "title": "full inventory cancel and replacement preserve the equipped item through deployment"
+        },
+        {
+          "id": "63a054b4763c512f7715-e18711b39f3e16d9db0b",
+          "file": "shop-equip-clarity.spec.ts",
+          "title": "native purchase choice, owned equip and forge persist through reload"
+        },
+        {
+          "id": "63a054b4763c512f7715-ed6c397321286c91765f",
+          "file": "shop-equip-clarity.spec.ts",
+          "title": "full inventory cancel and replacement preserve the equipped item through deployment"
+        },
+        {
+          "id": "63a054b4763c512f7715-feceb0bf8bb296a17ec3",
+          "file": "shop-equip-clarity.spec.ts",
+          "title": "Equip now checkpoints immediately and MAX items remain freely equippable with no gold"
+        },
+        {
+          "id": "ed4bbb267c60f30db38b-3dc7ecdc10210ada4dab",
+          "file": "shop-party-return.spec.ts",
+          "title": "shop party editing returns to same preparations and preserves purchased benched heroes across reload"
+        },
+        {
+          "id": "6b09bb59acd34f983ee5-6ee681d646db71ff56bc",
+          "file": "shop-portraits.spec.ts",
+          "title": "shop portraits select the correct member once and keyboard cycling stays available"
+        },
+        {
+          "id": "f59b5bdb02b4ca5f7725-0b5727ea787b30427d1f",
+          "file": "shop-responsive-modals.spec.ts",
+          "title": "replacement remains readable and reachable across fullscreen, page and resizing"
+        },
+        {
+          "id": "f59b5bdb02b4ca5f7725-973b9afea1ffdf401f4f",
+          "file": "shop-responsive-modals.spec.ts",
+          "title": "migration remains readable and reachable across fullscreen, page and resizing"
+        }
+      ]
+    },
+    {
+      "shard": 4,
+      "testCount": 46,
+      "shopCount": 0,
+      "specs": [
+        {
+          "id": "f1337d85f8be51923af0-698c159cb3862e520ea9",
+          "file": "support-and-retaliation.spec.ts",
+          "title": "Heal restores injured allies, awards healer XP, rejects cooldown bypass and idle casts"
+        },
+        {
+          "id": "f1337d85f8be51923af0-ae53702011a7fd38baf8",
+          "file": "support-and-retaliation.spec.ts",
+          "title": "Sage Miriel can select staff and heal automatically when left guarding"
+        },
+        {
+          "id": "f1337d85f8be51923af0-8c806d815691f791275d",
+          "file": "support-and-retaliation.spec.ts",
+          "title": "Pegasus companion physically flies across an intact barricade while ground ally is stopped"
+        },
+        {
+          "id": "f1337d85f8be51923af0-a454431029a46b801ce1",
+          "file": "support-and-retaliation.spec.ts",
+          "title": "hostile arrow attribution retaliates within the guard post and never pulls it beyond its AOE"
+        },
+        {
+          "id": "d9c3fd8a3acb129ab636-58849f5a5401e9fc6d77",
+          "file": "sword-direction.spec.ts",
+          "title": "sword attacks toward the mouse while retreating, with keyboard facing fallback"
+        },
+        {
+          "id": "3626aab46836e88ebc6c-1957b912e3f8226fd851",
+          "file": "tactical-battle.spec.ts",
+          "title": "deployment shows fixed camps, validates native placement and starts a larger battlefield"
+        },
+        {
+          "id": "3626aab46836e88ebc6c-9f584657cdc35dbd5f54",
+          "file": "tactical-battle.spec.ts",
+          "title": "party XP, health and cooldowns survive switching, pending magic belongs to its original character"
+        },
+        {
+          "id": "3626aab46836e88ebc6c-b3a7c02150022ba23fb1",
+          "file": "tactical-battle.spec.ts",
+          "title": "death skips fallen companions and victory waits for hostile projectiles"
+        },
+        {
+          "id": "3626aab46836e88ebc6c-2ea8860802212a9c4fd9",
+          "file": "tactical-battle.spec.ts",
+          "title": "camera aim uses world coordinates and the minimap reports the controlled unit and live teams"
+        },
+        {
+          "id": "3626aab46836e88ebc6c-5d0a9c3083ffda460e75",
+          "file": "tactical-battle.spec.ts",
+          "title": "soldiers cannot keep a battle alive after every controllable party member falls"
+        },
+        {
+          "id": "3626aab46836e88ebc6c-105b95c17f3f7f739982",
+          "file": "tactical-battle.spec.ts",
+          "title": "keyboard party selection, placement feedback and shared damage pacing"
+        },
+        {
+          "id": "3626aab46836e88ebc6c-3e8b2a22c43c5a72e6ba",
+          "file": "tactical-battle.spec.ts",
+          "title": "soldiers deploy automatically and the cursor stays within the courtyard"
+        },
+        {
+          "id": "3626aab46836e88ebc6c-10819f4c15b9db442aaa",
+          "file": "tactical-battle.spec.ts",
+          "title": "distant combat fades and attacks on companions create a throttled native warning"
+        },
+        {
+          "id": "3626aab46836e88ebc6c-aa23c8e24a5f388efd70",
+          "file": "tactical-battle.spec.ts",
+          "title": "Space places the complete army in order and staged releases lead to boss reinforcements"
+        },
+        {
+          "id": "3626aab46836e88ebc6c-0baac6c3b14e7d3ef648",
+          "file": "tactical-battle.spec.ts",
+          "title": "pause freezes stage time and occupied camps do not block other releases or exceed the cap"
+        },
+        {
+          "id": "3626aab46836e88ebc6c-159f12092b9fc2b26ba9",
+          "file": "tactical-battle.spec.ts",
+          "title": "camp pressure, hidden entry positions and attack recovery create risks"
+        },
+        {
+          "id": "3626aab46836e88ebc6c-54d7452f082c9bfda399",
+          "file": "tactical-battle.spec.ts",
+          "title": "siege walls block ground units, permit arrows and flyers, and become navigable breaches"
+        },
+        {
+          "id": "3626aab46836e88ebc6c-805cb244f58d3781e69a",
+          "file": "tactical-battle.spec.ts",
+          "title": "a real arrow crosses an intact defense and enemy melee damages that wall"
+        },
+        {
+          "id": "3626aab46836e88ebc6c-86e5e43f42e826f0393a",
+          "file": "tactical-battle.spec.ts",
+          "title": "level-one companions guard their deployment radius and return without following the player"
+        },
+        {
+          "id": "d596f450aaf44ff29d14-8d6c44eec5d155fc7c33",
+          "file": "ten-chapter-campaign.spec.ts",
+          "title": "a fresh story chooses the expanded campaign and ten result boundaries reach its actual finale"
+        },
+        {
+          "id": "d596f450aaf44ff29d14-5abb0c3fb3c1fc37aee8",
+          "file": "ten-chapter-campaign.spec.ts",
+          "title": "expanded chapter 1 east-road launches its authored map and objective"
+        },
+        {
+          "id": "d596f450aaf44ff29d14-0212592ef86ff0f1ec63",
+          "file": "ten-chapter-campaign.spec.ts",
+          "title": "expanded chapter 2 village-watch launches its authored map and objective"
+        },
+        {
+          "id": "d596f450aaf44ff29d14-be96b369dd4d9a3f1fd8",
+          "file": "ten-chapter-campaign.spec.ts",
+          "title": "expanded chapter 3 plegian-gate launches its authored map and objective"
+        },
+        {
+          "id": "d596f450aaf44ff29d14-ccd476ad55edd24983dc",
+          "file": "ten-chapter-campaign.spec.ts",
+          "title": "expanded chapter 4 village launches its authored map and objective"
+        },
+        {
+          "id": "d596f450aaf44ff29d14-c3cbb0ffc5825bad798e",
+          "file": "ten-chapter-campaign.spec.ts",
+          "title": "expanded chapter 5 valm-landing launches its authored map and objective"
+        },
+        {
+          "id": "d596f450aaf44ff29d14-5a06fdc9fb097248fa9a",
+          "file": "ten-chapter-campaign.spec.ts",
+          "title": "expanded chapter 6 castle-defense launches its authored map and objective"
+        },
+        {
+          "id": "d596f450aaf44ff29d14-2ffcef2f3816a7de48c9",
+          "file": "ten-chapter-campaign.spec.ts",
+          "title": "expanded chapter 7 chonsin-pass launches its authored map and objective"
+        },
+        {
+          "id": "d596f450aaf44ff29d14-98dab8e264f68badf2b7",
+          "file": "ten-chapter-campaign.spec.ts",
+          "title": "expanded chapter 8 conqueror-hall launches its authored map and objective"
+        },
+        {
+          "id": "d596f450aaf44ff29d14-d524deff1a2a6525bef9",
+          "file": "ten-chapter-campaign.spec.ts",
+          "title": "expanded chapter 9 grimleal-approach launches its authored map and objective"
+        },
+        {
+          "id": "d596f450aaf44ff29d14-e8eed46d6712c5ce536d",
+          "file": "ten-chapter-campaign.spec.ts",
+          "title": "expanded chapter 10 dark-castle launches its authored map and objective"
+        },
+        {
+          "id": "f28a4ebeaa7f2fee7f7a-0bc2997980ccde5ea13b",
+          "file": "text-sharpness.spec.ts",
+          "title": "keeps logical layout and pointer coordinates after window resize"
+        },
+        {
+          "id": "f28a4ebeaa7f2fee7f7a-1beabf32fed5d46e2688",
+          "file": "text-sharpness.spec.ts",
+          "title": "keeps logical layout and pointer coordinates after window resize"
+        },
+        {
+          "id": "f28a4ebeaa7f2fee7f7a-83a84fc570754b28b002",
+          "file": "text-sharpness.spec.ts",
+          "title": "keeps logical layout and pointer coordinates after window resize"
+        },
+        {
+          "id": "f28a4ebeaa7f2fee7f7a-e5761e66c76044f5d778",
+          "file": "text-sharpness.spec.ts",
+          "title": "keeps logical layout and pointer coordinates after window resize"
+        },
+        {
+          "id": "287927e41cbe8a3fa45f-3a50e7c31e1e5eb756f1",
+          "file": "touch-attack-stick.spec.ts",
+          "title": "dual touch sticks aim through all angles and retain independent pointer ownership"
+        },
+        {
+          "id": "287927e41cbe8a3fa45f-dc737d40b32d45fb1a8a",
+          "file": "touch-attack-stick.spec.ts",
+          "title": "touch staff stick heals allies; self heal, guard, and pause remain separate actions"
+        },
+        {
+          "id": "4ff5bfb2a0443072d0f5-271b9ce8060f4b74bfa7",
+          "file": "touch-controls.spec.ts",
+          "title": "touch movement moves the hero and cancellation stops movement"
+        },
+        {
+          "id": "37c8ff4507366d3907c9-8ec15edc8629f3a4806b",
+          "file": "ux-feedback.spec.ts",
+          "title": "cursor sound, native rejection and repeated-input throttling"
+        },
+        {
+          "id": "01e232e991fe0fa9b8db-d4800a745594d809254a",
+          "file": "version.spec.ts",
+          "title": "visible frontend version matches the package and injected build value"
+        },
+        {
+          "id": "87d82a7137557fb3ed66-9295d2154da5c1e1f095",
+          "file": "village-pacing.spec.ts",
+          "title": "Village Watch waits for scheduled releases but retains its timed hold-wave straggler contract"
+        },
+        {
+          "id": "ad0c153dc3f9d02a47cd-bd8958b67ee00436976e",
+          "file": "weapon-capabilities.spec.ts",
+          "title": "actual area and piercing hits preserve launch weapon, factions and one critical cue"
+        },
+        {
+          "id": "ad0c153dc3f9d02a47cd-ba98260b5ac55e858a5f",
+          "file": "weapon-capabilities.spec.ts",
+          "title": "Fortify restores living nearby allies together and never overheals or revives"
+        },
+        {
+          "id": "ad0c153dc3f9d02a47cd-38506c263bf19a588214",
+          "file": "weapon-capabilities.spec.ts",
+          "title": "Brave melee makes two real strikes while sharing one critical voice event"
+        },
+        {
+          "id": "ad0c153dc3f9d02a47cd-f940b885754aa8ea8d6d",
+          "file": "weapon-capabilities.spec.ts",
+          "title": "critical audio dispatch uses a sourced clip with pacing and mute; an empty attack stays silent"
+        },
+        {
+          "id": "ad0c153dc3f9d02a47cd-05d30fa4d4917b918177",
+          "file": "weapon-capabilities.spec.ts",
+          "title": "Brave Bow follows its launch hero through Q/E and cancels its second shot if that hero falls"
+        },
+        {
+          "id": "55bc88493da1b5903da1-ca9f50139f79fbbdb328",
+          "file": "weapon-switching.spec.ts",
+          "title": "F switches equipped action and preserves an existing recovery deadline"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+Running 3 tests using 1 worker
+2026-11-28T23:40:11.5150123Z 
+2026-11-28T23:40:12.1143502Z [1/3] tests/e2e/shop-equip-clarity.spec.ts:28:3 › shop equip 1280 › native purchase choice, owned equip, forge and replacement persist into deployment
+2026-11-28T23:41:18.6857269Z   1) tests/e2e/shop-equip-clarity.spec.ts:28:3 › shop equip 1280 › native purchase choice, owned equip, forge and replacement persist into deployment 
+2026-11-28T23:41:18.6858439Z 
+2026-11-28T23:41:18.6858697Z     Test timeout of 60000ms exceeded.
+2026-11-28T23:41:18.6859038Z 
+2026-11-28T23:41:18.6859387Z     Error: page.evaluate: Test timeout of 60000ms exceeded.
+2026-11-28T23:41:18.6859805Z 
+2026-11-28T23:41:18.6860237Z       45 |    await activate(page,'Deploy →',touch);
+2026-11-28T23:41:18.6862424Z       46 |    await expect.poll(()=>page.evaluate(async()=>{const entry=document.querySelector<HTMLScriptElement>('script[type="module"][src*="/src/main.ts"]')!.src,{game}=await import(entry);return game.scene.isActive('Arena');})).toBe(true);
+2026-11-28T23:41:18.6866766Z     > 47 |    const loadout=await page.evaluate(async()=>{const entry=document.querySelector<HTMLScriptElement>('script[type="module"][src*="/src/main.ts"]')!.src,{game}=await import(entry);return game.scene.getScene('Arena').partyStates.get('lissa').loadout;});expect(loadout.items[loadout.equippedSlot].weaponId).toBe('mend');expect(errors).toEqual([]);
+2026-11-28T23:41:18.6869198Z          |                             ^
+2026-11-28T23:41:18.6869705Z       48 |   });
+2026-11-28T23:41:18.6870087Z       49 |  });
+2026-11-28T23:41:18.6870476Z       50 | }
+2026-11-28T23:41:18.6871595Z         at /home/runner/work/feadventures/feadventures/tests/e2e/shop-equip-clarity.spec.ts:47:29
+2026-11-28T23:41:18.6872317Z 
+2026-11-28T23:41:18.6873164Z     attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+2026-11-28T23:41:18.6874513Z     test-results/shop-equip-clarity-shop-eq-6ba1b-ent-persist-into-deployment/test-failed-1.png
+2026-11-28T23:41:18.6876019Z     ────────────────────────────────────────────────────────────────────────────────────────────────
+2026-11-28T23:41:18.6876570Z 
+2026-11-28T23:41:18.6877375Z     Error Context: test-results/shop-equip-clarity-shop-eq-6ba1b-ent-persist-into-deployment/error-context.md
+2026-11-28T23:41:18.6878258Z 
+2026-11-28T23:41:18.6879074Z     attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+2026-11-28T23:41:18.6880373Z     test-results/shop-equip-clarity-shop-eq-6ba1b-ent-persist-into-deployment/trace.zip
+2026-11-28T23:41:18.6885949Z     Usage:
+2026-11-28T23:41:18.6886159Z 
+2026-11-28T23:41:18.6887031Z         npx playwright show-trace test-results/shop-equip-clarity-shop-eq-6ba1b-ent-persist-into-deployment/trace.zip
+2026-11-28T23:41:18.6887948Z 
+2026-11-28T23:41:18.6888717Z     ────────────────────────────────────────────────────────────────────────────────────────────────
+2026-11-28T23:41:18.6889112Z 
+2026-11-28T23:41:18.6889118Z 
+2026-11-28T23:41:19.1596950Z [2/3] tests/e2e/shop-equip-clarity.spec.ts:28:3 › shop equip 667 › native purchase choice, owned equip, forge and replacement persist into deployment
+2026-11-28T23:42:25.2954599Z   2) tests/e2e/shop-equip-clarity.spec.ts:28:3 › shop equip 667 › native purchase choice, owned equip, forge and replacement persist into deployment 
+2026-11-28T23:42:25.2955636Z 
+2026-11-28T23:42:25.2955885Z     Test timeout of 60000ms exceeded.
+2026-11-28T23:42:25.2956203Z 
+2026-11-28T23:42:25.2956542Z     Error: page.evaluate: Test timeout of 60000ms exceeded.
+2026-11-28T23:42:25.2956970Z 
+2026-11-28T23:42:25.2957285Z       45 |    await activate(page,'Deploy →',touch);
+2026-11-28T23:42:25.2958391Z       46 |    await expect.poll(()=>page.evaluate(async()=>{const entry=document.querySelector<HTMLScriptElement>('script[type="module"][src*="/src/main.ts"]')!.src,{game}=await import(entry);return game.scene.isActive('Arena');})).toBe(true);
+2026-11-28T23:42:25.2960989Z     > 47 |    const loadout=await page.evaluate(async()=>{const entry=document.querySelector<HTMLScriptElement>('script[type="module"][src*="/src/main.ts"]')!.src,{game}=await import(entry);return game.scene.getScene('Arena').partyStates.get('lissa').loadout;});expect(loadout.items[loadout.equippedSlot].weaponId).toBe('mend');expect(errors).toEqual([]);
+2026-11-28T23:42:25.2962648Z          |                             ^
+2026-11-28T23:42:25.2962925Z       48 |   });
+2026-11-28T23:42:25.2963135Z       49 |  });
+2026-11-28T23:42:25.2963350Z       50 | }
+2026-11-28T23:42:25.2963825Z         at /home/runner/work/feadventures/feadventures/tests/e2e/shop-equip-clarity.spec.ts:47:29
+2026-11-28T23:42:25.2964222Z 
+2026-11-28T23:42:25.2964672Z     attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+2026-11-28T23:42:25.2965413Z     test-results/shop-equip-clarity-shop-eq-d305e-ent-persist-into-deployment/test-failed-1.png
+2026-11-28T23:42:25.2966191Z     ────────────────────────────────────────────────────────────────────────────────────────────────
+2026-11-28T23:42:25.2966501Z 
+2026-11-28T23:42:25.2966937Z     Error Context: test-results/shop-equip-clarity-shop-eq-d305e-ent-persist-into-deployment/error-context.md
+2026-11-28T23:42:25.2967405Z 
+2026-11-28T23:42:25.2967828Z     attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+2026-11-28T23:42:25.2968525Z     test-results/shop-equip-clarity-shop-eq-d305e-ent-persist-into-deployment/trace.zip
+2026-11-28T23:42:25.2969020Z     Usage:
+2026-11-28T23:42:25.2969135Z 
+2026-11-28T23:42:25.2969611Z         npx playwright show-trace test-results/shop-equip-clarity-shop-eq-d305e-ent-persist-into-deployment/trace.zip
+2026-11-28T23:42:25.2970101Z 
+2026-11-28T23:42:25.2970461Z     ────────────────────────────────────────────────────────────────────────────────────────────────
+2026-11-28T23:42:25.2970973Z 
+2026-11-28T23:42:25.2970988Z 
+2026-11-28T23:42:25.7676696Z [3/3] tests/e2e/shop-equip-clarity.spec.ts:28:3 › shop equip 844 › native purchase choice, owned equip, forge and replacement persist into deployment
+2026-11-28T23:43:31.2802873Z   3) tests/e2e/shop-equip-clarity.spec.ts:28:3 › shop equip 844 › native purchase choice, owned equip, forge and replacement persist into deployment 
+2026-11-28T23:43:31.2820190Z 
+2026-11-28T23:43:31.2821570Z     Test timeout of 60000ms exceeded.
+2026-11-28T23:43:31.2822131Z 
+2026-11-28T23:43:31.2822627Z     Error: page.evaluate: Test timeout of 60000ms exceeded.
+2026-11-28T23:43:31.2823181Z 
+2026-11-28T23:43:31.2823764Z       45 |    await activate(page,'Deploy →',touch);
+2026-11-28T23:43:31.2825732Z       46 |    await expect.poll(()=>page.evaluate(async()=>{const entry=document.querySelector<HTMLScriptElement>('script[type="module"][src*="/src/main.ts"]')!.src,{game}=await import(entry);return game.scene.isActive('Arena');})).toBe(true);
+2026-11-28T23:43:31.2829503Z     > 47 |    const loadout=await page.evaluate(async()=>{const entry=document.querySelector<HTMLScriptElement>('script[type="module"][src*="/src/main.ts"]')!.src,{game}=await import(entry);return game.scene.getScene('Arena').partyStates.get('lissa').loadout;});expect(loadout.items[loadout.equippedSlot].weaponId).toBe('mend');expect(errors).toEqual([]);
+2026-11-28T23:43:31.2832146Z          |                             ^
+2026-11-28T23:43:31.2832956Z       48 |   });
+2026-11-28T23:43:31.2833574Z       49 |  });
+2026-11-28T23:43:31.2833955Z       50 | }
+2026-11-28T23:43:31.2834746Z         at /home/runner/work/feadventures/feadventures/tests/e2e/shop-equip-clarity.spec.ts:47:29
+2026-11-28T23:43:31.2835403Z 
+2026-11-28T23:43:31.2836176Z     attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+2026-11-28T23:43:31.2837388Z     test-results/shop-equip-clarity-shop-eq-2a0c6-ent-persist-into-deployment/test-failed-1.png
+2026-11-28T23:43:31.2838669Z     ────────────────────────────────────────────────────────────────────────────────────────────────
+2026-11-28T23:43:31.2839483Z 
+2026-11-28T23:43:31.2840211Z     Error Context: test-results/shop-equip-clarity-shop-eq-2a0c6-ent-persist-into-deployment/error-context.md
+2026-11-28T23:43:31.2841208Z 
+2026-11-28T23:43:31.2841934Z     attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+2026-11-28T23:43:31.2843106Z     test-results/shop-equip-clarity-shop-eq-2a0c6-ent-persist-into-deployment/trace.zip
+2026-11-28T23:43:31.2843890Z     Usage:
+2026-11-28T23:43:31.2844071Z 
+2026-11-28T23:43:31.2844828Z         npx playwright show-trace test-results/shop-equip-clarity-shop-eq-2a0c6-ent-persist-into-deployment/trace.zip
+2026-11-28T23:43:31.2845609Z 
+2026-11-28T23:43:31.2846208Z     ────────────────────────────────────────────────────────────────────────────────────────────────
+2026-11-28T23:43:31.2846812Z 
+2026-11-28T23:43:31.2846821Z 
+2026-11-28T23:43:31.3570139Z   3 failed
+2026-11-28T23:43:31.3571884Z     tests/e2e/shop-equip-clarity.spec.ts:28:3 › shop equip 1280 › native purchase choice, owned equip, forge and replacement persist into deployment 
+2026-11-28T23:43:31.3574207Z     tests/e2e/shop-equip-clarity.spec.ts:28:3 › shop equip 667 › native purchase choice, owned equip, forge and replacement persist into deployment 
+2026-11-28T23:43:31.3576408Z     tests/e2e/shop-equip-clarity.spec.ts:28:3 › shop equip 844 › native purchase choice, owned equip, forge and replacement persist into deployment 
+2026-11-28T23:43:31.5782737Z ##[error]Process completed with exit code 1.
+2026-11-28T23:43:31.5874479Z 

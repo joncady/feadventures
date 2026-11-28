@@ -1,0 +1,21 @@
+
+> fire-emblem-adventures@1.3.1 test:e2e
+> playwright test tests/e2e/shop-equip-clarity.spec.ts --workers=1
+
+[WebServer] (node:98605) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 8 tests using 1 worker
+
+(node:98607) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 tests/e2e/shop-equip-clarity.spec.ts:35:3 › shop equip 1280 › native purchase choice, owned equip and forge persist through reload (17.1s)
+  ✓  2 tests/e2e/shop-equip-clarity.spec.ts:52:3 › shop equip 1280 › full inventory cancel and replacement preserve the equipped item through deployment (13.6s)
+  ✓  3 tests/e2e/shop-equip-clarity.spec.ts:35:3 › shop equip 667 › native purchase choice, owned equip and forge persist through reload (17.6s)
+  ✓  4 tests/e2e/shop-equip-clarity.spec.ts:52:3 › shop equip 667 › full inventory cancel and replacement preserve the equipped item through deployment (13.3s)
+  ✓  5 tests/e2e/shop-equip-clarity.spec.ts:35:3 › shop equip 844 › native purchase choice, owned equip and forge persist through reload (21.0s)
+  ✓  6 tests/e2e/shop-equip-clarity.spec.ts:52:3 › shop equip 844 › full inventory cancel and replacement preserve the equipped item through deployment (12.1s)
+  ✓  7 tests/e2e/shop-equip-clarity.spec.ts:67:2 › immediate equip choice › Equip now checkpoints immediately and MAX items remain freely equippable with no gold (9.2s)
+  ✓  8 tests/e2e/shop-equip-clarity.spec.ts:79:1 › Escape dismisses the owned shop modal but passes through while Campaign is paused by developer overlay (9.6s)
+
+  8 passed (1.9m)

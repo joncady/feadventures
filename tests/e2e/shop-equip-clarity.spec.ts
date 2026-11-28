@@ -1,10 +1,16 @@
 import {test,expect,type Page} from '@playwright/test';
-import {newCampaign} from '../../src/game/systems/campaign';
+import {newCampaign,buyCampaignItem,equipCampaignItem,upgradeCampaignItem} from '../../src/game/systems/campaign';
 import {missionIdAt} from '../../src/game/data/campaign-catalog';
 
+// Each case owns its browser save; individual contracts can be sharded while CI keeps one worker.
+test.describe.configure({mode:'parallel'});
+
 // Synthetic preparation fixture for shop transactions only, not natural campaign evidence.
-async function prepare(page:Page,options:{gold?:number;forge?:number}={}){
+async function prepare(page:Page,options:{gold?:number;forge?:number;replacementReady?:boolean}={}){
  const campaign=newCampaign(['lissa','chrom'],'awakening-ten');campaign.missionIndex=8;campaign.missionId=missionIdAt(8,'awakening-ten');campaign.gold=options.gold??1000;campaign.members[0].loadout.items[0].forge=options.forge??2;
+ // The replacement-only fixture is exactly the 520 gold / Fortify +1 / equipped slot2 state
+ // produced by the separately verified native purchase/equip/forge contract.
+ if(options.replacementReady&&(!buyCampaignItem(campaign,'lissa','fortify')||!equipCampaignItem(campaign,'lissa',2)||!upgradeCampaignItem(campaign,'lissa',2)))throw new Error('Cannot prepare the full-inventory replacement fixture');
  await page.addInitScript(save=>{if(!localStorage.getItem('feadventures.campaign.v1'))localStorage.setItem('feadventures.campaign.v1',JSON.stringify(save));localStorage.setItem('feadventures:first-time-controls:v1',JSON.stringify({status:'completed'}));},{version:2,savedAt:new Date().toISOString(),campaignId:'awakening-ten',missionId:campaign.missionId,campaign});
  await page.goto('/');await resume(page);
 }
@@ -25,7 +31,7 @@ for(const viewport of [{width:1280,height:800},{width:667,height:375},{width:844
  const touch=viewport.width<1000;
  test.describe(`shop equip ${viewport.width}`,()=>{
   test.use({viewport,hasTouch:touch,isMobile:touch,deviceScaleFactor:touch?2:1});
-  test('native purchase choice, owned equip, forge and replacement persist into deployment',async({page})=>{
+  test('native purchase choice, owned equip and forge persist through reload',async({page})=>{
    const errors:string[]=[];page.on('pageerror',error=>errors.push(error.message));await prepare(page);
    await offer(page,'Fortify',touch);
    let state=await shopState(page);expect(state.gold).toBe(620);expect(state.member.loadout.equippedSlot).toBe(0);expect(state.copy[0].text).toContain('Heal +2 is still equipped.');
@@ -40,6 +46,11 @@ for(const viewport of [{width:1280,height:800},{width:667,height:375},{width:844
    state=await shopState(page);expect(state.saved.campaign.members[0].loadout.equippedSlot).toBe(2);expect(state.gold).toBe(620);expect(state.texts).toContain('Equipped: Fortify');
    await activate(page,'Manage equipment',touch);await activate(page,'Forge',touch);state=await shopState(page);expect(state.gold).toBe(520);expect(state.member.loadout.items[2].forge).toBe(1);expect(state.texts).toContain('Equipped: Fortify +1');
    await page.reload();await resume(page);state=await shopState(page);expect(state.member.loadout.items[2].weaponId).toBe('fortify');expect(state.member.loadout.items[2].forge).toBe(1);expect(state.member.loadout.equippedSlot).toBe(2);expect(state.purchase).toBeUndefined();expect(state.equipment).toBeUndefined();
+   expect(errors).toEqual([]);
+  });
+  test('full inventory cancel and replacement preserve the equipped item through deployment',async({page})=>{
+   const errors:string[]=[];page.on('pageerror',error=>errors.push(error.message));await prepare(page,{replacementReady:true});
+   let state=await shopState(page);expect(state.gold).toBe(520);expect(state.member.loadout.items).toHaveLength(3);expect(state.member.loadout.items[2]).toMatchObject({weaponId:'fortify',forge:1});expect(state.member.loadout.equippedSlot).toBe(2);expect(state.texts).toContain('Equipped: Fortify +1');
    await offer(page,'Mend',touch);expect((await shopState(page)).rows).toEqual(['Cancel','Replace']);await activate(page,'Cancel',touch);expect((await shopState(page)).gold).toBe(520);
    await offer(page,'Mend',touch);await activate(page,'Replace',touch);state=await shopState(page);expect(state.gold).toBe(380);expect(state.member.loadout.items).toHaveLength(3);expect(state.member.loadout.items[2].weaponId).toBe('mend');expect(state.member.loadout.equippedSlot).toBe(2);expect(state.copy[0].text).toContain('Lissa has Mend equipped.');await activate(page,'Continue',touch);
    await activate(page,'Deploy →',touch);

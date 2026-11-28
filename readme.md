@@ -85,7 +85,7 @@ With the development server running, open `/audio-review/index.html`, search by 
 
 ## GitHub Pages and project tracking
 
-`.github/workflows/pages.yml` installs dependencies, checks TypeScript/rules, builds and runs Chromium regression tests across three independent shards. Playwright also installs WebKit for targeted compatibility checks; do not infer a complete multi-engine matrix from installation alone. Pull requests run checks without deploying. A push to **master or main automatically deploys** `dist`; Pages must use **GitHub Actions** as its source in repository Settings → Pages. Relative build URLs support `/feadventures/` and a `github.io` repository root. The legacy source is not published.
+`.github/workflows/pages.yml` installs dependencies, checks TypeScript/rules, builds and runs Chromium regression tests across four independent shards. Playwright also installs WebKit for targeted compatibility checks; do not infer a complete multi-engine matrix from installation alone. Pull requests run checks without deploying. A push to **master or main automatically deploys** `dist`; Pages must use **GitHub Actions** as its source in repository Settings → Pages. Relative build URLs support `/feadventures/` and a `github.io` repository root. The legacy source is not published.
 
 [GitHub issues](https://github.com/joncady/feadventures/issues) and the [project board](https://github.com/users/joncady/projects/2) are the source of truth for bugs and planned work. Local roadmap/migration documents are historical design notes and mirrors, not a separate authoritative backlog. `npm run project:sync` can attach migration issues to the board and requires GitHub CLI authentication with the `project` scope.
 
