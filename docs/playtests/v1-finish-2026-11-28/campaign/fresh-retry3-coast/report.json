@@ -1,0 +1,3529 @@
+{
+  "mode": "fresh-retry3-coast",
+  "provenance": "Own fresh-start route continued from exact earned Results save (FE_EARNED_SAVE); native controls and carried progression.",
+  "events": [
+    {
+      "kind": "preparation",
+      "data": {
+        "campaignId": "awakening-ten",
+        "missionId": "valm-landing",
+        "missionIndex": 4,
+        "gold": 96,
+        "members": [
+          {
+            "hero": "chrom",
+            "health": 103,
+            "progress": {
+              "level": 5,
+              "xp": 32,
+              "stats": {
+                "hp": 103,
+                "str": 22,
+                "mag": 15,
+                "skill": 13,
+                "speed": 12,
+                "luck": 13,
+                "def": 2,
+                "res": 1
+              },
+              "base": {
+                "hp": 100,
+                "str": 20,
+                "mag": 15,
+                "skill": 10,
+                "speed": 10,
+                "luck": 10,
+                "def": 0,
+                "res": 0
+              }
+            },
+            "loadout": {
+              "items": [
+                {
+                  "weaponId": "falchion",
+                  "uses": null,
+                  "forge": 3
+                },
+                {
+                  "weaponId": "iron-sword",
+                  "uses": null
+                }
+              ],
+              "equippedSlot": 0
+            }
+          },
+          {
+            "hero": "frederick",
+            "health": 106,
+            "progress": {
+              "level": 5,
+              "xp": 32,
+              "stats": {
+                "hp": 106,
+                "str": 21,
+                "mag": 15,
+                "skill": 13,
+                "speed": 12,
+                "luck": 10,
+                "def": 3,
+                "res": 0
+              },
+              "base": {
+                "hp": 100,
+                "str": 20,
+                "mag": 15,
+                "skill": 10,
+                "speed": 10,
+                "luck": 10,
+                "def": 0,
+                "res": 0
+              }
+            },
+            "loadout": {
+              "items": [
+                {
+                  "weaponId": "iron-lance",
+                  "uses": null,
+                  "forge": 2
+                },
+                {
+                  "weaponId": "iron-sword",
+                  "uses": null
+                },
+                {
+                  "weaponId": "iron-axe",
+                  "uses": null
+                }
+              ],
+              "equippedSlot": 0
+            }
+          },
+          {
+            "hero": "virion",
+            "health": 104,
+            "progress": {
+              "level": 5,
+              "xp": 32,
+              "stats": {
+                "hp": 104,
+                "str": 23,
+                "mag": 15,
+                "skill": 12,
+                "speed": 13,
+                "luck": 10,
+                "def": 1,
+                "res": 2
+              },
+              "base": {
+                "hp": 100,
+                "str": 20,
+                "mag": 15,
+                "skill": 10,
+                "speed": 10,
+                "luck": 10,
+                "def": 0,
+                "res": 0
+              }
+            },
+            "loadout": {
+              "items": [
+                {
+                  "weaponId": "iron-bow",
+                  "uses": null,
+                  "forge": 3
+                },
+                {
+                  "weaponId": "steel-bow",
+                  "uses": null
+                }
+              ],
+              "equippedSlot": 0
+            }
+          },
+          {
+            "hero": "lissa",
+            "health": 106,
+            "progress": {
+              "level": 7,
+              "xp": 18,
+              "stats": {
+                "hp": 106,
+                "str": 23,
+                "mag": 18,
+                "skill": 13,
+                "speed": 15,
+                "luck": 14,
+                "def": 2,
+                "res": 5
+              },
+              "base": {
+                "hp": 100,
+                "str": 20,
+                "mag": 15,
+                "skill": 10,
+                "speed": 10,
+                "luck": 10,
+                "def": 0,
+                "res": 0
+              }
+            },
+            "loadout": {
+              "items": [
+                {
+                  "weaponId": "heal",
+                  "uses": null,
+                  "forge": 1
+                },
+                {
+                  "weaponId": "iron-axe",
+                  "uses": null
+                }
+              ],
+              "equippedSlot": 0
+            }
+          }
+        ],
+        "complete": false,
+        "party": [
+          "chrom",
+          "frederick",
+          "virion",
+          "lissa"
+        ]
+      }
+    },
+    {
+      "kind": "battle-start",
+      "state": {
+        "arena": true,
+        "deploying": false,
+        "ended": false,
+        "health": 103,
+        "hero": "chrom",
+        "party": [
+          "chrom",
+          "frederick",
+          "virion",
+          "lissa"
+        ],
+        "states": [
+          {
+            "hero": "chrom",
+            "health": 103,
+            "max": 103,
+            "level": 5,
+            "xp": 32,
+            "slot": 0,
+            "equipped": "falchion"
+          },
+          {
+            "hero": "frederick",
+            "health": 106,
+            "max": 106,
+            "level": 5,
+            "xp": 32,
+            "slot": 0,
+            "equipped": "iron-lance"
+          },
+          {
+            "hero": "virion",
+            "health": 104,
+            "max": 104,
+            "level": 5,
+            "xp": 32,
+            "slot": 0,
+            "equipped": "iron-bow"
+          },
+          {
+            "hero": "lissa",
+            "health": 106,
+            "max": 106,
+            "level": 7,
+            "xp": 18,
+            "slot": 0,
+            "equipped": "heal"
+          }
+        ],
+        "p": {
+          "x": 448,
+          "y": 516
+        },
+        "enemies": [],
+        "potions": [],
+        "clock": 199.70666666666688,
+        "mission": 4,
+        "kills": 0,
+        "phase": "opening",
+        "wave": 0,
+        "boss": null,
+        "objective": {
+          "kind": "advance",
+          "victory": "reach-exit",
+          "label": "Clear the Valmese patrols, then reach the inland flag",
+          "x": 1184,
+          "y": 272,
+          "radius": 110
+        },
+        "pending": 0,
+        "gates": [
+          {
+            "x": 512,
+            "y": 448,
+            "radius": 96
+          },
+          {
+            "x": 832,
+            "y": 464,
+            "radius": 96
+          },
+          {
+            "x": 1184,
+            "y": 272,
+            "radius": 96
+          }
+        ],
+        "routeReached": true,
+        "rallyReady": true,
+        "width": 1280,
+        "height": 768,
+        "guard": {
+          "meter": 100,
+          "broken": false,
+          "active": false
+        },
+        "lastAttack": null,
+        "sceneTime": 2339.5,
+        "attackDelay": 732,
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "profile": {
+          "weapon": "sword",
+          "range": 85,
+          "minRange": 0,
+          "damage": 41,
+          "cooldown": 320,
+          "speed": 170,
+          "description": "Sword \u00b7 close combat \u00b7 strong against axes",
+          "id": "falchion",
+          "name": "Falchion +3",
+          "type": "sword",
+          "icon": "weapon-sword",
+          "effect": "attack",
+          "allowedHeroes": [
+            "chrom"
+          ],
+          "effectiveAgainst": [
+            "dragon"
+          ],
+          "healingBonus": 0
+        },
+        "ready": true,
+        "camera": {
+          "origin": {
+            "x": 0,
+            "y": 224
+          },
+          "ex": {
+            "x": 1,
+            "y": 0
+          },
+          "ey": {
+            "x": 0,
+            "y": 1
+          }
+        },
+        "heroPositions": [
+          {
+            "hero": "chrom",
+            "x": 448,
+            "y": 512,
+            "health": 103
+          },
+          {
+            "hero": "frederick",
+            "x": 528.4492989443219,
+            "y": 521.5405933877066,
+            "health": 106
+          },
+          {
+            "hero": "virion",
+            "x": 560.9019346833343,
+            "y": 528.1764985535713,
+            "health": 104
+          },
+          {
+            "hero": "lissa",
+            "x": 452.3903079226407,
+            "y": 553.6094295945335,
+            "health": 106
+          }
+        ]
+      }
+    },
+    {
+      "kind": "sample",
+      "wall": 2357,
+      "arena": true,
+      "deploying": false,
+      "ended": false,
+      "health": 103,
+      "hero": "chrom",
+      "party": [
+        "chrom",
+        "frederick",
+        "virion",
+        "lissa"
+      ],
+      "states": [
+        {
+          "hero": "chrom",
+          "health": 103,
+          "max": 103,
+          "level": 5,
+          "xp": 32,
+          "slot": 0,
+          "equipped": "falchion"
+        },
+        {
+          "hero": "frederick",
+          "health": 106,
+          "max": 106,
+          "level": 5,
+          "xp": 32,
+          "slot": 0,
+          "equipped": "iron-lance"
+        },
+        {
+          "hero": "virion",
+          "health": 104,
+          "max": 104,
+          "level": 5,
+          "xp": 32,
+          "slot": 0,
+          "equipped": "iron-bow"
+        },
+        {
+          "hero": "lissa",
+          "health": 106,
+          "max": 106,
+          "level": 7,
+          "xp": 18,
+          "slot": 0,
+          "equipped": "heal"
+        }
+      ],
+      "p": {
+        "x": 448,
+        "y": 516
+      },
+      "enemies": [],
+      "potions": [],
+      "clock": 199.70666666666688,
+      "mission": 4,
+      "kills": 0,
+      "phase": "opening",
+      "wave": 0,
+      "boss": null,
+      "objective": {
+        "kind": "advance",
+        "victory": "reach-exit",
+        "label": "Clear the Valmese patrols, then reach the inland flag",
+        "x": 1184,
+        "y": 272,
+        "radius": 110
+      },
+      "pending": 0,
+      "gates": [
+        {
+          "x": 512,
+          "y": 448,
+          "radius": 96
+        },
+        {
+          "x": 832,
+          "y": 464,
+          "radius": 96
+        },
+        {
+          "x": 1184,
+          "y": 272,
+          "radius": 96
+        }
+      ],
+      "routeReached": true,
+      "rallyReady": true,
+      "width": 1280,
+      "height": 768,
+      "guard": {
+        "meter": 100,
+        "broken": false,
+        "active": false
+      },
+      "lastAttack": null,
+      "sceneTime": 2339.5,
+      "attackDelay": 732,
+      "velocity": {
+        "x": 0,
+        "y": 0
+      },
+      "profile": {
+        "weapon": "sword",
+        "range": 85,
+        "minRange": 0,
+        "damage": 41,
+        "cooldown": 320,
+        "speed": 170,
+        "description": "Sword \u00b7 close combat \u00b7 strong against axes",
+        "id": "falchion",
+        "name": "Falchion +3",
+        "type": "sword",
+        "icon": "weapon-sword",
+        "effect": "attack",
+        "allowedHeroes": [
+          "chrom"
+        ],
+        "effectiveAgainst": [
+          "dragon"
+        ],
+        "healingBonus": 0
+      },
+      "ready": true,
+      "camera": {
+        "origin": {
+          "x": 0,
+          "y": 224
+        },
+        "ex": {
+          "x": 1,
+          "y": 0
+        },
+        "ey": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "heroPositions": [
+        {
+          "hero": "chrom",
+          "x": 448,
+          "y": 512,
+          "health": 103
+        },
+        {
+          "hero": "frederick",
+          "x": 528.4492989443219,
+          "y": 521.5405933877066,
+          "health": 106
+        },
+        {
+          "hero": "virion",
+          "x": 560.9019346833343,
+          "y": 528.1764985535713,
+          "health": 104
+        },
+        {
+          "hero": "lissa",
+          "x": 452.3903079226407,
+          "y": 553.6094295945335,
+          "health": 106
+        }
+      ]
+    },
+    {
+      "kind": "sample",
+      "wall": 4369,
+      "arena": true,
+      "deploying": false,
+      "ended": false,
+      "health": 103,
+      "hero": "chrom",
+      "party": [
+        "chrom",
+        "frederick",
+        "virion",
+        "lissa"
+      ],
+      "states": [
+        {
+          "hero": "chrom",
+          "health": 103,
+          "max": 103,
+          "level": 5,
+          "xp": 32,
+          "slot": 0,
+          "equipped": "falchion"
+        },
+        {
+          "hero": "frederick",
+          "health": 106,
+          "max": 106,
+          "level": 5,
+          "xp": 32,
+          "slot": 0,
+          "equipped": "iron-lance"
+        },
+        {
+          "hero": "virion",
+          "health": 104,
+          "max": 104,
+          "level": 5,
+          "xp": 32,
+          "slot": 0,
+          "equipped": "iron-bow"
+        },
+        {
+          "hero": "lissa",
+          "health": 106,
+          "max": 106,
+          "level": 7,
+          "xp": 18,
+          "slot": 0,
+          "equipped": "heal"
+        }
+      ],
+      "p": {
+        "x": 625.2669559982606,
+        "y": 526.4274679998972
+      },
+      "enemies": [],
+      "potions": [],
+      "clock": 2216.053333333338,
+      "mission": 4,
+      "kills": 0,
+      "phase": "opening",
+      "wave": 0,
+      "boss": null,
+      "objective": {
+        "kind": "advance",
+        "victory": "reach-exit",
+        "label": "Clear the Valmese patrols, then reach the inland flag",
+        "x": 1184,
+        "y": 272,
+        "radius": 110
+      },
+      "pending": 0,
+      "gates": [
+        {
+          "x": 512,
+          "y": 448,
+          "radius": 96
+        },
+        {
+          "x": 832,
+          "y": 464,
+          "radius": 96
+        },
+        {
+          "x": 1184,
+          "y": 272,
+          "radius": 96
+        }
+      ],
+      "routeReached": true,
+      "rallyReady": true,
+      "width": 1280,
+      "height": 768,
+      "guard": {
+        "meter": 100,
+        "broken": false,
+        "active": false
+      },
+      "lastAttack": null,
+      "sceneTime": 4356.1,
+      "attackDelay": 732,
+      "velocity": {
+        "x": 89.37829714197959,
+        "y": 89.37829714197959
+      },
+      "profile": {
+        "weapon": "sword",
+        "range": 85,
+        "minRange": 0,
+        "damage": 41,
+        "cooldown": 320,
+        "speed": 170,
+        "description": "Sword \u00b7 close combat \u00b7 strong against axes",
+        "id": "falchion",
+        "name": "Falchion +3",
+        "type": "sword",
+        "icon": "weapon-sword",
+        "effect": "attack",
+        "allowedHeroes": [
+          "chrom"
+        ],
+        "effectiveAgainst": [
+          "dragon"
+        ],
+        "healingBonus": 0
+      },
+      "ready": true,
+      "camera": {
+        "origin": {
+          "x": 72,
+          "y": 224
+        },
+        "ex": {
+          "x": 1,
+          "y": 0
+        },
+        "ey": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "heroPositions": [
+        {
+          "hero": "chrom",
+          "x": 625.2669559982606,
+          "y": 522.4274679998972,
+          "health": 103
+        },
+        {
+          "hero": "frederick",
+          "x": 656.2702602440703,
+          "y": 565.1803418734294,
+          "health": 106
+        },
+        {
+          "hero": "virion",
+          "x": 482.1008098884308,
+          "y": 650.0817180249038,
+          "health": 104
+        },
+        {
+          "hero": "lissa",
+          "x": 583.7092381157009,
+          "y": 443.35625678040594,
+          "health": 106
+        }
+      ]
+    },
+    {
+      "kind": "sample",
+      "wall": 6501,
+      "arena": true,
+      "deploying": false,
+      "ended": false,
+      "health": 103,
+      "hero": "chrom",
+      "party": [
+        "chrom",
+        "frederick",
+        "virion",
+        "lissa"
+      ],
+      "states": [
+        {
+          "hero": "chrom",
+          "health": 103,
+          "max": 103,
+          "level": 5,
+          "xp": 32,
+          "slot": 0,
+          "equipped": "falchion"
+        },
+        {
+          "hero": "frederick",
+          "health": 106,
+          "max": 106,
+          "level": 5,
+          "xp": 32,
+          "slot": 0,
+          "equipped": "iron-lance"
+        },
+        {
+          "hero": "virion",
+          "health": 104,
+          "max": 104,
+          "level": 5,
+          "xp": 32,
+          "slot": 0,
+          "equipped": "iron-bow"
+        },
+        {
+          "hero": "lissa",
+          "health": 106,
+          "max": 106,
+          "level": 7,
+          "xp": 18,
+          "slot": 0,
+          "equipped": "heal"
+        }
+      ],
+      "p": {
+        "x": 815.940656567822,
+        "y": 526.4274679998972
+      },
+      "enemies": [],
+      "potions": [],
+      "clock": 4349.283333333333,
+      "mission": 4,
+      "kills": 0,
+      "phase": "opening",
+      "wave": 0,
+      "boss": null,
+      "objective": {
+        "kind": "advance",
+        "victory": "reach-exit",
+        "label": "Clear the Valmese patrols, then reach the inland flag",
+        "x": 1184,
+        "y": 272,
+        "radius": 110
+      },
+      "pending": 0,
+      "gates": [
+        {
+          "x": 512,
+          "y": 448,
+          "radius": 96
+        },
+        {
+          "x": 832,
+          "y": 464,
+          "radius": 96
+        },
+        {
+          "x": 1184,
+          "y": 272,
+          "radius": 96
+        }
+      ],
+      "routeReached": true,
+      "rallyReady": true,
+      "width": 1280,
+      "height": 768,
+      "guard": {
+        "meter": 100,
+        "broken": false,
+        "active": false
+      },
+      "lastAttack": null,
+      "sceneTime": 6489.3,
+      "attackDelay": 732,
+      "velocity": {
+        "x": 89.37829714197959,
+        "y": 89.37829714197959
+      },
+      "profile": {
+        "weapon": "sword",
+        "range": 85,
+        "minRange": 0,
+        "damage": 41,
+        "cooldown": 320,
+        "speed": 170,
+        "description": "Sword \u00b7 close combat \u00b7 strong against axes",
+        "id": "falchion",
+        "name": "Falchion +3",
+        "type": "sword",
+        "icon": "weapon-sword",
+        "effect": "attack",
+        "allowedHeroes": [
+          "chrom"
+        ],
+        "effectiveAgainst": [
+          "dragon"
+        ],
+        "healingBonus": 0
+      },
+      "ready": true,
+      "camera": {
+        "origin": {
+          "x": 263,
+          "y": 224
+        },
+        "ex": {
+          "x": 1,
+          "y": 0
+        },
+        "ey": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "heroPositions": [
+        {
+          "hero": "chrom",
+          "x": 815.940656567822,
+          "y": 522.4274679998972,
+          "health": 103
+        },
+        {
+          "hero": "frederick",
+          "x": 843.2393693612075,
+          "y": 576.2461444701291,
+          "health": 106
+        },
+        {
+          "hero": "virion",
+          "x": 617.6405504857382,
+          "y": 689.107102796095,
+          "health": 104
+        },
+        {
+          "hero": "lissa",
+          "x": 794.6604106004773,
+          "y": 423.3515105938485,
+          "health": 106
+        }
+      ]
+    },
+    {
+      "kind": "sample",
+      "wall": 8519,
+      "arena": true,
+      "deploying": false,
+      "ended": false,
+      "health": 103,
+      "hero": "chrom",
+      "party": [
+        "chrom",
+        "frederick",
+        "virion",
+        "lissa"
+      ],
+      "states": [
+        {
+          "hero": "chrom",
+          "health": 103,
+          "max": 103,
+          "level": 5,
+          "xp": 32,
+          "slot": 0,
+          "equipped": "falchion"
+        },
+        {
+          "hero": "frederick",
+          "health": 106,
+          "max": 106,
+          "level": 5,
+          "xp": 32,
+          "slot": 0,
+          "equipped": "iron-lance"
+        },
+        {
+          "hero": "virion",
+          "health": 104,
+          "max": 104,
+          "level": 5,
+          "xp": 32,
+          "slot": 0,
+          "equipped": "iron-bow"
+        },
+        {
+          "hero": "lissa",
+          "health": 106,
+          "max": 106,
+          "level": 7,
+          "xp": 18,
+          "slot": 0,
+          "equipped": "heal"
+        }
+      ],
+      "p": {
+        "x": 772.5294156156597,
+        "y": 456.4144685720143
+      },
+      "enemies": [
+        {
+          "x": 554.75,
+          "y": 104,
+          "hp": 120,
+          "boss": false,
+          "visible": false,
+          "key": "knight",
+          "weapon": "lance",
+          "phase": "chase",
+          "targetPlayer": true
+        },
+        {
+          "x": 1216.3737965196992,
+          "y": 247.8402494900225,
+          "hp": 96,
+          "boss": false,
+          "visible": true,
+          "key": "soldier",
+          "weapon": "sword",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 1240.5093814870581,
+          "y": 70.85881660952509,
+          "hp": 72,
+          "boss": false,
+          "visible": false,
+          "key": "mage",
+          "weapon": "tome",
+          "phase": "chase",
+          "targetPlayer": false
+        }
+      ],
+      "potions": [],
+      "clock": 6365.873333333331,
+      "mission": 4,
+      "kills": 0,
+      "phase": "wave",
+      "wave": 1,
+      "boss": null,
+      "objective": {
+        "kind": "advance",
+        "victory": "reach-exit",
+        "label": "Clear the Valmese patrols, then reach the inland flag",
+        "x": 1184,
+        "y": 272,
+        "radius": 110
+      },
+      "pending": 13,
+      "gates": [
+        {
+          "x": 512,
+          "y": 448,
+          "radius": 96
+        },
+        {
+          "x": 832,
+          "y": 464,
+          "radius": 96
+        },
+        {
+          "x": 1184,
+          "y": 272,
+          "radius": 96
+        }
+      ],
+      "routeReached": false,
+      "rallyReady": true,
+      "width": 1280,
+      "height": 768,
+      "guard": {
+        "meter": 100,
+        "broken": false,
+        "active": false
+      },
+      "lastAttack": null,
+      "sceneTime": 8505.9,
+      "attackDelay": 732,
+      "velocity": {
+        "x": 126.39999999999999,
+        "y": 0
+      },
+      "profile": {
+        "weapon": "sword",
+        "range": 85,
+        "minRange": 0,
+        "damage": 41,
+        "cooldown": 320,
+        "speed": 170,
+        "description": "Sword \u00b7 close combat \u00b7 strong against axes",
+        "id": "falchion",
+        "name": "Falchion +3",
+        "type": "sword",
+        "icon": "weapon-sword",
+        "effect": "attack",
+        "allowedHeroes": [
+          "chrom"
+        ],
+        "effectiveAgainst": [
+          "dragon"
+        ],
+        "healingBonus": 0
+      },
+      "ready": true,
+      "camera": {
+        "origin": {
+          "x": 332,
+          "y": 224
+        },
+        "ex": {
+          "x": 1,
+          "y": 0
+        },
+        "ey": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "heroPositions": [
+        {
+          "hero": "chrom",
+          "x": 772.5294156156597,
+          "y": 452.4144685720143,
+          "health": 103
+        },
+        {
+          "hero": "frederick",
+          "x": 965.0196455455884,
+          "y": 570.3664167213426,
+          "health": 106
+        },
+        {
+          "hero": "virion",
+          "x": 733.7677634199445,
+          "y": 691.3367074566987,
+          "health": 104
+        },
+        {
+          "hero": "lissa",
+          "x": 950.2158598571223,
+          "y": 384.8907956431448,
+          "health": 106
+        }
+      ]
+    },
+    {
+      "kind": "sample",
+      "wall": 10539,
+      "arena": true,
+      "deploying": false,
+      "ended": false,
+      "health": 103,
+      "hero": "chrom",
+      "party": [
+        "chrom",
+        "frederick",
+        "virion",
+        "lissa"
+      ],
+      "states": [
+        {
+          "hero": "chrom",
+          "health": 103,
+          "max": 103,
+          "level": 5,
+          "xp": 32,
+          "slot": 0,
+          "equipped": "falchion"
+        },
+        {
+          "hero": "frederick",
+          "health": 106,
+          "max": 106,
+          "level": 5,
+          "xp": 32,
+          "slot": 0,
+          "equipped": "iron-lance"
+        },
+        {
+          "hero": "virion",
+          "health": 104,
+          "max": 104,
+          "level": 5,
+          "xp": 32,
+          "slot": 0,
+          "equipped": "iron-bow"
+        },
+        {
+          "hero": "lissa",
+          "health": 106,
+          "max": 106,
+          "level": 7,
+          "xp": 18,
+          "slot": 0,
+          "equipped": "heal"
+        }
+      ],
+      "p": {
+        "x": 976.2227266620686,
+        "y": 389.06217028580215
+      },
+      "enemies": [
+        {
+          "x": 706,
+          "y": 104,
+          "hp": 120,
+          "boss": false,
+          "visible": false,
+          "key": "knight",
+          "weapon": "lance",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 1099.6592502635272,
+          "y": 277.93505941443897,
+          "hp": 96,
+          "boss": false,
+          "visible": true,
+          "key": "soldier",
+          "weapon": "sword",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 1208.1620884004913,
+          "y": 100.8564460119796,
+          "hp": 72,
+          "boss": false,
+          "visible": false,
+          "key": "mage",
+          "weapon": "tome",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 1144.9290145974865,
+          "y": 658.4106572345642,
+          "hp": 120,
+          "boss": false,
+          "visible": true,
+          "key": "knight",
+          "weapon": "lance",
+          "phase": "chase",
+          "targetPlayer": false
+        }
+      ],
+      "potions": [],
+      "clock": 8382.46333333333,
+      "mission": 4,
+      "kills": 0,
+      "phase": "wave",
+      "wave": 1,
+      "boss": null,
+      "objective": {
+        "kind": "advance",
+        "victory": "reach-exit",
+        "label": "Clear the Valmese patrols, then reach the inland flag",
+        "x": 1184,
+        "y": 272,
+        "radius": 110
+      },
+      "pending": 12,
+      "gates": [
+        {
+          "x": 512,
+          "y": 448,
+          "radius": 96
+        },
+        {
+          "x": 832,
+          "y": 464,
+          "radius": 96
+        },
+        {
+          "x": 1184,
+          "y": 272,
+          "radius": 96
+        }
+      ],
+      "routeReached": false,
+      "rallyReady": false,
+      "width": 1280,
+      "height": 768,
+      "guard": {
+        "meter": 100,
+        "broken": false,
+        "active": false
+      },
+      "lastAttack": null,
+      "sceneTime": 10522.5,
+      "attackDelay": 732,
+      "velocity": {
+        "x": 89.37829714197959,
+        "y": -89.37829714197959
+      },
+      "profile": {
+        "weapon": "sword",
+        "range": 85,
+        "minRange": 0,
+        "damage": 41,
+        "cooldown": 320,
+        "speed": 170,
+        "description": "Sword \u00b7 close combat \u00b7 strong against axes",
+        "id": "falchion",
+        "name": "Falchion +3",
+        "type": "sword",
+        "icon": "weapon-sword",
+        "effect": "attack",
+        "allowedHeroes": [
+          "chrom"
+        ],
+        "effectiveAgainst": [
+          "dragon"
+        ],
+        "healingBonus": 0
+      },
+      "ready": true,
+      "camera": {
+        "origin": {
+          "x": 384,
+          "y": 166
+        },
+        "ex": {
+          "x": 1,
+          "y": 0
+        },
+        "ey": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "heroPositions": [
+        {
+          "hero": "chrom",
+          "x": 976.2227266620686,
+          "y": 385.06217028580215,
+          "health": 103
+        },
+        {
+          "hero": "frederick",
+          "x": 1036.5379183944524,
+          "y": 589.9035788381959,
+          "health": 106
+        },
+        {
+          "hero": "virion",
+          "x": 815.3239633214188,
+          "y": 587.484800190989,
+          "health": 104
+        },
+        {
+          "hero": "lissa",
+          "x": 959.5283480991128,
+          "y": 304.06427356920125,
+          "health": 106
+        }
+      ]
+    },
+    {
+      "kind": "sample",
+      "wall": 12550,
+      "arena": true,
+      "deploying": false,
+      "ended": false,
+      "health": 103,
+      "hero": "chrom",
+      "party": [
+        "chrom",
+        "frederick",
+        "virion",
+        "lissa"
+      ],
+      "states": [
+        {
+          "hero": "chrom",
+          "health": 103,
+          "max": 103,
+          "level": 5,
+          "xp": 32,
+          "slot": 0,
+          "equipped": "falchion"
+        },
+        {
+          "hero": "frederick",
+          "health": 106,
+          "max": 106,
+          "level": 5,
+          "xp": 32,
+          "slot": 0,
+          "equipped": "iron-lance"
+        },
+        {
+          "hero": "virion",
+          "health": 104,
+          "max": 104,
+          "level": 5,
+          "xp": 32,
+          "slot": 0,
+          "equipped": "iron-bow"
+        },
+        {
+          "hero": "lissa",
+          "health": 106,
+          "max": 106,
+          "level": 7,
+          "xp": 19,
+          "slot": 0,
+          "equipped": "heal"
+        }
+      ],
+      "p": {
+        "x": 1037.5392554904006,
+        "y": 327.74564145747183
+      },
+      "enemies": [
+        {
+          "x": 857.25,
+          "y": 104,
+          "hp": 120,
+          "boss": false,
+          "visible": false,
+          "key": "knight",
+          "weapon": "lance",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 1090.4292092985797,
+          "y": 285.1697715221635,
+          "hp": 52,
+          "boss": false,
+          "visible": true,
+          "key": "soldier",
+          "weapon": "sword",
+          "phase": "windup",
+          "targetPlayer": false
+        },
+        {
+          "x": 1208.1620884004913,
+          "y": 100.8564460119796,
+          "hp": 72,
+          "boss": false,
+          "visible": false,
+          "key": "mage",
+          "weapon": "tome",
+          "phase": "recover",
+          "targetPlayer": false
+        },
+        {
+          "x": 1041.5939802071496,
+          "y": 598.6441860245993,
+          "hp": 84,
+          "boss": false,
+          "visible": true,
+          "key": "knight",
+          "weapon": "lance",
+          "phase": "chase",
+          "targetPlayer": false
+        }
+      ],
+      "potions": [],
+      "clock": 10399.023333333327,
+      "mission": 4,
+      "kills": 0,
+      "phase": "wave",
+      "wave": 1,
+      "boss": null,
+      "objective": {
+        "kind": "advance",
+        "victory": "reach-exit",
+        "label": "Clear the Valmese patrols, then reach the inland flag",
+        "x": 1184,
+        "y": 272,
+        "radius": 110
+      },
+      "pending": 12,
+      "gates": [
+        {
+          "x": 512,
+          "y": 448,
+          "radius": 96
+        },
+        {
+          "x": 832,
+          "y": 464,
+          "radius": 96
+        },
+        {
+          "x": 1184,
+          "y": 272,
+          "radius": 96
+        }
+      ],
+      "routeReached": false,
+      "rallyReady": false,
+      "width": 1280,
+      "height": 768,
+      "guard": {
+        "meter": 100,
+        "broken": false,
+        "active": false
+      },
+      "lastAttack": 11939.1,
+      "sceneTime": 12539.1,
+      "attackDelay": 732,
+      "velocity": {
+        "x": 0,
+        "y": 0
+      },
+      "profile": {
+        "weapon": "sword",
+        "range": 85,
+        "minRange": 0,
+        "damage": 41,
+        "cooldown": 320,
+        "speed": 170,
+        "description": "Sword \u00b7 close combat \u00b7 strong against axes",
+        "id": "falchion",
+        "name": "Falchion +3",
+        "type": "sword",
+        "icon": "weapon-sword",
+        "effect": "attack",
+        "allowedHeroes": [
+          "chrom"
+        ],
+        "effectiveAgainst": [
+          "dragon"
+        ],
+        "healingBonus": 0
+      },
+      "ready": false,
+      "camera": {
+        "origin": {
+          "x": 384,
+          "y": 101
+        },
+        "ex": {
+          "x": 1,
+          "y": 0
+        },
+        "ey": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "heroPositions": [
+        {
+          "hero": "chrom",
+          "x": 1037.5392554904006,
+          "y": 323.74564145747183,
+          "health": 103
+        },
+        {
+          "hero": "frederick",
+          "x": 1034.5895012221968,
+          "y": 508.2732936114079,
+          "health": 106
+        },
+        {
+          "hero": "virion",
+          "x": 887.4725895167569,
+          "y": 517.4073685285141,
+          "health": 104
+        },
+        {
+          "hero": "lissa",
+          "x": 1062.4292092985797,
+          "y": 257.8079517707173,
+          "health": 106
+        }
+      ]
+    },
+    {
+      "kind": "sample",
+      "wall": 14633,
+      "arena": true,
+      "deploying": false,
+      "ended": false,
+      "health": 103,
+      "hero": "chrom",
+      "party": [
+        "chrom",
+        "frederick",
+        "virion",
+        "lissa"
+      ],
+      "states": [
+        {
+          "hero": "chrom",
+          "health": 103,
+          "max": 103,
+          "level": 5,
+          "xp": 35,
+          "slot": 0,
+          "equipped": "falchion"
+        },
+        {
+          "hero": "frederick",
+          "health": 106,
+          "max": 106,
+          "level": 5,
+          "xp": 35,
+          "slot": 0,
+          "equipped": "iron-lance"
+        },
+        {
+          "hero": "virion",
+          "health": 104,
+          "max": 104,
+          "level": 5,
+          "xp": 35,
+          "slot": 0,
+          "equipped": "iron-bow"
+        },
+        {
+          "hero": "lissa",
+          "health": 100,
+          "max": 106,
+          "level": 7,
+          "xp": 22,
+          "slot": 0,
+          "equipped": "heal"
+        }
+      ],
+      "p": {
+        "x": 1044.4632450917793,
+        "y": 320.8216518560931
+      },
+      "enemies": [
+        {
+          "x": 1013.5,
+          "y": 104,
+          "hp": 120,
+          "boss": false,
+          "visible": true,
+          "key": "knight",
+          "weapon": "lance",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 1208.1620884004913,
+          "y": 100.8564460119796,
+          "hp": 72,
+          "boss": false,
+          "visible": true,
+          "key": "mage",
+          "weapon": "tome",
+          "phase": "windup",
+          "targetPlayer": false
+        },
+        {
+          "x": 1039.975087969137,
+          "y": 554.96875207192,
+          "hp": 48,
+          "boss": false,
+          "visible": true,
+          "key": "knight",
+          "weapon": "lance",
+          "phase": "windup",
+          "targetPlayer": false
+        }
+      ],
+      "potions": [],
+      "clock": 12482.283333333326,
+      "mission": 4,
+      "kills": 1,
+      "phase": "wave",
+      "wave": 1,
+      "boss": null,
+      "objective": {
+        "kind": "advance",
+        "victory": "reach-exit",
+        "label": "Clear the Valmese patrols, then reach the inland flag",
+        "x": 1184,
+        "y": 272,
+        "radius": 110
+      },
+      "pending": 12,
+      "gates": [
+        {
+          "x": 512,
+          "y": 448,
+          "radius": 96
+        },
+        {
+          "x": 832,
+          "y": 464,
+          "radius": 96
+        },
+        {
+          "x": 1184,
+          "y": 272,
+          "radius": 96
+        }
+      ],
+      "routeReached": false,
+      "rallyReady": false,
+      "width": 1280,
+      "height": 768,
+      "guard": {
+        "meter": 100,
+        "broken": false,
+        "active": false
+      },
+      "lastAttack": 14272.3,
+      "sceneTime": 14622.3,
+      "attackDelay": 732,
+      "velocity": {
+        "x": 25.96496100517002,
+        "y": -25.96496100517002
+      },
+      "profile": {
+        "weapon": "sword",
+        "range": 85,
+        "minRange": 0,
+        "damage": 41,
+        "cooldown": 320,
+        "speed": 170,
+        "description": "Sword \u00b7 close combat \u00b7 strong against axes",
+        "id": "falchion",
+        "name": "Falchion +3",
+        "type": "sword",
+        "icon": "weapon-sword",
+        "effect": "attack",
+        "allowedHeroes": [
+          "chrom"
+        ],
+        "effectiveAgainst": [
+          "dragon"
+        ],
+        "healingBonus": 0
+      },
+      "ready": false,
+      "camera": {
+        "origin": {
+          "x": 384,
+          "y": 94
+        },
+        "ex": {
+          "x": 1,
+          "y": 0
+        },
+        "ey": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "heroPositions": [
+        {
+          "hero": "chrom",
+          "x": 1044.4632450917793,
+          "y": 316.8216518560931,
+          "health": 103
+        },
+        {
+          "hero": "frederick",
+          "x": 1040.514785477067,
+          "y": 493.5809760593637,
+          "health": 106
+        },
+        {
+          "hero": "virion",
+          "x": 893.224492625002,
+          "y": 511.78063206384695,
+          "health": 104
+        },
+        {
+          "hero": "lissa",
+          "x": 1067.6250294439178,
+          "y": 254.44430830001752,
+          "health": 100
+        }
+      ]
+    },
+    {
+      "kind": "sample",
+      "wall": 16769,
+      "arena": true,
+      "deploying": false,
+      "ended": false,
+      "health": 100,
+      "hero": "chrom",
+      "party": [
+        "chrom",
+        "frederick",
+        "virion",
+        "lissa"
+      ],
+      "states": [
+        {
+          "hero": "chrom",
+          "health": 100,
+          "max": 103,
+          "level": 5,
+          "xp": 39,
+          "slot": 0,
+          "equipped": "falchion"
+        },
+        {
+          "hero": "frederick",
+          "health": 106,
+          "max": 106,
+          "level": 5,
+          "xp": 39,
+          "slot": 0,
+          "equipped": "iron-lance"
+        },
+        {
+          "hero": "virion",
+          "health": 104,
+          "max": 104,
+          "level": 5,
+          "xp": 39,
+          "slot": 0,
+          "equipped": "iron-bow"
+        },
+        {
+          "hero": "lissa",
+          "health": 100,
+          "max": 106,
+          "level": 7,
+          "xp": 26,
+          "slot": 0,
+          "equipped": "heal"
+        }
+      ],
+      "p": {
+        "x": 1039.2287692929162,
+        "y": 236.38674415077557
+      },
+      "enemies": [
+        {
+          "x": 1043.7258814844245,
+          "y": 178.94722229299245,
+          "hp": 90,
+          "boss": false,
+          "visible": true,
+          "key": "knight",
+          "weapon": "lance",
+          "phase": "chase",
+          "targetPlayer": true
+        },
+        {
+          "x": 1208.1620884004913,
+          "y": 100.8564460119796,
+          "hp": 72,
+          "boss": false,
+          "visible": true,
+          "key": "mage",
+          "weapon": "tome",
+          "phase": "windup",
+          "targetPlayer": false
+        },
+        {
+          "x": 1233.434258197382,
+          "y": 745.1403786623581,
+          "hp": 96,
+          "boss": false,
+          "visible": false,
+          "key": "soldier",
+          "weapon": "sword",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 414.19986542018705,
+          "y": 752.2096632335965,
+          "hp": 80,
+          "boss": false,
+          "visible": false,
+          "key": "archer",
+          "weapon": "bow",
+          "phase": "chase",
+          "targetPlayer": false
+        }
+      ],
+      "potions": [],
+      "clock": 14615.553333333324,
+      "mission": 4,
+      "kills": 2,
+      "phase": "wave",
+      "wave": 1,
+      "boss": null,
+      "objective": {
+        "kind": "advance",
+        "victory": "reach-exit",
+        "label": "Clear the Valmese patrols, then reach the inland flag",
+        "x": 1184,
+        "y": 272,
+        "radius": 110
+      },
+      "pending": 10,
+      "gates": [
+        {
+          "x": 512,
+          "y": 448,
+          "radius": 96
+        },
+        {
+          "x": 832,
+          "y": 464,
+          "radius": 96
+        },
+        {
+          "x": 1184,
+          "y": 272,
+          "radius": 96
+        }
+      ],
+      "routeReached": false,
+      "rallyReady": false,
+      "width": 1280,
+      "height": 768,
+      "guard": {
+        "meter": 83.4999799999999,
+        "broken": false,
+        "active": false
+      },
+      "lastAttack": 16422.2,
+      "sceneTime": 16755.6,
+      "attackDelay": 732,
+      "velocity": {
+        "x": 0,
+        "y": 0
+      },
+      "profile": {
+        "weapon": "sword",
+        "range": 85,
+        "minRange": 0,
+        "damage": 41,
+        "cooldown": 320,
+        "speed": 170,
+        "description": "Sword \u00b7 close combat \u00b7 strong against axes",
+        "id": "falchion",
+        "name": "Falchion +3",
+        "type": "sword",
+        "icon": "weapon-sword",
+        "effect": "attack",
+        "allowedHeroes": [
+          "chrom"
+        ],
+        "effectiveAgainst": [
+          "dragon"
+        ],
+        "healingBonus": 0
+      },
+      "ready": false,
+      "camera": {
+        "origin": {
+          "x": 384,
+          "y": 10
+        },
+        "ex": {
+          "x": 1,
+          "y": 0
+        },
+        "ey": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "heroPositions": [
+        {
+          "hero": "chrom",
+          "x": 1039.2287692929162,
+          "y": 232.38674415077557,
+          "health": 100
+        },
+        {
+          "hero": "frederick",
+          "x": 1078.1737576192313,
+          "y": 337.26872063226244,
+          "health": 106
+        },
+        {
+          "hero": "virion",
+          "x": 933.9831896285624,
+          "y": 457.3889337045329,
+          "health": 104
+        },
+        {
+          "hero": "lissa",
+          "x": 1085.753983636186,
+          "y": 239.36159654355697,
+          "health": 100
+        }
+      ]
+    },
+    {
+      "kind": "sample",
+      "wall": 18817,
+      "arena": true,
+      "deploying": false,
+      "ended": false,
+      "health": 97,
+      "hero": "chrom",
+      "party": [
+        "chrom",
+        "frederick",
+        "virion",
+        "lissa"
+      ],
+      "states": [
+        {
+          "hero": "chrom",
+          "health": 97,
+          "max": 103,
+          "level": 5,
+          "xp": 39,
+          "slot": 0,
+          "equipped": "falchion"
+        },
+        {
+          "hero": "frederick",
+          "health": 106,
+          "max": 106,
+          "level": 5,
+          "xp": 39,
+          "slot": 0,
+          "equipped": "iron-lance"
+        },
+        {
+          "hero": "virion",
+          "health": 104,
+          "max": 104,
+          "level": 5,
+          "xp": 39,
+          "slot": 0,
+          "equipped": "iron-bow"
+        },
+        {
+          "hero": "lissa",
+          "health": 93,
+          "max": 106,
+          "level": 7,
+          "xp": 26,
+          "slot": 0,
+          "equipped": "heal"
+        }
+      ],
+      "p": {
+        "x": 1039.2287692929162,
+        "y": 236.38674415077557
+      },
+      "enemies": [
+        {
+          "x": 1043.7258814844245,
+          "y": 178.94722229299245,
+          "hp": 26,
+          "boss": false,
+          "visible": true,
+          "key": "knight",
+          "weapon": "lance",
+          "phase": "chase",
+          "targetPlayer": true
+        },
+        {
+          "x": 1208.1620884004913,
+          "y": 100.8564460119796,
+          "hp": 72,
+          "boss": false,
+          "visible": true,
+          "key": "mage",
+          "weapon": "tome",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 1136.949099176271,
+          "y": 702.6710939095967,
+          "hp": 96,
+          "boss": false,
+          "visible": false,
+          "key": "soldier",
+          "weapon": "sword",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 512.5957270909389,
+          "y": 697.1568076666898,
+          "hp": 80,
+          "boss": false,
+          "visible": false,
+          "key": "archer",
+          "weapon": "bow",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 817.5046253065583,
+          "y": 624.3558906452987,
+          "hp": 120,
+          "boss": false,
+          "visible": false,
+          "key": "knight",
+          "weapon": "lance",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 1108.949099176271,
+          "y": 723,
+          "hp": 80,
+          "boss": false,
+          "visible": false,
+          "key": "archer",
+          "weapon": "bow",
+          "phase": "chase",
+          "targetPlayer": false
+        }
+      ],
+      "potions": [],
+      "clock": 16665.47333333332,
+      "mission": 4,
+      "kills": 2,
+      "phase": "wave",
+      "wave": 1,
+      "boss": null,
+      "objective": {
+        "kind": "advance",
+        "victory": "reach-exit",
+        "label": "Clear the Valmese patrols, then reach the inland flag",
+        "x": 1184,
+        "y": 272,
+        "radius": 110
+      },
+      "pending": 8,
+      "gates": [
+        {
+          "x": 512,
+          "y": 448,
+          "radius": 96
+        },
+        {
+          "x": 832,
+          "y": 464,
+          "radius": 96
+        },
+        {
+          "x": 1184,
+          "y": 272,
+          "radius": 96
+        }
+      ],
+      "routeReached": false,
+      "rallyReady": false,
+      "width": 1280,
+      "height": 768,
+      "guard": {
+        "meter": 83.86690000000009,
+        "broken": false,
+        "active": false
+      },
+      "lastAttack": 18205.5,
+      "sceneTime": 18805.5,
+      "attackDelay": 732,
+      "velocity": {
+        "x": 0,
+        "y": 0
+      },
+      "profile": {
+        "weapon": "sword",
+        "range": 85,
+        "minRange": 0,
+        "damage": 41,
+        "cooldown": 320,
+        "speed": 170,
+        "description": "Sword \u00b7 close combat \u00b7 strong against axes",
+        "id": "falchion",
+        "name": "Falchion +3",
+        "type": "sword",
+        "icon": "weapon-sword",
+        "effect": "attack",
+        "allowedHeroes": [
+          "chrom"
+        ],
+        "effectiveAgainst": [
+          "dragon"
+        ],
+        "healingBonus": 0
+      },
+      "ready": false,
+      "camera": {
+        "origin": {
+          "x": 384,
+          "y": 10
+        },
+        "ex": {
+          "x": 1,
+          "y": 0
+        },
+        "ey": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "heroPositions": [
+        {
+          "hero": "chrom",
+          "x": 1039.2287692929162,
+          "y": 232.38674415077557,
+          "health": 97
+        },
+        {
+          "hero": "frederick",
+          "x": 1064.1789702660203,
+          "y": 271.3240207842117,
+          "health": 106
+        },
+        {
+          "hero": "virion",
+          "x": 933.9831896285624,
+          "y": 457.3889337045329,
+          "health": 104
+        },
+        {
+          "hero": "lissa",
+          "x": 1085.753983636186,
+          "y": 239.36159654355697,
+          "health": 93
+        }
+      ]
+    },
+    {
+      "kind": "sample",
+      "wall": 20849,
+      "arena": true,
+      "deploying": false,
+      "ended": false,
+      "health": 100,
+      "hero": "chrom",
+      "party": [
+        "chrom",
+        "frederick",
+        "virion",
+        "lissa"
+      ],
+      "states": [
+        {
+          "hero": "chrom",
+          "health": 100,
+          "max": 103,
+          "level": 5,
+          "xp": 43,
+          "slot": 0,
+          "equipped": "falchion"
+        },
+        {
+          "hero": "frederick",
+          "health": 106,
+          "max": 106,
+          "level": 5,
+          "xp": 43,
+          "slot": 0,
+          "equipped": "iron-lance"
+        },
+        {
+          "hero": "virion",
+          "health": 99,
+          "max": 104,
+          "level": 5,
+          "xp": 43,
+          "slot": 0,
+          "equipped": "iron-bow"
+        },
+        {
+          "hero": "lissa",
+          "health": 86,
+          "max": 106,
+          "level": 7,
+          "xp": 30,
+          "slot": 0,
+          "equipped": "heal"
+        }
+      ],
+      "p": {
+        "x": 1143.5034492918871,
+        "y": 132.1120641517989
+      },
+      "enemies": [
+        {
+          "x": 1208.1620884004913,
+          "y": 100.8564460119796,
+          "hp": 72,
+          "boss": false,
+          "visible": true,
+          "key": "mage",
+          "weapon": "tome",
+          "phase": "chase",
+          "targetPlayer": true
+        },
+        {
+          "x": 1061.7771826046908,
+          "y": 613.9922590159895,
+          "hp": 96,
+          "boss": false,
+          "visible": false,
+          "key": "soldier",
+          "weapon": "sword",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 567.7934055891656,
+          "y": 666.27349844623,
+          "hp": 80,
+          "boss": false,
+          "visible": false,
+          "key": "archer",
+          "weapon": "bow",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 896.7314723005259,
+          "y": 513.5083863188818,
+          "hp": 82,
+          "boss": false,
+          "visible": true,
+          "key": "knight",
+          "weapon": "lance",
+          "phase": "windup",
+          "targetPlayer": false
+        },
+        {
+          "x": 1102.8324590241937,
+          "y": 723.2599034507557,
+          "hp": 80,
+          "boss": false,
+          "visible": false,
+          "key": "archer",
+          "weapon": "bow",
+          "phase": "chase",
+          "targetPlayer": false
+        }
+      ],
+      "potions": [],
+      "clock": 18698.693333333267,
+      "mission": 4,
+      "kills": 3,
+      "phase": "wave",
+      "wave": 1,
+      "boss": null,
+      "objective": {
+        "kind": "advance",
+        "victory": "reach-exit",
+        "label": "Clear the Valmese patrols, then reach the inland flag",
+        "x": 1184,
+        "y": 272,
+        "radius": 110
+      },
+      "pending": 8,
+      "gates": [
+        {
+          "x": 512,
+          "y": 448,
+          "radius": 96
+        },
+        {
+          "x": 832,
+          "y": 464,
+          "radius": 96
+        },
+        {
+          "x": 1184,
+          "y": 272,
+          "radius": 96
+        }
+      ],
+      "routeReached": false,
+      "rallyReady": false,
+      "width": 1280,
+      "height": 768,
+      "guard": {
+        "meter": 94.13298000000027,
+        "broken": false,
+        "active": false
+      },
+      "lastAttack": 18972.1,
+      "sceneTime": 20838.7,
+      "attackDelay": 732,
+      "velocity": {
+        "x": 89.37829714197959,
+        "y": -89.37829714197959
+      },
+      "profile": {
+        "weapon": "sword",
+        "range": 85,
+        "minRange": 0,
+        "damage": 41,
+        "cooldown": 320,
+        "speed": 170,
+        "description": "Sword \u00b7 close combat \u00b7 strong against axes",
+        "id": "falchion",
+        "name": "Falchion +3",
+        "type": "sword",
+        "icon": "weapon-sword",
+        "effect": "attack",
+        "allowedHeroes": [
+          "chrom"
+        ],
+        "effectiveAgainst": [
+          "dragon"
+        ],
+        "healingBonus": 0
+      },
+      "ready": true,
+      "camera": {
+        "origin": {
+          "x": 384,
+          "y": 0
+        },
+        "ex": {
+          "x": 1,
+          "y": 0
+        },
+        "ey": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "heroPositions": [
+        {
+          "hero": "chrom",
+          "x": 1143.5034492918871,
+          "y": 128.1120641517989,
+          "health": 100
+        },
+        {
+          "hero": "frederick",
+          "x": 1147.084430723,
+          "y": 187.22070860398753,
+          "health": 106
+        },
+        {
+          "hero": "virion",
+          "x": 933.9831896285624,
+          "y": 457.3889337045329,
+          "health": 99
+        },
+        {
+          "hero": "lissa",
+          "x": 1085.1019237992734,
+          "y": 209.8365852368849,
+          "health": 86
+        }
+      ]
+    },
+    {
+      "kind": "sample",
+      "wall": 22985,
+      "arena": true,
+      "deploying": false,
+      "ended": false,
+      "health": 100,
+      "hero": "chrom",
+      "party": [
+        "chrom",
+        "frederick",
+        "virion",
+        "lissa"
+      ],
+      "states": [
+        {
+          "hero": "chrom",
+          "health": 100,
+          "max": 103,
+          "level": 5,
+          "xp": 47,
+          "slot": 0,
+          "equipped": "falchion"
+        },
+        {
+          "hero": "frederick",
+          "health": 106,
+          "max": 106,
+          "level": 5,
+          "xp": 47,
+          "slot": 0,
+          "equipped": "iron-lance"
+        },
+        {
+          "hero": "virion",
+          "health": 91,
+          "max": 104,
+          "level": 5,
+          "xp": 47,
+          "slot": 0,
+          "equipped": "iron-bow"
+        },
+        {
+          "hero": "lissa",
+          "health": 86,
+          "max": 106,
+          "level": 7,
+          "xp": 33,
+          "slot": 0,
+          "equipped": "heal"
+        }
+      ],
+      "p": {
+        "x": 1055.2819788439335,
+        "y": 161.68127454385962
+      },
+      "enemies": [
+        {
+          "x": 1037.4833691076574,
+          "y": 499.5611968758411,
+          "hp": 74,
+          "boss": false,
+          "visible": true,
+          "key": "soldier",
+          "weapon": "sword",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 660.6522288955646,
+          "y": 624.9333102615033,
+          "hp": 80,
+          "boss": false,
+          "visible": false,
+          "key": "archer",
+          "weapon": "bow",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 1015.3664472891118,
+          "y": 471.5611968758411,
+          "hp": 63,
+          "boss": false,
+          "visible": true,
+          "key": "knight",
+          "weapon": "lance",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 1038.7213573540719,
+          "y": 725.4865214656489,
+          "hp": 80,
+          "boss": false,
+          "visible": false,
+          "key": "archer",
+          "weapon": "bow",
+          "phase": "chase",
+          "targetPlayer": false
+        }
+      ],
+      "potions": [],
+      "clock": 20831.953333333204,
+      "mission": 4,
+      "kills": 4,
+      "phase": "wave",
+      "wave": 1,
+      "boss": null,
+      "objective": {
+        "kind": "advance",
+        "victory": "reach-exit",
+        "label": "Clear the Valmese patrols, then reach the inland flag",
+        "x": 1184,
+        "y": 272,
+        "radius": 110
+      },
+      "pending": 8,
+      "gates": [
+        {
+          "x": 512,
+          "y": 448,
+          "radius": 96
+        },
+        {
+          "x": 832,
+          "y": 464,
+          "radius": 96
+        },
+        {
+          "x": 1184,
+          "y": 272,
+          "radius": 96
+        }
+      ],
+      "routeReached": false,
+      "rallyReady": false,
+      "width": 1280,
+      "height": 768,
+      "guard": {
+        "meter": 100,
+        "broken": false,
+        "active": false
+      },
+      "lastAttack": 21705.4,
+      "sceneTime": 22971.9,
+      "attackDelay": 732,
+      "velocity": {
+        "x": -89.37829714197959,
+        "y": 89.37829714197959
+      },
+      "profile": {
+        "weapon": "sword",
+        "range": 85,
+        "minRange": 0,
+        "damage": 41,
+        "cooldown": 320,
+        "speed": 170,
+        "description": "Sword \u00b7 close combat \u00b7 strong against axes",
+        "id": "falchion",
+        "name": "Falchion +3",
+        "type": "sword",
+        "icon": "weapon-sword",
+        "effect": "attack",
+        "allowedHeroes": [
+          "chrom"
+        ],
+        "effectiveAgainst": [
+          "dragon"
+        ],
+        "healingBonus": 0
+      },
+      "ready": true,
+      "camera": {
+        "origin": {
+          "x": 384,
+          "y": 0
+        },
+        "ex": {
+          "x": 1,
+          "y": 0
+        },
+        "ey": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "heroPositions": [
+        {
+          "hero": "chrom",
+          "x": 1055.2819788439335,
+          "y": 157.68127454385962,
+          "health": 100
+        },
+        {
+          "hero": "frederick",
+          "x": 1212.9308178431702,
+          "y": 165.74650068564168,
+          "health": 106
+        },
+        {
+          "hero": "virion",
+          "x": 1119.626173653639,
+          "y": 452.0000056754435,
+          "health": 91
+        },
+        {
+          "hero": "lissa",
+          "x": 1087.7890177827808,
+          "y": 201.4304481722513,
+          "health": 86
+        }
+      ]
+    },
+    {
+      "kind": "sample",
+      "wall": 25085,
+      "arena": true,
+      "deploying": false,
+      "ended": false,
+      "health": 103,
+      "hero": "chrom",
+      "party": [
+        "chrom",
+        "frederick",
+        "virion",
+        "lissa"
+      ],
+      "states": [
+        {
+          "hero": "chrom",
+          "health": 103,
+          "max": 103,
+          "level": 5,
+          "xp": 47,
+          "slot": 0,
+          "equipped": "falchion"
+        },
+        {
+          "hero": "frederick",
+          "health": 106,
+          "max": 106,
+          "level": 5,
+          "xp": 47,
+          "slot": 0,
+          "equipped": "iron-lance"
+        },
+        {
+          "hero": "virion",
+          "health": 91,
+          "max": 104,
+          "level": 5,
+          "xp": 47,
+          "slot": 0,
+          "equipped": "iron-bow"
+        },
+        {
+          "hero": "lissa",
+          "health": 86,
+          "max": 106,
+          "level": 7,
+          "xp": 34,
+          "slot": 0,
+          "equipped": "heal"
+        }
+      ],
+      "p": {
+        "x": 1092.5229359864231,
+        "y": 349.09442978100407
+      },
+      "enemies": [
+        {
+          "x": 1145.195613048554,
+          "y": 469.20958930203005,
+          "hp": 74,
+          "boss": false,
+          "visible": true,
+          "key": "soldier",
+          "weapon": "sword",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 742.5939718091901,
+          "y": 592.4145585798174,
+          "hp": 80,
+          "boss": false,
+          "visible": false,
+          "key": "archer",
+          "weapon": "bow",
+          "phase": "recover",
+          "targetPlayer": false
+        },
+        {
+          "x": 1171.2929745533525,
+          "y": 441.20958930203005,
+          "hp": 63,
+          "boss": false,
+          "visible": true,
+          "key": "knight",
+          "weapon": "lance",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 1081.4893387579664,
+          "y": 712.2597819465636,
+          "hp": 80,
+          "boss": false,
+          "visible": false,
+          "key": "archer",
+          "weapon": "bow",
+          "phase": "chase",
+          "targetPlayer": false
+        }
+      ],
+      "potions": [],
+      "clock": 22931.87333333314,
+      "mission": 4,
+      "kills": 4,
+      "phase": "wave",
+      "wave": 1,
+      "boss": null,
+      "objective": {
+        "kind": "advance",
+        "victory": "reach-exit",
+        "label": "Clear the Valmese patrols, then reach the inland flag",
+        "x": 1184,
+        "y": 272,
+        "radius": 110
+      },
+      "pending": 8,
+      "gates": [
+        {
+          "x": 512,
+          "y": 448,
+          "radius": 96
+        },
+        {
+          "x": 832,
+          "y": 464,
+          "radius": 96
+        },
+        {
+          "x": 1184,
+          "y": 272,
+          "radius": 96
+        }
+      ],
+      "routeReached": false,
+      "rallyReady": false,
+      "width": 1280,
+      "height": 768,
+      "guard": {
+        "meter": 100,
+        "broken": false,
+        "active": false
+      },
+      "lastAttack": 21705.4,
+      "sceneTime": 25071.9,
+      "attackDelay": 732,
+      "velocity": {
+        "x": 0,
+        "y": 126.39999999999999
+      },
+      "profile": {
+        "weapon": "sword",
+        "range": 85,
+        "minRange": 0,
+        "damage": 41,
+        "cooldown": 320,
+        "speed": 170,
+        "description": "Sword \u00b7 close combat \u00b7 strong against axes",
+        "id": "falchion",
+        "name": "Falchion +3",
+        "type": "sword",
+        "icon": "weapon-sword",
+        "effect": "attack",
+        "allowedHeroes": [
+          "chrom"
+        ],
+        "effectiveAgainst": [
+          "dragon"
+        ],
+        "healingBonus": 0
+      },
+      "ready": true,
+      "camera": {
+        "origin": {
+          "x": 384,
+          "y": 8
+        },
+        "ex": {
+          "x": 1,
+          "y": 0
+        },
+        "ey": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "heroPositions": [
+        {
+          "hero": "chrom",
+          "x": 1092.5229359864231,
+          "y": 345.09442978100407,
+          "health": 103
+        },
+        {
+          "hero": "frederick",
+          "x": 1096.0069446066798,
+          "y": 255.56404038646426,
+          "health": 106
+        },
+        {
+          "hero": "virion",
+          "x": 1255.9184985050347,
+          "y": 391.23312656323,
+          "health": 91
+        },
+        {
+          "hero": "lissa",
+          "x": 1128.9139009943217,
+          "y": 396.35758016969936,
+          "health": 86
+        }
+      ]
+    },
+    {
+      "kind": "sample",
+      "wall": 27118,
+      "arena": true,
+      "deploying": false,
+      "ended": false,
+      "health": 103,
+      "hero": "chrom",
+      "party": [
+        "chrom",
+        "frederick",
+        "virion",
+        "lissa"
+      ],
+      "states": [
+        {
+          "hero": "chrom",
+          "health": 103,
+          "max": 103,
+          "level": 5,
+          "xp": 47,
+          "slot": 0,
+          "equipped": "falchion"
+        },
+        {
+          "hero": "frederick",
+          "health": 102,
+          "max": 106,
+          "level": 5,
+          "xp": 47,
+          "slot": 0,
+          "equipped": "iron-lance"
+        },
+        {
+          "hero": "virion",
+          "health": 104,
+          "max": 104,
+          "level": 5,
+          "xp": 47,
+          "slot": 0,
+          "equipped": "iron-bow"
+        },
+        {
+          "hero": "lissa",
+          "health": 74,
+          "max": 106,
+          "level": 7,
+          "xp": 35,
+          "slot": 0,
+          "equipped": "heal"
+        }
+      ],
+      "p": {
+        "x": 1106,
+        "y": 404.9708701659093
+      },
+      "enemies": [
+        {
+          "x": 1143.600994310304,
+          "y": 459.5992190518131,
+          "hp": 30,
+          "boss": false,
+          "visible": true,
+          "key": "soldier",
+          "weapon": "sword",
+          "phase": "recover",
+          "targetPlayer": false
+        },
+        {
+          "x": 765.0421510594019,
+          "y": 581.9943656423851,
+          "hp": 80,
+          "boss": false,
+          "visible": true,
+          "key": "archer",
+          "weapon": "bow",
+          "phase": "recover",
+          "targetPlayer": true
+        },
+        {
+          "x": 1185.5194841823954,
+          "y": 430.9117651261075,
+          "hp": 12,
+          "boss": false,
+          "visible": true,
+          "key": "knight",
+          "weapon": "lance",
+          "phase": "windup",
+          "targetPlayer": false
+        },
+        {
+          "x": 1101.6546332380349,
+          "y": 712.0573609256496,
+          "hp": 80,
+          "boss": false,
+          "visible": false,
+          "key": "archer",
+          "weapon": "bow",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 1174.7565936096003,
+          "y": 740.692807449549,
+          "hp": 72,
+          "boss": false,
+          "visible": false,
+          "key": "mage",
+          "weapon": "tome",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 516.7078959955371,
+          "y": 39.997903959757366,
+          "hp": 120,
+          "boss": false,
+          "visible": false,
+          "key": "knight",
+          "weapon": "lance",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 796.9051721661267,
+          "y": 727.8513161661755,
+          "hp": 80,
+          "boss": false,
+          "visible": false,
+          "key": "archer",
+          "weapon": "bow",
+          "phase": "chase",
+          "targetPlayer": true
+        },
+        {
+          "x": 1241.3528238117067,
+          "y": 726.9503653416953,
+          "hp": 96,
+          "boss": false,
+          "visible": false,
+          "key": "soldier",
+          "weapon": "sword",
+          "phase": "chase",
+          "targetPlayer": false
+        }
+      ],
+      "potions": [],
+      "clock": 24965.133333333077,
+      "mission": 4,
+      "kills": 4,
+      "phase": "wave",
+      "wave": 1,
+      "boss": null,
+      "objective": {
+        "kind": "advance",
+        "victory": "reach-exit",
+        "label": "Clear the Valmese patrols, then reach the inland flag",
+        "x": 1184,
+        "y": 272,
+        "radius": 110
+      },
+      "pending": 4,
+      "gates": [
+        {
+          "x": 512,
+          "y": 448,
+          "radius": 96
+        },
+        {
+          "x": 832,
+          "y": 464,
+          "radius": 96
+        },
+        {
+          "x": 1184,
+          "y": 272,
+          "radius": 96
+        }
+      ],
+      "routeReached": false,
+      "rallyReady": false,
+      "width": 1280,
+      "height": 768,
+      "guard": {
+        "meter": 100,
+        "broken": false,
+        "active": false
+      },
+      "lastAttack": 26371.8,
+      "sceneTime": 27105.2,
+      "attackDelay": 732,
+      "velocity": {
+        "x": 0,
+        "y": 0
+      },
+      "profile": {
+        "weapon": "sword",
+        "range": 85,
+        "minRange": 0,
+        "damage": 41,
+        "cooldown": 320,
+        "speed": 170,
+        "description": "Sword \u00b7 close combat \u00b7 strong against axes",
+        "id": "falchion",
+        "name": "Falchion +3",
+        "type": "sword",
+        "icon": "weapon-sword",
+        "effect": "attack",
+        "allowedHeroes": [
+          "chrom"
+        ],
+        "effectiveAgainst": [
+          "dragon"
+        ],
+        "healingBonus": 0
+      },
+      "ready": true,
+      "camera": {
+        "origin": {
+          "x": 384,
+          "y": 71
+        },
+        "ex": {
+          "x": 1,
+          "y": 0
+        },
+        "ey": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "heroPositions": [
+        {
+          "hero": "chrom",
+          "x": 1106,
+          "y": 400.9708701659093,
+          "health": 103
+        },
+        {
+          "hero": "frederick",
+          "x": 1096.0000004039207,
+          "y": 386.17737287524176,
+          "health": 102
+        },
+        {
+          "hero": "virion",
+          "x": 1255.9992817691045,
+          "y": 329.17325415263156,
+          "health": 104
+        },
+        {
+          "hero": "lissa",
+          "x": 1154.2503238757374,
+          "y": 402.8633175946562,
+          "health": 74
+        }
+      ]
+    },
+    {
+      "kind": "sample",
+      "wall": 29133,
+      "arena": true,
+      "deploying": false,
+      "ended": false,
+      "health": 99,
+      "hero": "chrom",
+      "party": [
+        "chrom",
+        "frederick",
+        "virion",
+        "lissa"
+      ],
+      "states": [
+        {
+          "hero": "chrom",
+          "health": 99,
+          "max": 103,
+          "level": 5,
+          "xp": 54,
+          "slot": 0,
+          "equipped": "falchion"
+        },
+        {
+          "hero": "frederick",
+          "health": 93,
+          "max": 106,
+          "level": 5,
+          "xp": 54,
+          "slot": 0,
+          "equipped": "iron-lance"
+        },
+        {
+          "hero": "virion",
+          "health": 104,
+          "max": 104,
+          "level": 5,
+          "xp": 54,
+          "slot": 0,
+          "equipped": "iron-bow"
+        },
+        {
+          "hero": "lissa",
+          "health": 74,
+          "max": 106,
+          "level": 7,
+          "xp": 41,
+          "slot": 0,
+          "equipped": "heal"
+        }
+      ],
+      "p": {
+        "x": 1016.5717339788201,
+        "y": 542.0675613294806
+      },
+      "enemies": [
+        {
+          "x": 765.0421510594019,
+          "y": 581.9943656423851,
+          "hp": 80,
+          "boss": false,
+          "visible": true,
+          "key": "archer",
+          "weapon": "bow",
+          "phase": "recover",
+          "targetPlayer": true
+        },
+        {
+          "x": 1101.6546332380349,
+          "y": 712.0573609256496,
+          "hp": 80,
+          "boss": false,
+          "visible": true,
+          "key": "archer",
+          "weapon": "bow",
+          "phase": "chase",
+          "targetPlayer": true
+        },
+        {
+          "x": 1145.2518011224633,
+          "y": 735.7022141434713,
+          "hp": 72,
+          "boss": false,
+          "visible": true,
+          "key": "mage",
+          "weapon": "tome",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 667.9578959128811,
+          "y": 39.99999996168495,
+          "hp": 120,
+          "boss": false,
+          "visible": false,
+          "key": "knight",
+          "weapon": "lance",
+          "phase": "chase",
+          "targetPlayer": true
+        },
+        {
+          "x": 899.5713511294903,
+          "y": 727.9999079683257,
+          "hp": 80,
+          "boss": false,
+          "visible": true,
+          "key": "archer",
+          "weapon": "bow",
+          "phase": "windup",
+          "targetPlayer": true
+        },
+        {
+          "x": 1172.8284642314832,
+          "y": 703.0609310785755,
+          "hp": 96,
+          "boss": false,
+          "visible": true,
+          "key": "soldier",
+          "weapon": "sword",
+          "phase": "chase",
+          "targetPlayer": false
+        }
+      ],
+      "potions": [],
+      "clock": 26981.72333333303,
+      "mission": 4,
+      "kills": 6,
+      "phase": "wave",
+      "wave": 1,
+      "boss": null,
+      "objective": {
+        "kind": "advance",
+        "victory": "reach-exit",
+        "label": "Clear the Valmese patrols, then reach the inland flag",
+        "x": 1184,
+        "y": 272,
+        "radius": 110
+      },
+      "pending": 4,
+      "gates": [
+        {
+          "x": 512,
+          "y": 448,
+          "radius": 96
+        },
+        {
+          "x": 832,
+          "y": 464,
+          "radius": 96
+        },
+        {
+          "x": 1184,
+          "y": 272,
+          "radius": 96
+        }
+      ],
+      "routeReached": false,
+      "rallyReady": false,
+      "width": 1280,
+      "height": 768,
+      "guard": {
+        "meter": 100,
+        "broken": false,
+        "active": false
+      },
+      "lastAttack": 27138.5,
+      "sceneTime": 29121.8,
+      "attackDelay": 732,
+      "velocity": {
+        "x": 89.37829714197959,
+        "y": 89.37829714197959
+      },
+      "profile": {
+        "weapon": "sword",
+        "range": 85,
+        "minRange": 0,
+        "damage": 41,
+        "cooldown": 320,
+        "speed": 170,
+        "description": "Sword \u00b7 close combat \u00b7 strong against axes",
+        "id": "falchion",
+        "name": "Falchion +3",
+        "type": "sword",
+        "icon": "weapon-sword",
+        "effect": "attack",
+        "allowedHeroes": [
+          "chrom"
+        ],
+        "effectiveAgainst": [
+          "dragon"
+        ],
+        "healingBonus": 0
+      },
+      "ready": true,
+      "camera": {
+        "origin": {
+          "x": 384,
+          "y": 201
+        },
+        "ex": {
+          "x": 1,
+          "y": 0
+        },
+        "ey": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "heroPositions": [
+        {
+          "hero": "chrom",
+          "x": 1016.5717339788201,
+          "y": 538.0675613294806,
+          "health": 99
+        },
+        {
+          "hero": "frederick",
+          "x": 1157.4138443203235,
+          "y": 528.2385583030239,
+          "health": 93
+        },
+        {
+          "hero": "virion",
+          "x": 1160.4456666705826,
+          "y": 402.824345877768,
+          "health": 104
+        },
+        {
+          "hero": "lissa",
+          "x": 1186.7876748638296,
+          "y": 430.824345877768,
+          "health": 74
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stopped": "Explicit pilot stop request; native pause before snapshot",
+  "final": {
+    "arena": false,
+    "results": false,
+    "campaign": false,
+    "interface": {
+      "preparationEditing": false,
+      "hero": "chrom",
+      "companions": [
+        "frederick",
+        "virion",
+        "lissa"
+      ],
+      "selectionMode": "player",
+      "phase": "battle",
+      "tactical": true,
+      "ready": true,
+      "playing": true,
+      "paused": true,
+      "muted": false,
+      "settingsOpen": false,
+      "result": "",
+      "audio": {
+        "music": 0.18,
+        "effects": 1,
+        "voices": 0.6,
+        "characterVoices": true,
+        "spellEffect": "fire-cast"
+      }
+    },
+    "campaignData": {
+      "campaignId": "awakening-ten",
+      "missionId": "valm-landing",
+      "missionIndex": 4,
+      "gold": 96,
+      "members": [
+        {
+          "hero": "chrom",
+          "health": 103,
+          "progress": {
+            "level": 5,
+            "xp": 32,
+            "stats": {
+              "hp": 103,
+              "str": 22,
+              "mag": 15,
+              "skill": 13,
+              "speed": 12,
+              "luck": 13,
+              "def": 2,
+              "res": 1
+            },
+            "base": {
+              "hp": 100,
+              "str": 20,
+              "mag": 15,
+              "skill": 10,
+              "speed": 10,
+              "luck": 10,
+              "def": 0,
+              "res": 0
+            }
+          },
+          "loadout": {
+            "items": [
+              {
+                "weaponId": "falchion",
+                "uses": null,
+                "forge": 3
+              },
+              {
+                "weaponId": "iron-sword",
+                "uses": null
+              }
+            ],
+            "equippedSlot": 0
+          }
+        },
+        {
+          "hero": "frederick",
+          "health": 106,
+          "progress": {
+            "level": 5,
+            "xp": 32,
+            "stats": {
+              "hp": 106,
+              "str": 21,
+              "mag": 15,
+              "skill": 13,
+              "speed": 12,
+              "luck": 10,
+              "def": 3,
+              "res": 0
+            },
+            "base": {
+              "hp": 100,
+              "str": 20,
+              "mag": 15,
+              "skill": 10,
+              "speed": 10,
+              "luck": 10,
+              "def": 0,
+              "res": 0
+            }
+          },
+          "loadout": {
+            "items": [
+              {
+                "weaponId": "iron-lance",
+                "uses": null,
+                "forge": 2
+              },
+              {
+                "weaponId": "iron-sword",
+                "uses": null
+              },
+              {
+                "weaponId": "iron-axe",
+                "uses": null
+              }
+            ],
+            "equippedSlot": 0
+          }
+        },
+        {
+          "hero": "virion",
+          "health": 104,
+          "progress": {
+            "level": 5,
+            "xp": 32,
+            "stats": {
+              "hp": 104,
+              "str": 23,
+              "mag": 15,
+              "skill": 12,
+              "speed": 13,
+              "luck": 10,
+              "def": 1,
+              "res": 2
+            },
+            "base": {
+              "hp": 100,
+              "str": 20,
+              "mag": 15,
+              "skill": 10,
+              "speed": 10,
+              "luck": 10,
+              "def": 0,
+              "res": 0
+            }
+          },
+          "loadout": {
+            "items": [
+              {
+                "weaponId": "iron-bow",
+                "uses": null,
+                "forge": 3
+              },
+              {
+                "weaponId": "steel-bow",
+                "uses": null
+              }
+            ],
+            "equippedSlot": 0
+          }
+        },
+        {
+          "hero": "lissa",
+          "health": 106,
+          "progress": {
+            "level": 7,
+            "xp": 18,
+            "stats": {
+              "hp": 106,
+              "str": 23,
+              "mag": 18,
+              "skill": 13,
+              "speed": 15,
+              "luck": 14,
+              "def": 2,
+              "res": 5
+            },
+            "base": {
+              "hp": 100,
+              "str": 20,
+              "mag": 15,
+              "skill": 10,
+              "speed": 10,
+              "luck": 10,
+              "def": 0,
+              "res": 0
+            }
+          },
+          "loadout": {
+            "items": [
+              {
+                "weaponId": "heal",
+                "uses": null,
+                "forge": 1
+              },
+              {
+                "weaponId": "iron-axe",
+                "uses": null
+              }
+            ],
+            "equippedSlot": 0
+          }
+        }
+      ],
+      "complete": false,
+      "party": [
+        "chrom",
+        "frederick",
+        "virion",
+        "lissa"
+      ]
+    }
+  },
+  "checkpoints": {
+    "feadventures.campaign.v1": "{\"version\":2,\"savedAt\":\"2026-11-28T22:51:34.705Z\",\"campaignId\":\"awakening-ten\",\"missionId\":\"valm-landing\",\"campaign\":{\"campaignId\":\"awakening-ten\",\"missionId\":\"valm-landing\",\"missionIndex\":4,\"gold\":96,\"members\":[{\"hero\":\"chrom\",\"health\":103,\"progress\":{\"level\":5,\"xp\":32,\"stats\":{\"hp\":103,\"str\":22,\"mag\":15,\"skill\":13,\"speed\":12,\"luck\":13,\"def\":2,\"res\":1},\"base\":{\"hp\":100,\"str\":20,\"mag\":15,\"skill\":10,\"speed\":10,\"luck\":10,\"def\":0,\"res\":0}},\"loadout\":{\"items\":[{\"weaponId\":\"falchion\",\"uses\":null,\"forge\":3},{\"weaponId\":\"iron-sword\",\"uses\":null}],\"equippedSlot\":0}},{\"hero\":\"frederick\",\"health\":106,\"progress\":{\"level\":5,\"xp\":32,\"stats\":{\"hp\":106,\"str\":21,\"mag\":15,\"skill\":13,\"speed\":12,\"luck\":10,\"def\":3,\"res\":0},\"base\":{\"hp\":100,\"str\":20,\"mag\":15,\"skill\":10,\"speed\":10,\"luck\":10,\"def\":0,\"res\":0}},\"loadout\":{\"items\":[{\"weaponId\":\"iron-lance\",\"uses\":null,\"forge\":2},{\"weaponId\":\"iron-sword\",\"uses\":null},{\"weaponId\":\"iron-axe\",\"uses\":null}],\"equippedSlot\":0}},{\"hero\":\"virion\",\"health\":104,\"progress\":{\"level\":5,\"xp\":32,\"stats\":{\"hp\":104,\"str\":23,\"mag\":15,\"skill\":12,\"speed\":13,\"luck\":10,\"def\":1,\"res\":2},\"base\":{\"hp\":100,\"str\":20,\"mag\":15,\"skill\":10,\"speed\":10,\"luck\":10,\"def\":0,\"res\":0}},\"loadout\":{\"items\":[{\"weaponId\":\"iron-bow\",\"uses\":null,\"forge\":3},{\"weaponId\":\"steel-bow\",\"uses\":null}],\"equippedSlot\":0}},{\"hero\":\"lissa\",\"health\":106,\"progress\":{\"level\":7,\"xp\":18,\"stats\":{\"hp\":106,\"str\":23,\"mag\":18,\"skill\":13,\"speed\":15,\"luck\":14,\"def\":2,\"res\":5},\"base\":{\"hp\":100,\"str\":20,\"mag\":15,\"skill\":10,\"speed\":10,\"luck\":10,\"def\":0,\"res\":0}},\"loadout\":{\"items\":[{\"weaponId\":\"heal\",\"uses\":null,\"forge\":1},{\"weaponId\":\"iron-axe\",\"uses\":null}],\"equippedSlot\":0}}],\"complete\":false}}",
+    "feadventures:first-time-controls:v1": "{\"status\":\"completed\"}"
+  },
+  "elapsedMs": 29455,
+  "aborted": "Superseded before any acceptance conclusion:80ms timing was being replaced by down\u2192observe actual state change\u2192finally up. Prior80ms samples show actual attacks, but final pilot will verify every one-shot."
+}

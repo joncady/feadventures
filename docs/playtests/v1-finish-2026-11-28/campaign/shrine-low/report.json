@@ -1,0 +1,2812 @@
+{
+  "mode": "shrine-low",
+  "provenance": "Unchanged archived genuine earned stage9 preparation fixture; native loadout selection and controls. Not a newly earned full route.",
+  "events": [
+    {
+      "kind": "preparation",
+      "data": {
+        "campaignId": "awakening-ten",
+        "missionId": "grimleal-approach",
+        "missionIndex": 8,
+        "gold": 75,
+        "members": [
+          {
+            "hero": "chrom",
+            "health": 106,
+            "progress": {
+              "level": 9,
+              "xp": 75,
+              "stats": {
+                "hp": 106,
+                "str": 25,
+                "mag": 15,
+                "skill": 13,
+                "speed": 16,
+                "luck": 14,
+                "def": 1,
+                "res": 0
+              },
+              "base": {
+                "hp": 100,
+                "str": 20,
+                "mag": 15,
+                "skill": 10,
+                "speed": 10,
+                "luck": 10,
+                "def": 0,
+                "res": 0
+              }
+            },
+            "loadout": {
+              "items": [
+                {
+                  "weaponId": "falchion",
+                  "uses": null,
+                  "forge": 3
+                },
+                {
+                  "weaponId": "iron-sword",
+                  "uses": null
+                }
+              ],
+              "equippedSlot": 0
+            }
+          },
+          {
+            "hero": "frederick",
+            "health": 108,
+            "progress": {
+              "level": 9,
+              "xp": 23,
+              "stats": {
+                "hp": 108,
+                "str": 26,
+                "mag": 17,
+                "skill": 14,
+                "speed": 14,
+                "luck": 11,
+                "def": 2,
+                "res": 2
+              },
+              "base": {
+                "hp": 100,
+                "str": 20,
+                "mag": 15,
+                "skill": 10,
+                "speed": 10,
+                "luck": 10,
+                "def": 0,
+                "res": 0
+              }
+            },
+            "loadout": {
+              "items": [
+                {
+                  "weaponId": "hammer",
+                  "uses": null,
+                  "forge": 1
+                },
+                {
+                  "weaponId": "iron-sword",
+                  "uses": null
+                },
+                {
+                  "weaponId": "iron-axe",
+                  "uses": null
+                }
+              ],
+              "equippedSlot": 0
+            }
+          },
+          {
+            "hero": "virion",
+            "health": 106,
+            "progress": {
+              "level": 9,
+              "xp": 75,
+              "stats": {
+                "hp": 106,
+                "str": 24,
+                "mag": 16,
+                "skill": 16,
+                "speed": 15,
+                "luck": 12,
+                "def": 2,
+                "res": 2
+              },
+              "base": {
+                "hp": 100,
+                "str": 20,
+                "mag": 15,
+                "skill": 10,
+                "speed": 10,
+                "luck": 10,
+                "def": 0,
+                "res": 0
+              }
+            },
+            "loadout": {
+              "items": [
+                {
+                  "weaponId": "iron-bow",
+                  "uses": null,
+                  "forge": 3
+                },
+                {
+                  "weaponId": "steel-bow",
+                  "uses": null,
+                  "forge": 1
+                },
+                {
+                  "weaponId": "silver-bow",
+                  "uses": null
+                }
+              ],
+              "equippedSlot": 2
+            }
+          },
+          {
+            "hero": "lissa",
+            "health": 109,
+            "progress": {
+              "level": 12,
+              "xp": 31,
+              "stats": {
+                "hp": 109,
+                "str": 25,
+                "mag": 22,
+                "skill": 15,
+                "speed": 15,
+                "luck": 17,
+                "def": 3,
+                "res": 6
+              },
+              "base": {
+                "hp": 100,
+                "str": 20,
+                "mag": 15,
+                "skill": 10,
+                "speed": 10,
+                "luck": 10,
+                "def": 0,
+                "res": 0
+              }
+            },
+            "loadout": {
+              "items": [
+                {
+                  "weaponId": "heal",
+                  "uses": null,
+                  "forge": 2
+                },
+                {
+                  "weaponId": "iron-axe",
+                  "uses": null
+                },
+                {
+                  "weaponId": "fortify",
+                  "uses": null
+                }
+              ],
+              "equippedSlot": 0
+            }
+          }
+        ],
+        "complete": false,
+        "party": [
+          "chrom",
+          "frederick",
+          "virion",
+          "lissa"
+        ]
+      }
+    },
+    {
+      "kind": "battle-start",
+      "state": {
+        "arena": true,
+        "deploying": false,
+        "ended": false,
+        "health": 106,
+        "hero": "chrom",
+        "party": [
+          "chrom",
+          "frederick",
+          "virion",
+          "lissa"
+        ],
+        "states": [
+          {
+            "hero": "chrom",
+            "health": 106,
+            "max": 106,
+            "level": 9,
+            "xp": 75,
+            "slot": 0,
+            "equipped": "falchion"
+          },
+          {
+            "hero": "frederick",
+            "health": 108,
+            "max": 108,
+            "level": 9,
+            "xp": 23,
+            "slot": 0,
+            "equipped": "hammer"
+          },
+          {
+            "hero": "virion",
+            "health": 106,
+            "max": 106,
+            "level": 9,
+            "xp": 75,
+            "slot": 2,
+            "equipped": "silver-bow"
+          },
+          {
+            "hero": "lissa",
+            "health": 109,
+            "max": 109,
+            "level": 12,
+            "xp": 31,
+            "slot": 0,
+            "equipped": "heal"
+          }
+        ],
+        "p": {
+          "x": 480,
+          "y": 452
+        },
+        "enemies": [],
+        "potions": [],
+        "clock": 839.97,
+        "mission": 8,
+        "kills": 0,
+        "phase": "opening",
+        "wave": 0,
+        "boss": null,
+        "objective": {
+          "kind": "boss",
+          "victory": "defeat-commander",
+          "label": "Defeat Aversa and reach the Black Keep",
+          "x": 512,
+          "y": 128,
+          "radius": 96
+        },
+        "pending": 0,
+        "routeReached": false,
+        "rallyReady": true,
+        "width": 1024,
+        "height": 768,
+        "profile": {
+          "weapon": "sword",
+          "range": 85,
+          "minRange": 0,
+          "damage": 41,
+          "cooldown": 320,
+          "speed": 170,
+          "description": "Sword \u00b7 close combat \u00b7 strong against axes",
+          "id": "falchion",
+          "name": "Falchion +3",
+          "type": "sword",
+          "icon": "weapon-sword",
+          "effect": "attack",
+          "allowedHeroes": [
+            "chrom"
+          ],
+          "effectiveAgainst": [
+            "dragon"
+          ],
+          "healingBonus": 0
+        },
+        "ready": true,
+        "camera": {
+          "origin": {
+            "x": 32,
+            "y": 176
+          },
+          "ex": {
+            "x": 1,
+            "y": 0
+          },
+          "ey": {
+            "x": 0,
+            "y": 1
+          }
+        },
+        "heroPositions": [
+          {
+            "hero": "chrom",
+            "x": 480,
+            "y": 448,
+            "health": 106
+          },
+          {
+            "hero": "frederick",
+            "x": 552.2275658249023,
+            "y": 480.7422094985979,
+            "health": 108
+          },
+          {
+            "hero": "virion",
+            "x": 572.9043918511122,
+            "y": 451.9995769967279,
+            "health": 106
+          },
+          {
+            "hero": "lissa",
+            "x": 581.369885432288,
+            "y": 515.9986889561608,
+            "health": 109
+          }
+        ]
+      }
+    },
+    {
+      "kind": "sample",
+      "wall": 8185,
+      "arena": true,
+      "deploying": false,
+      "ended": false,
+      "health": 106,
+      "hero": "chrom",
+      "party": [
+        "chrom",
+        "frederick",
+        "virion",
+        "lissa"
+      ],
+      "states": [
+        {
+          "hero": "chrom",
+          "health": 106,
+          "max": 106,
+          "level": 9,
+          "xp": 75,
+          "slot": 0,
+          "equipped": "falchion"
+        },
+        {
+          "hero": "frederick",
+          "health": 108,
+          "max": 108,
+          "level": 9,
+          "xp": 23,
+          "slot": 0,
+          "equipped": "hammer"
+        },
+        {
+          "hero": "virion",
+          "health": 106,
+          "max": 106,
+          "level": 9,
+          "xp": 75,
+          "slot": 2,
+          "equipped": "silver-bow"
+        },
+        {
+          "hero": "lissa",
+          "health": 109,
+          "max": 109,
+          "level": 12,
+          "xp": 31,
+          "slot": 0,
+          "equipped": "heal"
+        }
+      ],
+      "p": {
+        "x": 480,
+        "y": 452
+      },
+      "enemies": [],
+      "potions": [],
+      "clock": 966.6200000000001,
+      "mission": 8,
+      "kills": 0,
+      "phase": "opening",
+      "wave": 0,
+      "boss": null,
+      "objective": {
+        "kind": "boss",
+        "victory": "defeat-commander",
+        "label": "Defeat Aversa and reach the Black Keep",
+        "x": 512,
+        "y": 128,
+        "radius": 96
+      },
+      "pending": 0,
+      "routeReached": false,
+      "rallyReady": true,
+      "width": 1024,
+      "height": 768,
+      "profile": {
+        "weapon": "sword",
+        "range": 85,
+        "minRange": 0,
+        "damage": 41,
+        "cooldown": 320,
+        "speed": 170,
+        "description": "Sword \u00b7 close combat \u00b7 strong against axes",
+        "id": "falchion",
+        "name": "Falchion +3",
+        "type": "sword",
+        "icon": "weapon-sword",
+        "effect": "attack",
+        "allowedHeroes": [
+          "chrom"
+        ],
+        "effectiveAgainst": [
+          "dragon"
+        ],
+        "healingBonus": 0
+      },
+      "ready": true,
+      "camera": {
+        "origin": {
+          "x": 32,
+          "y": 176
+        },
+        "ex": {
+          "x": 1,
+          "y": 0
+        },
+        "ey": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "heroPositions": [
+        {
+          "hero": "chrom",
+          "x": 480,
+          "y": 448,
+          "health": 106
+        },
+        {
+          "hero": "frederick",
+          "x": 562.4905599584205,
+          "y": 483.56681100417563,
+          "health": 108
+        },
+        {
+          "hero": "virion",
+          "x": 558.3845251874181,
+          "y": 451.9998708082462,
+          "health": 106
+        },
+        {
+          "hero": "lissa",
+          "x": 595.8897520677384,
+          "y": 515.9996054747519,
+          "health": 109
+        }
+      ]
+    },
+    {
+      "kind": "sample",
+      "wall": 10554,
+      "arena": true,
+      "deploying": false,
+      "ended": false,
+      "health": 106,
+      "hero": "chrom",
+      "party": [
+        "chrom",
+        "frederick",
+        "virion",
+        "lissa"
+      ],
+      "states": [
+        {
+          "hero": "chrom",
+          "health": 106,
+          "max": 106,
+          "level": 9,
+          "xp": 75,
+          "slot": 0,
+          "equipped": "falchion"
+        },
+        {
+          "hero": "frederick",
+          "health": 108,
+          "max": 108,
+          "level": 9,
+          "xp": 23,
+          "slot": 0,
+          "equipped": "hammer"
+        },
+        {
+          "hero": "virion",
+          "health": 106,
+          "max": 106,
+          "level": 9,
+          "xp": 75,
+          "slot": 2,
+          "equipped": "silver-bow"
+        },
+        {
+          "hero": "lissa",
+          "health": 109,
+          "max": 109,
+          "level": 12,
+          "xp": 31,
+          "slot": 0,
+          "equipped": "heal"
+        }
+      ],
+      "p": {
+        "x": 528.8297373160199,
+        "y": 679.12921194806
+      },
+      "enemies": [],
+      "potions": [],
+      "clock": 3333.1699999999987,
+      "mission": 8,
+      "kills": 0,
+      "phase": "opening",
+      "wave": 0,
+      "boss": null,
+      "objective": {
+        "kind": "boss",
+        "victory": "defeat-commander",
+        "label": "Defeat Aversa and reach the Black Keep",
+        "x": 512,
+        "y": 128,
+        "radius": 96
+      },
+      "pending": 0,
+      "routeReached": false,
+      "rallyReady": true,
+      "width": 1024,
+      "height": 768,
+      "profile": {
+        "weapon": "sword",
+        "range": 85,
+        "minRange": 0,
+        "damage": 41,
+        "cooldown": 320,
+        "speed": 170,
+        "description": "Sword \u00b7 close combat \u00b7 strong against axes",
+        "id": "falchion",
+        "name": "Falchion +3",
+        "type": "sword",
+        "icon": "weapon-sword",
+        "effect": "attack",
+        "allowedHeroes": [
+          "chrom"
+        ],
+        "effectiveAgainst": [
+          "dragon"
+        ],
+        "healingBonus": 0
+      },
+      "ready": true,
+      "camera": {
+        "origin": {
+          "x": 32,
+          "y": 224
+        },
+        "ex": {
+          "x": 1,
+          "y": 0
+        },
+        "ey": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "heroPositions": [
+        {
+          "hero": "chrom",
+          "x": 528.8297373160199,
+          "y": 675.12921194806,
+          "health": 106
+        },
+        {
+          "hero": "frederick",
+          "x": 647.9768861551557,
+          "y": 584.3631475683115,
+          "health": 108
+        },
+        {
+          "hero": "virion",
+          "x": 485.04180851407244,
+          "y": 655.4662664872428,
+          "health": 106
+        },
+        {
+          "hero": "lissa",
+          "x": 655.0006176855804,
+          "y": 426.8015659882751,
+          "health": 109
+        }
+      ]
+    },
+    {
+      "kind": "sample",
+      "wall": 12904,
+      "arena": true,
+      "deploying": false,
+      "ended": false,
+      "health": 106,
+      "hero": "chrom",
+      "party": [
+        "chrom",
+        "frederick",
+        "virion",
+        "lissa"
+      ],
+      "states": [
+        {
+          "hero": "chrom",
+          "health": 106,
+          "max": 106,
+          "level": 9,
+          "xp": 75,
+          "slot": 0,
+          "equipped": "falchion"
+        },
+        {
+          "hero": "frederick",
+          "health": 108,
+          "max": 108,
+          "level": 9,
+          "xp": 23,
+          "slot": 0,
+          "equipped": "hammer"
+        },
+        {
+          "hero": "virion",
+          "health": 106,
+          "max": 106,
+          "level": 9,
+          "xp": 75,
+          "slot": 2,
+          "equipped": "silver-bow"
+        },
+        {
+          "hero": "lissa",
+          "health": 109,
+          "max": 109,
+          "level": 12,
+          "xp": 31,
+          "slot": 0,
+          "equipped": "heal"
+        }
+      ],
+      "p": {
+        "x": 565.0540605565886,
+        "y": 704.1535351886287
+      },
+      "enemies": [
+        {
+          "x": 199.65255554473538,
+          "y": 119.33670898361729,
+          "hp": 103,
+          "boss": false,
+          "visible": false,
+          "key": "mage",
+          "weapon": "tome",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 976.4445160361845,
+          "y": 149.0940446293018,
+          "hp": 103,
+          "boss": false,
+          "visible": false,
+          "key": "mage",
+          "weapon": "tome",
+          "phase": "chase",
+          "targetPlayer": false
+        }
+      ],
+      "potions": [],
+      "clock": 5658.129999999998,
+      "mission": 8,
+      "kills": 0,
+      "phase": "wave",
+      "wave": 1,
+      "boss": null,
+      "objective": {
+        "kind": "boss",
+        "victory": "defeat-commander",
+        "label": "Defeat Aversa and reach the Black Keep",
+        "x": 512,
+        "y": 128,
+        "radius": 96
+      },
+      "pending": 14,
+      "routeReached": false,
+      "rallyReady": true,
+      "width": 1024,
+      "height": 768,
+      "profile": {
+        "weapon": "sword",
+        "range": 85,
+        "minRange": 0,
+        "damage": 41,
+        "cooldown": 320,
+        "speed": 170,
+        "description": "Sword \u00b7 close combat \u00b7 strong against axes",
+        "id": "falchion",
+        "name": "Falchion +3",
+        "type": "sword",
+        "icon": "weapon-sword",
+        "effect": "attack",
+        "allowedHeroes": [
+          "chrom"
+        ],
+        "effectiveAgainst": [
+          "dragon"
+        ],
+        "healingBonus": 0
+      },
+      "ready": true,
+      "camera": {
+        "origin": {
+          "x": 42,
+          "y": 224
+        },
+        "ex": {
+          "x": 1,
+          "y": 0
+        },
+        "ey": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "heroPositions": [
+        {
+          "hero": "chrom",
+          "x": 565.0540605565886,
+          "y": 700.1535351886287,
+          "health": 106
+        },
+        {
+          "hero": "frederick",
+          "x": 693.3331391837261,
+          "y": 703.6435692796404,
+          "health": 108
+        },
+        {
+          "hero": "virion",
+          "x": 476.2371990150461,
+          "y": 700.0396721014395,
+          "health": 106
+        },
+        {
+          "hero": "lissa",
+          "x": 646.1475270403425,
+          "y": 497.42280703132366,
+          "health": 109
+        }
+      ]
+    },
+    {
+      "kind": "sample",
+      "wall": 14929,
+      "arena": true,
+      "deploying": false,
+      "ended": false,
+      "health": 106,
+      "hero": "chrom",
+      "party": [
+        "chrom",
+        "frederick",
+        "virion",
+        "lissa"
+      ],
+      "states": [
+        {
+          "hero": "chrom",
+          "health": 106,
+          "max": 106,
+          "level": 9,
+          "xp": 75,
+          "slot": 0,
+          "equipped": "falchion"
+        },
+        {
+          "hero": "frederick",
+          "health": 108,
+          "max": 108,
+          "level": 9,
+          "xp": 23,
+          "slot": 0,
+          "equipped": "hammer"
+        },
+        {
+          "hero": "virion",
+          "health": 106,
+          "max": 106,
+          "level": 9,
+          "xp": 75,
+          "slot": 2,
+          "equipped": "silver-bow"
+        },
+        {
+          "hero": "lissa",
+          "health": 109,
+          "max": 109,
+          "level": 12,
+          "xp": 31,
+          "slot": 0,
+          "equipped": "heal"
+        }
+      ],
+      "p": {
+        "x": 551.9983837971572,
+        "y": 697.8178584291973
+      },
+      "enemies": [
+        {
+          "x": 301.31025585154737,
+          "y": 119.99967598691134,
+          "hp": 103,
+          "boss": false,
+          "visible": false,
+          "key": "mage",
+          "weapon": "tome",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 983.9793442815933,
+          "y": 228.89367163813876,
+          "hp": 103,
+          "boss": false,
+          "visible": false,
+          "key": "mage",
+          "weapon": "tome",
+          "phase": "windup",
+          "targetPlayer": false
+        },
+        {
+          "x": 260.9578912893542,
+          "y": 119.99945680790653,
+          "hp": 173,
+          "boss": false,
+          "visible": false,
+          "key": "knight",
+          "weapon": "lance",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 579.1401786138614,
+          "y": 39.92336952413732,
+          "hp": 103,
+          "boss": false,
+          "visible": false,
+          "key": "mage",
+          "weapon": "tome",
+          "phase": "chase",
+          "targetPlayer": false
+        }
+      ],
+      "potions": [],
+      "clock": 7694.689999999996,
+      "mission": 8,
+      "kills": 0,
+      "phase": "wave",
+      "wave": 1,
+      "boss": null,
+      "objective": {
+        "kind": "boss",
+        "victory": "defeat-commander",
+        "label": "Defeat Aversa and reach the Black Keep",
+        "x": 512,
+        "y": 128,
+        "radius": 96
+      },
+      "pending": 12,
+      "routeReached": false,
+      "rallyReady": true,
+      "width": 1024,
+      "height": 768,
+      "profile": {
+        "weapon": "sword",
+        "range": 85,
+        "minRange": 0,
+        "damage": 41,
+        "cooldown": 320,
+        "speed": 170,
+        "description": "Sword \u00b7 close combat \u00b7 strong against axes",
+        "id": "falchion",
+        "name": "Falchion +3",
+        "type": "sword",
+        "icon": "weapon-sword",
+        "effect": "attack",
+        "allowedHeroes": [
+          "chrom"
+        ],
+        "effectiveAgainst": [
+          "dragon"
+        ],
+        "healingBonus": 0
+      },
+      "ready": true,
+      "camera": {
+        "origin": {
+          "x": 47,
+          "y": 224
+        },
+        "ex": {
+          "x": 1,
+          "y": 0
+        },
+        "ey": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "heroPositions": [
+        {
+          "hero": "chrom",
+          "x": 551.9983837971572,
+          "y": 693.8178584291973,
+          "health": 106
+        },
+        {
+          "hero": "frederick",
+          "x": 693.3331391837261,
+          "y": 703.6435692796404,
+          "health": 108
+        },
+        {
+          "hero": "virion",
+          "x": 476.2371990150461,
+          "y": 700.0396721014395,
+          "health": 106
+        },
+        {
+          "hero": "lissa",
+          "x": 646.1475270403425,
+          "y": 497.42280703132366,
+          "health": 109
+        }
+      ]
+    },
+    {
+      "kind": "sample",
+      "wall": 17243,
+      "arena": true,
+      "deploying": false,
+      "ended": false,
+      "health": 106,
+      "hero": "chrom",
+      "party": [
+        "chrom",
+        "frederick",
+        "virion",
+        "lissa"
+      ],
+      "states": [
+        {
+          "hero": "chrom",
+          "health": 106,
+          "max": 106,
+          "level": 9,
+          "xp": 75,
+          "slot": 0,
+          "equipped": "falchion"
+        },
+        {
+          "hero": "frederick",
+          "health": 108,
+          "max": 108,
+          "level": 9,
+          "xp": 23,
+          "slot": 0,
+          "equipped": "hammer"
+        },
+        {
+          "hero": "virion",
+          "health": 106,
+          "max": 106,
+          "level": 9,
+          "xp": 75,
+          "slot": 2,
+          "equipped": "silver-bow"
+        },
+        {
+          "hero": "lissa",
+          "health": 109,
+          "max": 109,
+          "level": 12,
+          "xp": 31,
+          "slot": 0,
+          "equipped": "heal"
+        }
+      ],
+      "p": {
+        "x": 532.2886464811374,
+        "y": 654.8075957452168
+      },
+      "enemies": [
+        {
+          "x": 347.91558213646005,
+          "y": 136.03077980510824,
+          "hp": 103,
+          "boss": false,
+          "visible": false,
+          "key": "mage",
+          "weapon": "tome",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 983.9793442815933,
+          "y": 228.89367163813876,
+          "hp": 103,
+          "boss": false,
+          "visible": false,
+          "key": "mage",
+          "weapon": "tome",
+          "phase": "windup",
+          "targetPlayer": false
+        },
+        {
+          "x": 319.91558213646005,
+          "y": 140.68425236248558,
+          "hp": 173,
+          "boss": false,
+          "visible": false,
+          "key": "knight",
+          "weapon": "lance",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 663.078255872218,
+          "y": 84.02194303422746,
+          "hp": 103,
+          "boss": false,
+          "visible": false,
+          "key": "mage",
+          "weapon": "tome",
+          "phase": "chase",
+          "targetPlayer": false
+        }
+      ],
+      "potions": [],
+      "clock": 10017.929999999993,
+      "mission": 8,
+      "kills": 0,
+      "phase": "wave",
+      "wave": 1,
+      "boss": null,
+      "objective": {
+        "kind": "boss",
+        "victory": "defeat-commander",
+        "label": "Defeat Aversa and reach the Black Keep",
+        "x": 512,
+        "y": 128,
+        "radius": 96
+      },
+      "pending": 12,
+      "routeReached": false,
+      "rallyReady": true,
+      "width": 1024,
+      "height": 768,
+      "profile": {
+        "weapon": "sword",
+        "range": 85,
+        "minRange": 0,
+        "damage": 41,
+        "cooldown": 320,
+        "speed": 170,
+        "description": "Sword \u00b7 close combat \u00b7 strong against axes",
+        "id": "falchion",
+        "name": "Falchion +3",
+        "type": "sword",
+        "icon": "weapon-sword",
+        "effect": "attack",
+        "allowedHeroes": [
+          "chrom"
+        ],
+        "effectiveAgainst": [
+          "dragon"
+        ],
+        "healingBonus": 0
+      },
+      "ready": true,
+      "camera": {
+        "origin": {
+          "x": 47,
+          "y": 224
+        },
+        "ex": {
+          "x": 1,
+          "y": 0
+        },
+        "ey": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "heroPositions": [
+        {
+          "hero": "chrom",
+          "x": 532.2886464811374,
+          "y": 650.8075957452168,
+          "health": 106
+        },
+        {
+          "hero": "frederick",
+          "x": 693.3331391837261,
+          "y": 703.6435692796404,
+          "health": 108
+        },
+        {
+          "hero": "virion",
+          "x": 476.2371990150461,
+          "y": 700.0396721014395,
+          "health": 106
+        },
+        {
+          "hero": "lissa",
+          "x": 646.1475270403425,
+          "y": 497.42280703132366,
+          "health": 109
+        }
+      ]
+    },
+    {
+      "kind": "sample",
+      "wall": 19413,
+      "arena": true,
+      "deploying": false,
+      "ended": false,
+      "health": 106,
+      "hero": "chrom",
+      "party": [
+        "chrom",
+        "frederick",
+        "virion",
+        "lissa"
+      ],
+      "states": [
+        {
+          "hero": "chrom",
+          "health": 106,
+          "max": 106,
+          "level": 9,
+          "xp": 75,
+          "slot": 0,
+          "equipped": "falchion"
+        },
+        {
+          "hero": "frederick",
+          "health": 108,
+          "max": 108,
+          "level": 9,
+          "xp": 23,
+          "slot": 0,
+          "equipped": "hammer"
+        },
+        {
+          "hero": "virion",
+          "health": 106,
+          "max": 106,
+          "level": 9,
+          "xp": 75,
+          "slot": 2,
+          "equipped": "silver-bow"
+        },
+        {
+          "hero": "lissa",
+          "health": 109,
+          "max": 109,
+          "level": 12,
+          "xp": 31,
+          "slot": 0,
+          "equipped": "heal"
+        }
+      ],
+      "p": {
+        "x": 532.2886464811374,
+        "y": 650.3275957452167
+      },
+      "enemies": [
+        {
+          "x": 409.2996513735455,
+          "y": 136.00002689214512,
+          "hp": 103,
+          "boss": false,
+          "visible": false,
+          "key": "mage",
+          "weapon": "tome",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 983.9793442815933,
+          "y": 228.89367163813876,
+          "hp": 94,
+          "boss": false,
+          "visible": false,
+          "key": "mage",
+          "weapon": "tome",
+          "phase": "windup",
+          "targetPlayer": false
+        },
+        {
+          "x": 422.83669131494844,
+          "y": 168.00115644490612,
+          "hp": 173,
+          "boss": false,
+          "visible": false,
+          "key": "knight",
+          "weapon": "lance",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 664.0937153950961,
+          "y": 138.16631093873173,
+          "hp": 103,
+          "boss": false,
+          "visible": false,
+          "key": "mage",
+          "weapon": "tome",
+          "phase": "chase",
+          "targetPlayer": false
+        }
+      ],
+      "potions": [],
+      "clock": 12199.529999999992,
+      "mission": 8,
+      "kills": 0,
+      "phase": "wave",
+      "wave": 1,
+      "boss": null,
+      "objective": {
+        "kind": "boss",
+        "victory": "defeat-commander",
+        "label": "Defeat Aversa and reach the Black Keep",
+        "x": 512,
+        "y": 128,
+        "radius": 96
+      },
+      "pending": 12,
+      "routeReached": false,
+      "rallyReady": true,
+      "width": 1024,
+      "height": 768,
+      "profile": {
+        "weapon": "sword",
+        "range": 85,
+        "minRange": 0,
+        "damage": 41,
+        "cooldown": 320,
+        "speed": 170,
+        "description": "Sword \u00b7 close combat \u00b7 strong against axes",
+        "id": "falchion",
+        "name": "Falchion +3",
+        "type": "sword",
+        "icon": "weapon-sword",
+        "effect": "attack",
+        "allowedHeroes": [
+          "chrom"
+        ],
+        "effectiveAgainst": [
+          "dragon"
+        ],
+        "healingBonus": 0
+      },
+      "ready": true,
+      "camera": {
+        "origin": {
+          "x": 47,
+          "y": 224
+        },
+        "ex": {
+          "x": 1,
+          "y": 0
+        },
+        "ey": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "heroPositions": [
+        {
+          "hero": "chrom",
+          "x": 532.2886464811374,
+          "y": 646.3275957452167,
+          "health": 106
+        },
+        {
+          "hero": "frederick",
+          "x": 693.3331391837261,
+          "y": 703.6435692796404,
+          "health": 108
+        },
+        {
+          "hero": "virion",
+          "x": 476.2371990150461,
+          "y": 700.0396721014395,
+          "health": 106
+        },
+        {
+          "hero": "lissa",
+          "x": 807.388364896743,
+          "y": 384.3093987853854,
+          "health": 109
+        }
+      ]
+    },
+    {
+      "kind": "sample",
+      "wall": 21551,
+      "arena": true,
+      "deploying": false,
+      "ended": false,
+      "health": 106,
+      "hero": "chrom",
+      "party": [
+        "chrom",
+        "frederick",
+        "virion",
+        "lissa"
+      ],
+      "states": [
+        {
+          "hero": "chrom",
+          "health": 106,
+          "max": 106,
+          "level": 9,
+          "xp": 75,
+          "slot": 0,
+          "equipped": "falchion"
+        },
+        {
+          "hero": "frederick",
+          "health": 108,
+          "max": 108,
+          "level": 9,
+          "xp": 23,
+          "slot": 0,
+          "equipped": "hammer"
+        },
+        {
+          "hero": "virion",
+          "health": 106,
+          "max": 106,
+          "level": 9,
+          "xp": 75,
+          "slot": 2,
+          "equipped": "silver-bow"
+        },
+        {
+          "hero": "lissa",
+          "health": 109,
+          "max": 109,
+          "level": 12,
+          "xp": 32,
+          "slot": 0,
+          "equipped": "heal"
+        }
+      ],
+      "p": {
+        "x": 532.2886464811374,
+        "y": 704.087595745217
+      },
+      "enemies": [
+        {
+          "x": 515.9663180401953,
+          "y": 136.00000001019794,
+          "hp": 103,
+          "boss": false,
+          "visible": false,
+          "key": "mage",
+          "weapon": "tome",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 983.9793442815933,
+          "y": 228.89367163813876,
+          "hp": 85,
+          "boss": false,
+          "visible": false,
+          "key": "mage",
+          "weapon": "tome",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 582.8366912882162,
+          "y": 168.00000000688027,
+          "hp": 173,
+          "boss": false,
+          "visible": false,
+          "key": "knight",
+          "weapon": "lance",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 664.0937153950961,
+          "y": 138.16631093873173,
+          "hp": 103,
+          "boss": false,
+          "visible": false,
+          "key": "mage",
+          "weapon": "tome",
+          "phase": "recover",
+          "targetPlayer": false
+        },
+        {
+          "x": 199.9972425380555,
+          "y": 224.72133550440654,
+          "hp": 92,
+          "boss": false,
+          "visible": false,
+          "key": "assassin",
+          "weapon": "sword",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 971,
+          "y": 147,
+          "hp": 115,
+          "boss": false,
+          "visible": false,
+          "key": "archer",
+          "weapon": "bow",
+          "phase": "recover",
+          "targetPlayer": false
+        },
+        {
+          "x": 152.71515051741477,
+          "y": 118.11436307093221,
+          "hp": 103,
+          "boss": false,
+          "visible": false,
+          "key": "mage",
+          "weapon": "tome",
+          "phase": "chase",
+          "targetPlayer": false
+        }
+      ],
+      "potions": [],
+      "clock": 14319.409999999989,
+      "mission": 8,
+      "kills": 0,
+      "phase": "wave",
+      "wave": 1,
+      "boss": null,
+      "objective": {
+        "kind": "boss",
+        "victory": "defeat-commander",
+        "label": "Defeat Aversa and reach the Black Keep",
+        "x": 512,
+        "y": 128,
+        "radius": 96
+      },
+      "pending": 9,
+      "routeReached": false,
+      "rallyReady": true,
+      "width": 1024,
+      "height": 768,
+      "profile": {
+        "weapon": "sword",
+        "range": 85,
+        "minRange": 0,
+        "damage": 41,
+        "cooldown": 320,
+        "speed": 170,
+        "description": "Sword \u00b7 close combat \u00b7 strong against axes",
+        "id": "falchion",
+        "name": "Falchion +3",
+        "type": "sword",
+        "icon": "weapon-sword",
+        "effect": "attack",
+        "allowedHeroes": [
+          "chrom"
+        ],
+        "effectiveAgainst": [
+          "dragon"
+        ],
+        "healingBonus": 0
+      },
+      "ready": true,
+      "camera": {
+        "origin": {
+          "x": 47,
+          "y": 224
+        },
+        "ex": {
+          "x": 1,
+          "y": 0
+        },
+        "ey": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "heroPositions": [
+        {
+          "hero": "chrom",
+          "x": 532.2886464811374,
+          "y": 700.087595745217,
+          "health": 106
+        },
+        {
+          "hero": "frederick",
+          "x": 693.3331391837261,
+          "y": 703.6435692796404,
+          "health": 108
+        },
+        {
+          "hero": "virion",
+          "x": 476.2371990150461,
+          "y": 700.0396721014395,
+          "health": 106
+        },
+        {
+          "hero": "lissa",
+          "x": 864.8434327096367,
+          "y": 339.2493235616407,
+          "health": 109
+        }
+      ]
+    },
+    {
+      "kind": "sample",
+      "wall": 24015,
+      "arena": true,
+      "deploying": false,
+      "ended": false,
+      "health": 106,
+      "hero": "chrom",
+      "party": [
+        "chrom",
+        "frederick",
+        "virion",
+        "lissa"
+      ],
+      "states": [
+        {
+          "hero": "chrom",
+          "health": 106,
+          "max": 106,
+          "level": 9,
+          "xp": 75,
+          "slot": 0,
+          "equipped": "falchion"
+        },
+        {
+          "hero": "frederick",
+          "health": 108,
+          "max": 108,
+          "level": 9,
+          "xp": 23,
+          "slot": 0,
+          "equipped": "hammer"
+        },
+        {
+          "hero": "virion",
+          "health": 106,
+          "max": 106,
+          "level": 9,
+          "xp": 75,
+          "slot": 2,
+          "equipped": "silver-bow"
+        },
+        {
+          "hero": "lissa",
+          "health": 101,
+          "max": 109,
+          "level": 12,
+          "xp": 33,
+          "slot": 0,
+          "equipped": "heal"
+        }
+      ],
+      "p": {
+        "x": 483.24703027829423,
+        "y": 535.9010908348828
+      },
+      "enemies": [
+        {
+          "x": 605.7270900798751,
+          "y": 146.265866558276,
+          "hp": 103,
+          "boss": false,
+          "visible": false,
+          "key": "mage",
+          "weapon": "tome",
+          "phase": "windup",
+          "targetPlayer": false
+        },
+        {
+          "x": 983.9793442815933,
+          "y": 228.89367163813876,
+          "hp": 67,
+          "boss": false,
+          "visible": false,
+          "key": "mage",
+          "weapon": "tome",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 742.0456286538009,
+          "y": 246.50555684893123,
+          "hp": 173,
+          "boss": false,
+          "visible": true,
+          "key": "knight",
+          "weapon": "lance",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 664.0937153950961,
+          "y": 138.16631093873173,
+          "hp": 103,
+          "boss": false,
+          "visible": false,
+          "key": "mage",
+          "weapon": "tome",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 222.02857508469157,
+          "y": 471.1499172404943,
+          "hp": 92,
+          "boss": false,
+          "visible": true,
+          "key": "assassin",
+          "weapon": "sword",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 971,
+          "y": 147,
+          "hp": 115,
+          "boss": false,
+          "visible": false,
+          "key": "archer",
+          "weapon": "bow",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 247.56257245677116,
+          "y": 152.07997113134695,
+          "hp": 103,
+          "boss": false,
+          "visible": false,
+          "key": "mage",
+          "weapon": "tome",
+          "phase": "chase",
+          "targetPlayer": true
+        },
+        {
+          "x": 623.2297750423486,
+          "y": 118.265866558276,
+          "hp": 138,
+          "boss": false,
+          "visible": false,
+          "key": "soldier",
+          "weapon": "sword",
+          "phase": "chase",
+          "targetPlayer": false
+        }
+      ],
+      "potions": [],
+      "clock": 16814.30999999999,
+      "mission": 8,
+      "kills": 0,
+      "phase": "wave",
+      "wave": 1,
+      "boss": null,
+      "objective": {
+        "kind": "boss",
+        "victory": "defeat-commander",
+        "label": "Defeat Aversa and reach the Black Keep",
+        "x": 512,
+        "y": 128,
+        "radius": 96
+      },
+      "pending": 8,
+      "routeReached": false,
+      "rallyReady": true,
+      "width": 1024,
+      "height": 768,
+      "profile": {
+        "weapon": "sword",
+        "range": 85,
+        "minRange": 0,
+        "damage": 41,
+        "cooldown": 320,
+        "speed": 170,
+        "description": "Sword \u00b7 close combat \u00b7 strong against axes",
+        "id": "falchion",
+        "name": "Falchion +3",
+        "type": "sword",
+        "icon": "weapon-sword",
+        "effect": "attack",
+        "allowedHeroes": [
+          "chrom"
+        ],
+        "effectiveAgainst": [
+          "dragon"
+        ],
+        "healingBonus": 0
+      },
+      "ready": true,
+      "camera": {
+        "origin": {
+          "x": 47,
+          "y": 224
+        },
+        "ex": {
+          "x": 1,
+          "y": 0
+        },
+        "ey": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "heroPositions": [
+        {
+          "hero": "chrom",
+          "x": 483.24703027829423,
+          "y": 531.9010908348828,
+          "health": 106
+        },
+        {
+          "hero": "frederick",
+          "x": 666.8238586059606,
+          "y": 686.5245088913344,
+          "health": 108
+        },
+        {
+          "hero": "virion",
+          "x": 358.15670366722185,
+          "y": 707.999292764786,
+          "health": 106
+        },
+        {
+          "hero": "lissa",
+          "x": 874.3986785097187,
+          "y": 333.7349812194282,
+          "health": 101
+        }
+      ]
+    },
+    {
+      "kind": "sample",
+      "wall": 26393,
+      "arena": true,
+      "deploying": false,
+      "ended": false,
+      "health": 106,
+      "hero": "chrom",
+      "party": [
+        "chrom",
+        "frederick",
+        "virion",
+        "lissa"
+      ],
+      "states": [
+        {
+          "hero": "chrom",
+          "health": 106,
+          "max": 106,
+          "level": 9,
+          "xp": 75,
+          "slot": 0,
+          "equipped": "falchion"
+        },
+        {
+          "hero": "frederick",
+          "health": 108,
+          "max": 108,
+          "level": 9,
+          "xp": 23,
+          "slot": 0,
+          "equipped": "hammer"
+        },
+        {
+          "hero": "virion",
+          "health": 106,
+          "max": 106,
+          "level": 9,
+          "xp": 75,
+          "slot": 2,
+          "equipped": "silver-bow"
+        },
+        {
+          "hero": "lissa",
+          "health": 93,
+          "max": 109,
+          "level": 12,
+          "xp": 33,
+          "slot": 0,
+          "equipped": "heal"
+        }
+      ],
+      "p": {
+        "x": 708.1635552381092,
+        "y": 754
+      },
+      "enemies": [
+        {
+          "x": 618.9051238640975,
+          "y": 155.1484062506333,
+          "hp": 103,
+          "boss": false,
+          "visible": false,
+          "key": "mage",
+          "weapon": "tome",
+          "phase": "windup",
+          "targetPlayer": false
+        },
+        {
+          "x": 983.9793442815933,
+          "y": 177.55206905032182,
+          "hp": 58,
+          "boss": false,
+          "visible": false,
+          "key": "mage",
+          "weapon": "tome",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 825.1890172906159,
+          "y": 302.6618071005207,
+          "hp": 173,
+          "boss": false,
+          "visible": true,
+          "key": "knight",
+          "weapon": "lance",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 692.0396124854839,
+          "y": 138.16631093873173,
+          "hp": 103,
+          "boss": false,
+          "visible": false,
+          "key": "mage",
+          "weapon": "tome",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 232.32764926014585,
+          "y": 530.2593840891182,
+          "hp": 74,
+          "boss": false,
+          "visible": true,
+          "key": "assassin",
+          "weapon": "sword",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 971,
+          "y": 147,
+          "hp": 115,
+          "boss": false,
+          "visible": false,
+          "key": "archer",
+          "weapon": "bow",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 200.2645769692127,
+          "y": 195.8643212379368,
+          "hp": 103,
+          "boss": false,
+          "visible": false,
+          "key": "mage",
+          "weapon": "tome",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 702.8034344522808,
+          "y": 207.03164878232639,
+          "hp": 138,
+          "boss": false,
+          "visible": false,
+          "key": "soldier",
+          "weapon": "sword",
+          "phase": "chase",
+          "targetPlayer": false
+        }
+      ],
+      "potions": [],
+      "clock": 19175.89999999998,
+      "mission": 8,
+      "kills": 0,
+      "phase": "wave",
+      "wave": 1,
+      "boss": null,
+      "objective": {
+        "kind": "boss",
+        "victory": "defeat-commander",
+        "label": "Defeat Aversa and reach the Black Keep",
+        "x": 512,
+        "y": 128,
+        "radius": 96
+      },
+      "pending": 8,
+      "routeReached": false,
+      "rallyReady": false,
+      "width": 1024,
+      "height": 768,
+      "profile": {
+        "weapon": "sword",
+        "range": 85,
+        "minRange": 0,
+        "damage": 41,
+        "cooldown": 320,
+        "speed": 170,
+        "description": "Sword \u00b7 close combat \u00b7 strong against axes",
+        "id": "falchion",
+        "name": "Falchion +3",
+        "type": "sword",
+        "icon": "weapon-sword",
+        "effect": "attack",
+        "allowedHeroes": [
+          "chrom"
+        ],
+        "effectiveAgainst": [
+          "dragon"
+        ],
+        "healingBonus": 0
+      },
+      "ready": true,
+      "camera": {
+        "origin": {
+          "x": 128,
+          "y": 224
+        },
+        "ex": {
+          "x": 1,
+          "y": 0
+        },
+        "ey": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "heroPositions": [
+        {
+          "hero": "chrom",
+          "x": 708.1635552381092,
+          "y": 750,
+          "health": 106
+        },
+        {
+          "hero": "frederick",
+          "x": 710.0102149861755,
+          "y": 703.927828984426,
+          "health": 108
+        },
+        {
+          "hero": "virion",
+          "x": 514.9613699304621,
+          "y": 726.8809007199183,
+          "health": 106
+        },
+        {
+          "hero": "lissa",
+          "x": 765.4371876191673,
+          "y": 324.0000200471849,
+          "health": 93
+        }
+      ]
+    },
+    {
+      "kind": "sample",
+      "wall": 28472,
+      "arena": true,
+      "deploying": false,
+      "ended": false,
+      "health": 106,
+      "hero": "chrom",
+      "party": [
+        "chrom",
+        "frederick",
+        "virion",
+        "lissa"
+      ],
+      "states": [
+        {
+          "hero": "chrom",
+          "health": 106,
+          "max": 106,
+          "level": 9,
+          "xp": 75,
+          "slot": 0,
+          "equipped": "falchion"
+        },
+        {
+          "hero": "frederick",
+          "health": 108,
+          "max": 108,
+          "level": 9,
+          "xp": 23,
+          "slot": 0,
+          "equipped": "hammer"
+        },
+        {
+          "hero": "virion",
+          "health": 106,
+          "max": 106,
+          "level": 9,
+          "xp": 75,
+          "slot": 2,
+          "equipped": "silver-bow"
+        },
+        {
+          "hero": "lissa",
+          "health": 109,
+          "max": 109,
+          "level": 12,
+          "xp": 34,
+          "slot": 0,
+          "equipped": "heal"
+        }
+      ],
+      "p": {
+        "x": 593.4652927582017,
+        "y": 605.0593132158281
+      },
+      "enemies": [
+        {
+          "x": 639.5188503033418,
+          "y": 152.59632234389852,
+          "hp": 103,
+          "boss": false,
+          "visible": false,
+          "key": "mage",
+          "weapon": "tome",
+          "phase": "windup",
+          "targetPlayer": false
+        },
+        {
+          "x": 983.9793442815933,
+          "y": 158.4505196326395,
+          "hp": 58,
+          "boss": false,
+          "visible": false,
+          "key": "mage",
+          "weapon": "tome",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 688.4851665835828,
+          "y": 343.8540832843332,
+          "hp": 173,
+          "boss": false,
+          "visible": true,
+          "key": "knight",
+          "weapon": "lance",
+          "phase": "windup",
+          "targetPlayer": false
+        },
+        {
+          "x": 692.0396124854839,
+          "y": 138.16631093873173,
+          "hp": 103,
+          "boss": false,
+          "visible": false,
+          "key": "mage",
+          "weapon": "tome",
+          "phase": "windup",
+          "targetPlayer": false
+        },
+        {
+          "x": 232.32764926014585,
+          "y": 530.2593840891182,
+          "hp": 65,
+          "boss": false,
+          "visible": true,
+          "key": "assassin",
+          "weapon": "sword",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 971,
+          "y": 130.4505196326395,
+          "hp": 97,
+          "boss": false,
+          "visible": false,
+          "key": "archer",
+          "weapon": "bow",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 200.0048667034364,
+          "y": 251.69637051462206,
+          "hp": 103,
+          "boss": false,
+          "visible": true,
+          "key": "mage",
+          "weapon": "tome",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 669.6291348807765,
+          "y": 313.76856166366895,
+          "hp": 138,
+          "boss": false,
+          "visible": true,
+          "key": "soldier",
+          "weapon": "sword",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 180.63071468333888,
+          "y": 117.7302077070733,
+          "hp": 115,
+          "boss": false,
+          "visible": false,
+          "key": "archer",
+          "weapon": "bow",
+          "phase": "chase",
+          "targetPlayer": false
+        }
+      ],
+      "potions": [],
+      "clock": 21220.789999999983,
+      "mission": 8,
+      "kills": 0,
+      "phase": "wave",
+      "wave": 1,
+      "boss": null,
+      "objective": {
+        "kind": "boss",
+        "victory": "defeat-commander",
+        "label": "Defeat Aversa and reach the Black Keep",
+        "x": 512,
+        "y": 128,
+        "radius": 96
+      },
+      "pending": 7,
+      "routeReached": false,
+      "rallyReady": false,
+      "width": 1024,
+      "height": 768,
+      "profile": {
+        "weapon": "sword",
+        "range": 85,
+        "minRange": 0,
+        "damage": 41,
+        "cooldown": 320,
+        "speed": 170,
+        "description": "Sword \u00b7 close combat \u00b7 strong against axes",
+        "id": "falchion",
+        "name": "Falchion +3",
+        "type": "sword",
+        "icon": "weapon-sword",
+        "effect": "attack",
+        "allowedHeroes": [
+          "chrom"
+        ],
+        "effectiveAgainst": [
+          "dragon"
+        ],
+        "healingBonus": 0
+      },
+      "ready": true,
+      "camera": {
+        "origin": {
+          "x": 128,
+          "y": 224
+        },
+        "ex": {
+          "x": 1,
+          "y": 0
+        },
+        "ey": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "heroPositions": [
+        {
+          "hero": "chrom",
+          "x": 593.4652927582017,
+          "y": 601.0593132158281,
+          "health": 106
+        },
+        {
+          "hero": "frederick",
+          "x": 761.3254408603111,
+          "y": 720.0826534468962,
+          "health": 108
+        },
+        {
+          "hero": "virion",
+          "x": 406.64439676919903,
+          "y": 723.4174259621922,
+          "health": 106
+        },
+        {
+          "hero": "lissa",
+          "x": 662.6290859363245,
+          "y": 387.94479960680343,
+          "health": 109
+        }
+      ]
+    },
+    {
+      "kind": "sample",
+      "wall": 30530,
+      "arena": true,
+      "deploying": false,
+      "ended": false,
+      "health": 106,
+      "hero": "chrom",
+      "party": [
+        "chrom",
+        "frederick",
+        "virion",
+        "lissa"
+      ],
+      "states": [
+        {
+          "hero": "chrom",
+          "health": 106,
+          "max": 106,
+          "level": 9,
+          "xp": 75,
+          "slot": 0,
+          "equipped": "falchion"
+        },
+        {
+          "hero": "frederick",
+          "health": 108,
+          "max": 108,
+          "level": 9,
+          "xp": 23,
+          "slot": 0,
+          "equipped": "hammer"
+        },
+        {
+          "hero": "virion",
+          "health": 106,
+          "max": 106,
+          "level": 9,
+          "xp": 75,
+          "slot": 2,
+          "equipped": "silver-bow"
+        },
+        {
+          "hero": "lissa",
+          "health": 101,
+          "max": 109,
+          "level": 12,
+          "xp": 34,
+          "slot": 0,
+          "equipped": "heal"
+        }
+      ],
+      "p": {
+        "x": 530.3802827334612,
+        "y": 566.0048486085288
+      },
+      "enemies": [
+        {
+          "x": 659.1791012468237,
+          "y": 170.58013798676197,
+          "hp": 103,
+          "boss": false,
+          "visible": false,
+          "key": "mage",
+          "weapon": "tome",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 983.9793442815933,
+          "y": 172.01418824113955,
+          "hp": 58,
+          "boss": false,
+          "visible": false,
+          "key": "mage",
+          "weapon": "tome",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 798.9459668929351,
+          "y": 384.8487511686802,
+          "hp": 173,
+          "boss": false,
+          "visible": true,
+          "key": "knight",
+          "weapon": "lance",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 710.2964546295287,
+          "y": 136.61505918937965,
+          "hp": 103,
+          "boss": false,
+          "visible": false,
+          "key": "mage",
+          "weapon": "tome",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 232.81244670022397,
+          "y": 533.5572747108952,
+          "hp": 56,
+          "boss": false,
+          "visible": true,
+          "key": "assassin",
+          "weapon": "sword",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 971,
+          "y": 144.92039804171208,
+          "hp": 88,
+          "boss": false,
+          "visible": false,
+          "key": "archer",
+          "weapon": "bow",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 200.00387782794616,
+          "y": 254.19637031904708,
+          "hp": 103,
+          "boss": false,
+          "visible": true,
+          "key": "mage",
+          "weapon": "tome",
+          "phase": "recover",
+          "targetPlayer": false
+        },
+        {
+          "x": 764.3972272667728,
+          "y": 360.1662718141087,
+          "hp": 138,
+          "boss": false,
+          "visible": true,
+          "key": "soldier",
+          "weapon": "sword",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 199.69519287344175,
+          "y": 162.01115118304466,
+          "hp": 115,
+          "boss": false,
+          "visible": false,
+          "key": "archer",
+          "weapon": "bow",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 972.6142113300186,
+          "y": 118.70633077109012,
+          "hp": 92,
+          "boss": false,
+          "visible": false,
+          "key": "assassin",
+          "weapon": "sword",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 176.9006765539531,
+          "y": 640.3458825292723,
+          "hp": 92,
+          "boss": false,
+          "visible": true,
+          "key": "assassin",
+          "weapon": "sword",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 146.52150979997978,
+          "y": 157.42163443311304,
+          "hp": 115,
+          "boss": false,
+          "visible": false,
+          "key": "archer",
+          "weapon": "bow",
+          "phase": "chase",
+          "targetPlayer": false
+        }
+      ],
+      "potions": [],
+      "clock": 23325.720000000016,
+      "mission": 8,
+      "kills": 0,
+      "phase": "wave",
+      "wave": 1,
+      "boss": null,
+      "objective": {
+        "kind": "boss",
+        "victory": "defeat-commander",
+        "label": "Defeat Aversa and reach the Black Keep",
+        "x": 512,
+        "y": 128,
+        "radius": 96
+      },
+      "pending": 4,
+      "routeReached": false,
+      "rallyReady": false,
+      "width": 1024,
+      "height": 768,
+      "profile": {
+        "weapon": "sword",
+        "range": 85,
+        "minRange": 0,
+        "damage": 41,
+        "cooldown": 320,
+        "speed": 170,
+        "description": "Sword \u00b7 close combat \u00b7 strong against axes",
+        "id": "falchion",
+        "name": "Falchion +3",
+        "type": "sword",
+        "icon": "weapon-sword",
+        "effect": "attack",
+        "allowedHeroes": [
+          "chrom"
+        ],
+        "effectiveAgainst": [
+          "dragon"
+        ],
+        "healingBonus": 0
+      },
+      "ready": true,
+      "camera": {
+        "origin": {
+          "x": 128,
+          "y": 224
+        },
+        "ex": {
+          "x": 1,
+          "y": 0
+        },
+        "ey": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "heroPositions": [
+        {
+          "hero": "chrom",
+          "x": 530.3802827334612,
+          "y": 562.0048486085288,
+          "health": 106
+        },
+        {
+          "hero": "frederick",
+          "x": 648.0001625032123,
+          "y": 561.2974970086279,
+          "health": 108
+        },
+        {
+          "hero": "virion",
+          "x": 349.9645642265405,
+          "y": 675.9995341680119,
+          "health": 106
+        },
+        {
+          "hero": "lissa",
+          "x": 936.255689404942,
+          "y": 387.9999999999988,
+          "health": 101
+        }
+      ]
+    },
+    {
+      "kind": "sample",
+      "wall": 32803,
+      "arena": true,
+      "deploying": false,
+      "ended": false,
+      "health": 106,
+      "hero": "chrom",
+      "party": [
+        "chrom",
+        "frederick",
+        "virion",
+        "lissa"
+      ],
+      "states": [
+        {
+          "hero": "chrom",
+          "health": 106,
+          "max": 106,
+          "level": 9,
+          "xp": 75,
+          "slot": 0,
+          "equipped": "falchion"
+        },
+        {
+          "hero": "frederick",
+          "health": 108,
+          "max": 108,
+          "level": 9,
+          "xp": 23,
+          "slot": 0,
+          "equipped": "hammer"
+        },
+        {
+          "hero": "virion",
+          "health": 106,
+          "max": 106,
+          "level": 9,
+          "xp": 75,
+          "slot": 2,
+          "equipped": "silver-bow"
+        },
+        {
+          "hero": "lissa",
+          "health": 109,
+          "max": 109,
+          "level": 12,
+          "xp": 35,
+          "slot": 0,
+          "equipped": "heal"
+        }
+      ],
+      "p": {
+        "x": 352.7095758998082,
+        "y": 754
+      },
+      "enemies": [
+        {
+          "x": 659.1791012468237,
+          "y": 170.58013798676197,
+          "hp": 103,
+          "boss": false,
+          "visible": false,
+          "key": "mage",
+          "weapon": "tome",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 983.9793442815933,
+          "y": 172.01418824113955,
+          "hp": 58,
+          "boss": false,
+          "visible": false,
+          "key": "mage",
+          "weapon": "tome",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 766.9849806566641,
+          "y": 386.7295375358324,
+          "hp": 173,
+          "boss": false,
+          "visible": true,
+          "key": "knight",
+          "weapon": "lance",
+          "phase": "windup",
+          "targetPlayer": false
+        },
+        {
+          "x": 821.9559236967781,
+          "y": 136.00017902340036,
+          "hp": 103,
+          "boss": false,
+          "visible": false,
+          "key": "mage",
+          "weapon": "tome",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 263.9081744812452,
+          "y": 591.6651076140424,
+          "hp": 47,
+          "boss": false,
+          "visible": true,
+          "key": "assassin",
+          "weapon": "sword",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 971,
+          "y": 150.28810300957036,
+          "hp": 79,
+          "boss": false,
+          "visible": false,
+          "key": "archer",
+          "weapon": "bow",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 200.00020572493216,
+          "y": 295.8630366555358,
+          "hp": 103,
+          "boss": false,
+          "visible": true,
+          "key": "mage",
+          "weapon": "tome",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 768.3567483777746,
+          "y": 373.0564513927863,
+          "hp": 138,
+          "boss": false,
+          "visible": true,
+          "key": "soldier",
+          "weapon": "sword",
+          "phase": "windup",
+          "targetPlayer": false
+        },
+        {
+          "x": 202.22506412816927,
+          "y": 207.26718377124504,
+          "hp": 115,
+          "boss": false,
+          "visible": false,
+          "key": "archer",
+          "weapon": "bow",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 972.6504552270302,
+          "y": 123.55424478116626,
+          "hp": 83,
+          "boss": false,
+          "visible": false,
+          "key": "assassin",
+          "weapon": "sword",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 261.56839104511715,
+          "y": 631.6013861270125,
+          "hp": 63,
+          "boss": false,
+          "visible": true,
+          "key": "assassin",
+          "weapon": "sword",
+          "phase": "chase",
+          "targetPlayer": false
+        },
+        {
+          "x": 189.0839726114756,
+          "y": 168.0290087408111,
+          "hp": 115,
+          "boss": false,
+          "visible": false,
+          "key": "archer",
+          "weapon": "bow",
+          "phase": "chase",
+          "targetPlayer": false
+        }
+      ],
+      "potions": [],
+      "clock": 25567.300000000025,
+      "mission": 8,
+      "kills": 0,
+      "phase": "wave",
+      "wave": 1,
+      "boss": null,
+      "objective": {
+        "kind": "boss",
+        "victory": "defeat-commander",
+        "label": "Defeat Aversa and reach the Black Keep",
+        "x": 512,
+        "y": 128,
+        "radius": 96
+      },
+      "pending": 4,
+      "routeReached": false,
+      "rallyReady": false,
+      "width": 1024,
+      "height": 768,
+      "profile": {
+        "weapon": "sword",
+        "range": 85,
+        "minRange": 0,
+        "damage": 41,
+        "cooldown": 320,
+        "speed": 170,
+        "description": "Sword \u00b7 close combat \u00b7 strong against axes",
+        "id": "falchion",
+        "name": "Falchion +3",
+        "type": "sword",
+        "icon": "weapon-sword",
+        "effect": "attack",
+        "allowedHeroes": [
+          "chrom"
+        ],
+        "effectiveAgainst": [
+          "dragon"
+        ],
+        "healingBonus": 0
+      },
+      "ready": true,
+      "camera": {
+        "origin": {
+          "x": 9,
+          "y": 224
+        },
+        "ex": {
+          "x": 1,
+          "y": 0
+        },
+        "ey": {
+          "x": 0,
+          "y": 1
+        }
+      },
+      "heroPositions": [
+        {
+          "hero": "chrom",
+          "x": 352.7095758998082,
+          "y": 750,
+          "health": 106
+        },
+        {
+          "hero": "frederick",
+          "x": 487.7843633253168,
+          "y": 676.0038407568213,
+          "health": 108
+        },
+        {
+          "hero": "virion",
+          "x": 345.4110648864395,
+          "y": 676.0046838528671,
+          "health": 106
+        },
+        {
+          "hero": "lissa",
+          "x": 796.3567483777746,
+          "y": 387.99999999999994,
+          "health": 109
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "failure": "Error: page.evaluate: Target page, context or browser has been closed",
+  "final": null,
+  "checkpoints": null,
+  "elapsedMs": 33054,
+  "aborted": "Stopped to cap concurrent natural trials at two while parent runs full regression suite. No victory/defeat conclusion from this incomplete exploratory strategy."
+}

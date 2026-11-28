@@ -1,0 +1,20 @@
+{
+  "mode": "fresh",
+  "sourceSave": null,
+  "sourceSaveSHA256": null,
+  "sourceCode": "../source-freeze.json",
+  "runtimeInputs": "Native keyboard/mouse only; exact-entry imports and separate navigation fields used for read-only telemetry/route planning. No clock, stats, positions, enemies or outcome mutation.",
+  "pilotPolicy": {
+    "controlled": "Chrom, then Frederick, then Virion, then any living member",
+    "shrineHoldingPoint": [
+      544,
+      432
+    ],
+    "lissaStage9Staff": "Fortify selected with native F",
+    "defense": "Native guard against nearby physical windups, lateral movement against magic/boss telegraphs, Rally when ready with >1 visible hostile, nearby health pickups below60% controlled HP",
+    "target": "Visible commander then nearest visible ordinary hostile; open courtyard leash145px during shrine approach",
+    "randomness": "Not seeded or overridden. Crits, enemy movement and execution differ between trials; no causal equipment inference from one run each."
+  },
+  "driverRevisions": "Shop helpers adapted after first setup-only attempt for new equipment/purchase modals; later unaffordable Forge uses native Back. Incomplete healer/lower-courtyard exploratory pilots changed only controlled hero/holding point. No battle policy/source edits injected into running processes.",
+  "provenance": "Fresh new story native selection; actual wins stages1\u20132. Stopped only in stage3 shop due pilot helper leaving unaffordable Forge modal open. Continued in fresh-resume-stage3."
+}

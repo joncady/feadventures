@@ -1,0 +1,3261 @@
+[
+  {
+    "trial": 0,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 88,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 89,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 89,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 89,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 90,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 90,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 91,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 92,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 1,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 94,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 95,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 95,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 95,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 96,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 96,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 97,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 98,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 2,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 100,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 101,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 101,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 101,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 102,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 102,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 103,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 104,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 3,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 106,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 107,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 107,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 107,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 108,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 108,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 109,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 110,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 4,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 112,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 113,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 113,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 113,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 114,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 114,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 115,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 116,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 5,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 118,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 119,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 119,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 119,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 120,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 120,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 121,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 122,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 6,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 124,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 125,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 125,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 125,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 126,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 126,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 127,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 128,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 7,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 130,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 131,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 131,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 131,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 132,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 132,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 133,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 134,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 8,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 136,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 137,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 137,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 137,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 138,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 138,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 139,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 140,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 9,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 142,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 143,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 143,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 143,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 144,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 144,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 145,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 146,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 10,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 148,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 149,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 149,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 149,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 150,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 150,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 151,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 152,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 11,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 154,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 155,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 155,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 155,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 156,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 156,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 157,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 158,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 12,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 160,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 161,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 161,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 161,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 162,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 162,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 163,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 164,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 13,
+    "pulse": "zero-duration",
+    "processed": false,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 166,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 167,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "keyUp",
+        "frame": 167,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 167,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 168,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 169,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 14,
+    "pulse": "zero-duration",
+    "processed": false,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 171,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 172,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "keyUp",
+        "frame": 172,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 172,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 173,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 174,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 15,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 176,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 177,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 177,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 177,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 178,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 178,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 179,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 180,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 16,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 182,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 183,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 183,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 183,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 184,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 184,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 185,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 186,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 17,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 188,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 189,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 189,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 189,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 190,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 190,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 191,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 192,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 18,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 194,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 195,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 195,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 195,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 196,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 196,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 197,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 198,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 19,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 200,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 201,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 201,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 201,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 202,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 202,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 203,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 204,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 20,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "keyDown",
+        "frame": 206,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 206,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 206,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 207,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 207,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 208,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 209,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 21,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 211,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 212,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 212,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 212,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 213,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 213,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 214,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 215,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 22,
+    "pulse": "zero-duration",
+    "processed": false,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 217,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 218,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "keyUp",
+        "frame": 218,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 218,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 219,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 220,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 23,
+    "pulse": "zero-duration",
+    "processed": false,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 222,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 223,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "keyUp",
+        "frame": 223,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 223,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 224,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 225,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 24,
+    "pulse": "zero-duration",
+    "processed": false,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 227,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 228,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "keyUp",
+        "frame": 228,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 228,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 229,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 230,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 25,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 232,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 233,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 233,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 233,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 234,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 234,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 235,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 236,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 26,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 238,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 239,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 239,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 239,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 240,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 240,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 241,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 242,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 27,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 244,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 245,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 245,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 245,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 246,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 246,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 247,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 248,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 28,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 250,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 251,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 251,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 251,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 252,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 252,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 253,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 254,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 29,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 256,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 257,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 257,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 257,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 258,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 258,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 259,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 260,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 30,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 262,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 263,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 263,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 263,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 264,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 264,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 265,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 266,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 31,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 268,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 269,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 269,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 269,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 270,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 270,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 271,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 272,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 32,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 274,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 275,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 275,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 275,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 276,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 276,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 277,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 278,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 33,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 280,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 281,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 281,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 281,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 282,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 282,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 283,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 284,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 34,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 286,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 287,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 287,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 287,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 288,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 288,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 289,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 290,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 35,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 292,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 293,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 293,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 293,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 294,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 294,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 295,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 296,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 36,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 298,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 299,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 299,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 299,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 300,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 300,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 301,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 302,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 37,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 304,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 305,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 305,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 305,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 306,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 306,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 307,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 308,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 38,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 310,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 311,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 311,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 311,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 312,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 312,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 313,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 314,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 39,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 316,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 317,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 317,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 317,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 318,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 318,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 319,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 320,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 40,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 322,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 323,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 323,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 323,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 324,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 324,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 325,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 326,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 41,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 328,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 329,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 329,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 329,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 330,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 330,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 331,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 332,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 42,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 334,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 335,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 335,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 335,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 336,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 336,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 337,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 338,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 43,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 340,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 341,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 341,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 341,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 342,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 342,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 343,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 344,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 44,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 346,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 347,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 347,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 347,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 348,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 348,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 349,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 350,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 45,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 352,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 353,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 353,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 353,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 354,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 354,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 355,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 356,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 46,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 358,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 359,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 359,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 359,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 360,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 360,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 361,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 362,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 47,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 364,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 365,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 365,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 365,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 366,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 366,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 367,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 368,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 48,
+    "pulse": "zero-duration",
+    "processed": false,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 370,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 371,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "keyUp",
+        "frame": 371,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 371,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 372,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 373,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 49,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 375,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 376,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 376,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 376,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 377,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 377,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 378,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 379,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 50,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 381,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 382,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 382,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 382,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 383,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 383,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 384,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 385,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 51,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 387,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 388,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 388,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 388,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 389,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 389,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 390,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 391,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 52,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 393,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 394,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 394,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 394,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 395,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 395,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 396,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 397,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 53,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 399,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 400,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 400,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 400,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 401,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 401,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 402,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 403,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 54,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 405,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 406,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 406,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 406,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 407,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 407,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 408,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 409,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 55,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 411,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 412,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 412,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 412,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 413,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 413,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 414,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 415,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 56,
+    "pulse": "zero-duration",
+    "processed": false,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 417,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 418,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "keyUp",
+        "frame": 418,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 418,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 419,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 420,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 57,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 422,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 423,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 423,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 423,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 424,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 424,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 425,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 426,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 58,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 428,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 429,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 429,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 429,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 430,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 430,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 431,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 432,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 59,
+    "pulse": "zero-duration",
+    "processed": true,
+    "log": [
+      {
+        "type": "sceneUpdate",
+        "frame": 434,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "keyDown",
+        "frame": 435,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 435,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 435,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 436,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 436,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 437,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 438,
+        "down": false,
+        "just": false
+      }
+    ]
+  },
+  {
+    "trial": 60,
+    "pulse": "held-until-real-rejection",
+    "processed": true,
+    "log": [
+      {
+        "type": "keyDown",
+        "frame": 440,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 440,
+        "down": true,
+        "just": true
+      },
+      {
+        "type": "staffRejection",
+        "frame": 440,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 441,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 442,
+        "down": true,
+        "just": false
+      },
+      {
+        "type": "keyUp",
+        "frame": 443,
+        "down": false,
+        "just": false
+      },
+      {
+        "type": "sceneUpdate",
+        "frame": 443,
+        "down": false,
+        "just": false
+      }
+    ]
+  }
+]

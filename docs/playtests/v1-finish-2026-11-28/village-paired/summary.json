@@ -1,0 +1,888 @@
+{
+  "notes": [
+    "Baseline is counterfactual75s timers in otherwise-same candidate, not an entire v1.3.0 snapshot.",
+    "Exact genuine stage1 Results checkpoint restored identically; no additional purchases or forging in either branch.",
+    "Same effect-observed native pilot policy; unseeded random outcomes and paths differ, so no causal difficulty/survivability claim."
+  ],
+  "runs": {
+    "baseline": {
+      "minimumPerWaveSeconds": 75,
+      "theoreticalFloorSeconds": 163,
+      "completed": true,
+      "errors": [],
+      "failure": null,
+      "waveTraceError": "TypeError: Cannot read properties of undefined (reading 'entries')",
+      "preparationFingerprint": "06c75af5e8b7cec7dee5a519b896eb1fc80516c0c051b9dd0d78e6b0984d66f8",
+      "preparationGold": 613,
+      "initialMembers": [
+        {
+          "hero": "chrom",
+          "health": 101,
+          "progress": {
+            "level": 2,
+            "xp": 44,
+            "stats": {
+              "hp": 101,
+              "str": 20,
+              "mag": 15,
+              "skill": 11,
+              "speed": 10,
+              "luck": 10,
+              "def": 1,
+              "res": 1
+            },
+            "base": {
+              "hp": 100,
+              "str": 20,
+              "mag": 15,
+              "skill": 10,
+              "speed": 10,
+              "luck": 10,
+              "def": 0,
+              "res": 0
+            }
+          },
+          "loadout": {
+            "items": [
+              {
+                "weaponId": "falchion",
+                "uses": null,
+                "forge": 1
+              },
+              {
+                "weaponId": "iron-sword",
+                "uses": null
+              }
+            ],
+            "equippedSlot": 0
+          }
+        },
+        {
+          "hero": "frederick",
+          "health": 102,
+          "progress": {
+            "level": 2,
+            "xp": 44,
+            "stats": {
+              "hp": 102,
+              "str": 20,
+              "mag": 15,
+              "skill": 11,
+              "speed": 10,
+              "luck": 10,
+              "def": 1,
+              "res": 0
+            },
+            "base": {
+              "hp": 100,
+              "str": 20,
+              "mag": 15,
+              "skill": 10,
+              "speed": 10,
+              "luck": 10,
+              "def": 0,
+              "res": 0
+            }
+          },
+          "loadout": {
+            "items": [
+              {
+                "weaponId": "iron-lance",
+                "uses": null
+              },
+              {
+                "weaponId": "iron-sword",
+                "uses": null
+              },
+              {
+                "weaponId": "iron-axe",
+                "uses": null
+              }
+            ],
+            "equippedSlot": 0
+          }
+        },
+        {
+          "hero": "virion",
+          "health": 101,
+          "progress": {
+            "level": 2,
+            "xp": 44,
+            "stats": {
+              "hp": 101,
+              "str": 21,
+              "mag": 15,
+              "skill": 11,
+              "speed": 11,
+              "luck": 10,
+              "def": 0,
+              "res": 0
+            },
+            "base": {
+              "hp": 100,
+              "str": 20,
+              "mag": 15,
+              "skill": 10,
+              "speed": 10,
+              "luck": 10,
+              "def": 0,
+              "res": 0
+            }
+          },
+          "loadout": {
+            "items": [
+              {
+                "weaponId": "iron-bow",
+                "uses": null
+              },
+              {
+                "weaponId": "steel-bow",
+                "uses": null
+              }
+            ],
+            "equippedSlot": 0
+          }
+        },
+        {
+          "hero": "lissa",
+          "health": 102,
+          "progress": {
+            "level": 3,
+            "xp": 8,
+            "stats": {
+              "hp": 102,
+              "str": 21,
+              "mag": 17,
+              "skill": 10,
+              "speed": 12,
+              "luck": 12,
+              "def": 0,
+              "res": 2
+            },
+            "base": {
+              "hp": 100,
+              "str": 20,
+              "mag": 15,
+              "skill": 10,
+              "speed": 10,
+              "luck": 10,
+              "def": 0,
+              "res": 0
+            }
+          },
+          "loadout": {
+            "items": [
+              {
+                "weaponId": "heal",
+                "uses": null
+              },
+              {
+                "weaponId": "iron-axe",
+                "uses": null
+              }
+            ],
+            "equippedSlot": 0
+          }
+        }
+      ],
+      "initialDeployment": [
+        {
+          "hero": "chrom",
+          "x": 352,
+          "y": 288,
+          "health": 101
+        },
+        {
+          "hero": "frederick",
+          "x": 288,
+          "y": 320,
+          "health": 102
+        },
+        {
+          "hero": "virion",
+          "x": 480,
+          "y": 320,
+          "health": 101
+        },
+        {
+          "hero": "lissa",
+          "x": 544,
+          "y": 320,
+          "health": 102
+        }
+      ],
+      "inputAttempts": 41,
+      "acceptedInputs": 41,
+      "unacceptedInputs": [],
+      "waves": [
+        {
+          "wave": 1,
+          "startedMs": 5016.469999999999,
+          "pendingEmptyMs": 36531.879999999685,
+          "lastEnemyGoneMs": 46648.13999999986,
+          "endMs": 80030.1400000003,
+          "endSource": "poststep",
+          "emptyTailMs": 33382.000000000444
+        },
+        {
+          "wave": 2,
+          "startedMs": 88046.49000000047,
+          "pendingEmptyMs": 119561.88000000136,
+          "lastEnemyGoneMs": 125461.67000000147,
+          "endMs": 163000,
+          "endSource": "integer Results.elapsed floor",
+          "emptyTailMs": 37538.32999999853
+        }
+      ],
+      "emptyTailTotalMs": 70920.32999999897,
+      "result": {
+        "result": {
+          "missionIndex": 1,
+          "missionId": "village-watch",
+          "reason": "2 attacks survived. The village stands.",
+          "kills": 32,
+          "elapsed": 163,
+          "gold": 90,
+          "reward": 100,
+          "progressBefore": [
+            {
+              "hero": "chrom",
+              "level": 2,
+              "xp": 44
+            },
+            {
+              "hero": "frederick",
+              "level": 2,
+              "xp": 44
+            },
+            {
+              "hero": "virion",
+              "level": 2,
+              "xp": 44
+            },
+            {
+              "hero": "lissa",
+              "level": 3,
+              "xp": 8
+            }
+          ]
+        },
+        "campaignId": "awakening-ten",
+        "members": [
+          {
+            "hero": "chrom",
+            "health": 102,
+            "progress": {
+              "level": 3,
+              "xp": 44,
+              "stats": {
+                "hp": 102,
+                "str": 21,
+                "mag": 16,
+                "skill": 12,
+                "speed": 11,
+                "luck": 10,
+                "def": 2,
+                "res": 2
+              },
+              "base": {
+                "hp": 100,
+                "str": 20,
+                "mag": 15,
+                "skill": 10,
+                "speed": 10,
+                "luck": 10,
+                "def": 0,
+                "res": 0
+              }
+            },
+            "loadout": {
+              "items": [
+                {
+                  "weaponId": "falchion",
+                  "uses": null,
+                  "forge": 1
+                },
+                {
+                  "weaponId": "iron-sword",
+                  "uses": null
+                }
+              ],
+              "equippedSlot": 0
+            }
+          },
+          {
+            "hero": "frederick",
+            "health": 103,
+            "progress": {
+              "level": 3,
+              "xp": 44,
+              "stats": {
+                "hp": 103,
+                "str": 21,
+                "mag": 15,
+                "skill": 11,
+                "speed": 11,
+                "luck": 11,
+                "def": 1,
+                "res": 1
+              },
+              "base": {
+                "hp": 100,
+                "str": 20,
+                "mag": 15,
+                "skill": 10,
+                "speed": 10,
+                "luck": 10,
+                "def": 0,
+                "res": 0
+              }
+            },
+            "loadout": {
+              "items": [
+                {
+                  "weaponId": "iron-lance",
+                  "uses": null
+                },
+                {
+                  "weaponId": "iron-sword",
+                  "uses": null
+                },
+                {
+                  "weaponId": "iron-axe",
+                  "uses": null
+                }
+              ],
+              "equippedSlot": 0
+            }
+          },
+          {
+            "hero": "virion",
+            "health": 102,
+            "progress": {
+              "level": 3,
+              "xp": 44,
+              "stats": {
+                "hp": 102,
+                "str": 22,
+                "mag": 15,
+                "skill": 11,
+                "speed": 12,
+                "luck": 10,
+                "def": 1,
+                "res": 0
+              },
+              "base": {
+                "hp": 100,
+                "str": 20,
+                "mag": 15,
+                "skill": 10,
+                "speed": 10,
+                "luck": 10,
+                "def": 0,
+                "res": 0
+              }
+            },
+            "loadout": {
+              "items": [
+                {
+                  "weaponId": "iron-bow",
+                  "uses": null
+                },
+                {
+                  "weaponId": "steel-bow",
+                  "uses": null
+                }
+              ],
+              "equippedSlot": 0
+            }
+          },
+          {
+            "hero": "lissa",
+            "health": 103,
+            "progress": {
+              "level": 4,
+              "xp": 64,
+              "stats": {
+                "hp": 103,
+                "str": 22,
+                "mag": 18,
+                "skill": 10,
+                "speed": 13,
+                "luck": 13,
+                "def": 1,
+                "res": 2
+              },
+              "base": {
+                "hp": 100,
+                "str": 20,
+                "mag": 15,
+                "skill": 10,
+                "speed": 10,
+                "luck": 10,
+                "def": 0,
+                "res": 0
+              }
+            },
+            "loadout": {
+              "items": [
+                {
+                  "weaponId": "heal",
+                  "uses": null
+                },
+                {
+                  "weaponId": "iron-axe",
+                  "uses": null
+                }
+              ],
+              "equippedSlot": 0
+            }
+          }
+        ],
+        "gold": 803,
+        "heldKeys": []
+      },
+      "wallElapsedMs": 167001
+    },
+    "candidate": {
+      "minimumPerWaveSeconds": 60,
+      "theoreticalFloorSeconds": 133,
+      "completed": true,
+      "errors": [],
+      "failure": null,
+      "waveTraceError": "TypeError: Cannot read properties of undefined (reading 'entries')",
+      "preparationFingerprint": "06c75af5e8b7cec7dee5a519b896eb1fc80516c0c051b9dd0d78e6b0984d66f8",
+      "preparationGold": 613,
+      "initialMembers": [
+        {
+          "hero": "chrom",
+          "health": 101,
+          "progress": {
+            "level": 2,
+            "xp": 44,
+            "stats": {
+              "hp": 101,
+              "str": 20,
+              "mag": 15,
+              "skill": 11,
+              "speed": 10,
+              "luck": 10,
+              "def": 1,
+              "res": 1
+            },
+            "base": {
+              "hp": 100,
+              "str": 20,
+              "mag": 15,
+              "skill": 10,
+              "speed": 10,
+              "luck": 10,
+              "def": 0,
+              "res": 0
+            }
+          },
+          "loadout": {
+            "items": [
+              {
+                "weaponId": "falchion",
+                "uses": null,
+                "forge": 1
+              },
+              {
+                "weaponId": "iron-sword",
+                "uses": null
+              }
+            ],
+            "equippedSlot": 0
+          }
+        },
+        {
+          "hero": "frederick",
+          "health": 102,
+          "progress": {
+            "level": 2,
+            "xp": 44,
+            "stats": {
+              "hp": 102,
+              "str": 20,
+              "mag": 15,
+              "skill": 11,
+              "speed": 10,
+              "luck": 10,
+              "def": 1,
+              "res": 0
+            },
+            "base": {
+              "hp": 100,
+              "str": 20,
+              "mag": 15,
+              "skill": 10,
+              "speed": 10,
+              "luck": 10,
+              "def": 0,
+              "res": 0
+            }
+          },
+          "loadout": {
+            "items": [
+              {
+                "weaponId": "iron-lance",
+                "uses": null
+              },
+              {
+                "weaponId": "iron-sword",
+                "uses": null
+              },
+              {
+                "weaponId": "iron-axe",
+                "uses": null
+              }
+            ],
+            "equippedSlot": 0
+          }
+        },
+        {
+          "hero": "virion",
+          "health": 101,
+          "progress": {
+            "level": 2,
+            "xp": 44,
+            "stats": {
+              "hp": 101,
+              "str": 21,
+              "mag": 15,
+              "skill": 11,
+              "speed": 11,
+              "luck": 10,
+              "def": 0,
+              "res": 0
+            },
+            "base": {
+              "hp": 100,
+              "str": 20,
+              "mag": 15,
+              "skill": 10,
+              "speed": 10,
+              "luck": 10,
+              "def": 0,
+              "res": 0
+            }
+          },
+          "loadout": {
+            "items": [
+              {
+                "weaponId": "iron-bow",
+                "uses": null
+              },
+              {
+                "weaponId": "steel-bow",
+                "uses": null
+              }
+            ],
+            "equippedSlot": 0
+          }
+        },
+        {
+          "hero": "lissa",
+          "health": 102,
+          "progress": {
+            "level": 3,
+            "xp": 8,
+            "stats": {
+              "hp": 102,
+              "str": 21,
+              "mag": 17,
+              "skill": 10,
+              "speed": 12,
+              "luck": 12,
+              "def": 0,
+              "res": 2
+            },
+            "base": {
+              "hp": 100,
+              "str": 20,
+              "mag": 15,
+              "skill": 10,
+              "speed": 10,
+              "luck": 10,
+              "def": 0,
+              "res": 0
+            }
+          },
+          "loadout": {
+            "items": [
+              {
+                "weaponId": "heal",
+                "uses": null
+              },
+              {
+                "weaponId": "iron-axe",
+                "uses": null
+              }
+            ],
+            "equippedSlot": 0
+          }
+        }
+      ],
+      "initialDeployment": [
+        {
+          "hero": "chrom",
+          "x": 352,
+          "y": 288,
+          "health": 101
+        },
+        {
+          "hero": "frederick",
+          "x": 288,
+          "y": 320,
+          "health": 102
+        },
+        {
+          "hero": "virion",
+          "x": 480,
+          "y": 320,
+          "health": 101
+        },
+        {
+          "hero": "lissa",
+          "x": 544,
+          "y": 320,
+          "health": 102
+        }
+      ],
+      "inputAttempts": 34,
+      "acceptedInputs": 34,
+      "unacceptedInputs": [],
+      "waves": [
+        {
+          "wave": 1,
+          "startedMs": 5016.429999999996,
+          "pendingEmptyMs": 36531.85999999964,
+          "lastEnemyGoneMs": 46664.78999999979,
+          "endMs": 65030.7199999998,
+          "endSource": "poststep",
+          "emptyTailMs": 18365.930000000008
+        },
+        {
+          "wave": 2,
+          "startedMs": 73047.06999999996,
+          "pendingEmptyMs": 104562.49000000078,
+          "lastEnemyGoneMs": 113428.800000001,
+          "endMs": 133000,
+          "endSource": "integer Results.elapsed floor",
+          "emptyTailMs": 19571.199999998993
+        }
+      ],
+      "emptyTailTotalMs": 37937.129999999,
+      "result": {
+        "result": {
+          "missionIndex": 1,
+          "missionId": "village-watch",
+          "reason": "2 attacks survived. The village stands.",
+          "kills": 32,
+          "elapsed": 133,
+          "gold": 107,
+          "reward": 100,
+          "progressBefore": [
+            {
+              "hero": "chrom",
+              "level": 2,
+              "xp": 44
+            },
+            {
+              "hero": "frederick",
+              "level": 2,
+              "xp": 44
+            },
+            {
+              "hero": "virion",
+              "level": 2,
+              "xp": 44
+            },
+            {
+              "hero": "lissa",
+              "level": 3,
+              "xp": 8
+            }
+          ]
+        },
+        "campaignId": "awakening-ten",
+        "members": [
+          {
+            "hero": "chrom",
+            "health": 102,
+            "progress": {
+              "level": 3,
+              "xp": 44,
+              "stats": {
+                "hp": 102,
+                "str": 21,
+                "mag": 15,
+                "skill": 12,
+                "speed": 11,
+                "luck": 10,
+                "def": 2,
+                "res": 1
+              },
+              "base": {
+                "hp": 100,
+                "str": 20,
+                "mag": 15,
+                "skill": 10,
+                "speed": 10,
+                "luck": 10,
+                "def": 0,
+                "res": 0
+              }
+            },
+            "loadout": {
+              "items": [
+                {
+                  "weaponId": "falchion",
+                  "uses": null,
+                  "forge": 1
+                },
+                {
+                  "weaponId": "iron-sword",
+                  "uses": null
+                }
+              ],
+              "equippedSlot": 0
+            }
+          },
+          {
+            "hero": "frederick",
+            "health": 95,
+            "progress": {
+              "level": 3,
+              "xp": 44,
+              "stats": {
+                "hp": 103,
+                "str": 21,
+                "mag": 15,
+                "skill": 12,
+                "speed": 10,
+                "luck": 11,
+                "def": 2,
+                "res": 0
+              },
+              "base": {
+                "hp": 100,
+                "str": 20,
+                "mag": 15,
+                "skill": 10,
+                "speed": 10,
+                "luck": 10,
+                "def": 0,
+                "res": 0
+              }
+            },
+            "loadout": {
+              "items": [
+                {
+                  "weaponId": "iron-lance",
+                  "uses": null
+                },
+                {
+                  "weaponId": "iron-sword",
+                  "uses": null
+                },
+                {
+                  "weaponId": "iron-axe",
+                  "uses": null
+                }
+              ],
+              "equippedSlot": 0
+            }
+          },
+          {
+            "hero": "virion",
+            "health": 102,
+            "progress": {
+              "level": 3,
+              "xp": 44,
+              "stats": {
+                "hp": 102,
+                "str": 22,
+                "mag": 15,
+                "skill": 11,
+                "speed": 12,
+                "luck": 11,
+                "def": 0,
+                "res": 1
+              },
+              "base": {
+                "hp": 100,
+                "str": 20,
+                "mag": 15,
+                "skill": 10,
+                "speed": 10,
+                "luck": 10,
+                "def": 0,
+                "res": 0
+              }
+            },
+            "loadout": {
+              "items": [
+                {
+                  "weaponId": "iron-bow",
+                  "uses": null
+                },
+                {
+                  "weaponId": "steel-bow",
+                  "uses": null
+                }
+              ],
+              "equippedSlot": 0
+            }
+          },
+          {
+            "hero": "lissa",
+            "health": 103,
+            "progress": {
+              "level": 4,
+              "xp": 64,
+              "stats": {
+                "hp": 103,
+                "str": 21,
+                "mag": 17,
+                "skill": 11,
+                "speed": 13,
+                "luck": 12,
+                "def": 1,
+                "res": 2
+              },
+              "base": {
+                "hp": 100,
+                "str": 20,
+                "mag": 15,
+                "skill": 10,
+                "speed": 10,
+                "luck": 10,
+                "def": 0,
+                "res": 0
+              }
+            },
+            "loadout": {
+              "items": [
+                {
+                  "weaponId": "heal",
+                  "uses": null
+                },
+                {
+                  "weaponId": "iron-axe",
+                  "uses": null
+                }
+              ],
+              "equippedSlot": 0
+            }
+          }
+        ],
+        "gold": 820,
+        "heldKeys": []
+      },
+      "wallElapsedMs": 136478
+    }
+  },
+  "identicalPreparation": true
+}

@@ -1,0 +1,396 @@
+{
+  "complete": true,
+  "description": "Fresh-start earned journey via real preparation/Results checkpoint resumes; two coast losses and stopped input-harness trials declared separately. Not one uninterrupted playthrough. Historical archived-stage9 fixture route is separate and excluded.",
+  "party": [
+    "chrom",
+    "frederick",
+    "virion",
+    "lissa"
+  ],
+  "damageSetting": "default50%",
+  "successfulBattleSeconds": 1700,
+  "successfulBattleSecondsIncludesRetries": false,
+  "stages": [
+    {
+      "sourceRun": "fresh",
+      "inputObservedPerRequest": false,
+      "restoredPendingResult": false,
+      "missionIndex": 0,
+      "missionId": "east-road",
+      "elapsed": 145,
+      "kills": 48,
+      "gold": 613,
+      "members": [
+        {
+          "hero": "chrom",
+          "health": 96,
+          "level": 2,
+          "equipped": "falchion"
+        },
+        {
+          "hero": "frederick",
+          "health": 84,
+          "level": 2,
+          "equipped": "iron-lance"
+        },
+        {
+          "hero": "virion",
+          "health": 101,
+          "level": 2,
+          "equipped": "iron-bow"
+        },
+        {
+          "hero": "lissa",
+          "health": 102,
+          "level": 3,
+          "equipped": "heal"
+        }
+      ]
+    },
+    {
+      "sourceRun": "fresh",
+      "inputObservedPerRequest": false,
+      "restoredPendingResult": false,
+      "missionIndex": 1,
+      "missionId": "village-watch",
+      "elapsed": 133,
+      "kills": 32,
+      "gold": 394,
+      "members": [
+        {
+          "hero": "chrom",
+          "health": 97,
+          "level": 3,
+          "equipped": "falchion"
+        },
+        {
+          "hero": "frederick",
+          "health": 100,
+          "level": 3,
+          "equipped": "iron-lance"
+        },
+        {
+          "hero": "virion",
+          "health": 102,
+          "level": 3,
+          "equipped": "iron-bow"
+        },
+        {
+          "hero": "lissa",
+          "health": 97,
+          "level": 4,
+          "equipped": "heal"
+        }
+      ]
+    },
+    {
+      "sourceRun": "fresh-resume-stage3",
+      "inputObservedPerRequest": false,
+      "restoredPendingResult": false,
+      "missionIndex": 2,
+      "missionId": "plegian-gate",
+      "elapsed": 162,
+      "kills": 24,
+      "gold": 428,
+      "members": [
+        {
+          "hero": "chrom",
+          "health": 102,
+          "level": 4,
+          "equipped": "falchion"
+        },
+        {
+          "hero": "frederick",
+          "health": 105,
+          "level": 4,
+          "equipped": "iron-lance"
+        },
+        {
+          "hero": "virion",
+          "health": 103,
+          "level": 4,
+          "equipped": "iron-bow"
+        },
+        {
+          "hero": "lissa",
+          "health": 104,
+          "level": 5,
+          "equipped": "heal"
+        }
+      ]
+    },
+    {
+      "sourceRun": "fresh-resume-stage3",
+      "inputObservedPerRequest": false,
+      "restoredPendingResult": false,
+      "missionIndex": 3,
+      "missionId": "village",
+      "elapsed": 194,
+      "kills": 33,
+      "gold": 376,
+      "members": [
+        {
+          "hero": "chrom",
+          "health": 103,
+          "level": 5,
+          "equipped": "falchion"
+        },
+        {
+          "hero": "frederick",
+          "health": 86,
+          "level": 5,
+          "equipped": "iron-lance"
+        },
+        {
+          "hero": "virion",
+          "health": 104,
+          "level": 5,
+          "equipped": "iron-bow"
+        },
+        {
+          "hero": "lissa",
+          "health": 106,
+          "level": 7,
+          "equipped": "heal"
+        }
+      ]
+    },
+    {
+      "sourceRun": "fresh-verified-retry-coast",
+      "inputObservedPerRequest": true,
+      "restoredPendingResult": false,
+      "missionIndex": 4,
+      "missionId": "valm-landing",
+      "elapsed": 175,
+      "kills": 48,
+      "gold": 467,
+      "members": [
+        {
+          "hero": "chrom",
+          "health": 101,
+          "level": 7,
+          "equipped": "falchion"
+        },
+        {
+          "hero": "frederick",
+          "health": 104,
+          "level": 7,
+          "equipped": "iron-lance"
+        },
+        {
+          "hero": "virion",
+          "health": 106,
+          "level": 7,
+          "equipped": "iron-bow"
+        },
+        {
+          "hero": "lissa",
+          "health": 60,
+          "level": 8,
+          "equipped": "heal"
+        }
+      ]
+    },
+    {
+      "sourceRun": "fresh-verified-retry-coast",
+      "inputObservedPerRequest": true,
+      "restoredPendingResult": false,
+      "missionIndex": 5,
+      "missionId": "castle-defense",
+      "elapsed": 175,
+      "kills": 30,
+      "gold": 391,
+      "members": [
+        {
+          "hero": "chrom",
+          "health": 72,
+          "level": 8,
+          "equipped": "falchion"
+        },
+        {
+          "hero": "frederick",
+          "health": 91,
+          "level": 8,
+          "equipped": "iron-lance"
+        },
+        {
+          "hero": "virion",
+          "health": 107,
+          "level": 8,
+          "equipped": "iron-bow"
+        },
+        {
+          "hero": "lissa",
+          "health": 106,
+          "level": 9,
+          "equipped": "physic"
+        }
+      ]
+    },
+    {
+      "sourceRun": "fresh-verified-retry-coast",
+      "inputObservedPerRequest": true,
+      "restoredPendingResult": false,
+      "missionIndex": 6,
+      "missionId": "chonsin-pass",
+      "elapsed": 162,
+      "kills": 33,
+      "gold": 480,
+      "members": [
+        {
+          "hero": "chrom",
+          "health": 107,
+          "level": 9,
+          "equipped": "falchion"
+        },
+        {
+          "hero": "frederick",
+          "health": 110,
+          "level": 9,
+          "equipped": "iron-lance"
+        },
+        {
+          "hero": "virion",
+          "health": 88,
+          "level": 9,
+          "equipped": "iron-bow"
+        },
+        {
+          "hero": "lissa",
+          "health": 107,
+          "level": 10,
+          "equipped": "physic"
+        }
+      ]
+    },
+    {
+      "sourceRun": "fresh-verified-retry-coast",
+      "inputObservedPerRequest": true,
+      "restoredPendingResult": false,
+      "missionIndex": 7,
+      "missionId": "conqueror-hall",
+      "elapsed": 175,
+      "kills": 25,
+      "gold": 344,
+      "members": [
+        {
+          "hero": "chrom",
+          "health": 97,
+          "level": 9,
+          "equipped": "falchion"
+        },
+        {
+          "hero": "frederick",
+          "health": 110,
+          "level": 9,
+          "equipped": "hammer"
+        },
+        {
+          "hero": "virion",
+          "health": 108,
+          "level": 9,
+          "equipped": "silver-bow"
+        },
+        {
+          "hero": "lissa",
+          "health": 12,
+          "level": 11,
+          "equipped": "physic"
+        }
+      ]
+    },
+    {
+      "sourceRun": "fresh-verified-retry-coast",
+      "inputObservedPerRequest": true,
+      "restoredPendingResult": false,
+      "missionIndex": 8,
+      "missionId": "grimleal-approach",
+      "elapsed": 171,
+      "kills": 33,
+      "gold": 586,
+      "members": [
+        {
+          "hero": "chrom",
+          "health": 108,
+          "level": 11,
+          "equipped": "falchion"
+        },
+        {
+          "hero": "frederick",
+          "health": 105,
+          "level": 11,
+          "equipped": "hammer"
+        },
+        {
+          "hero": "virion",
+          "health": 110,
+          "level": 11,
+          "equipped": "silver-bow"
+        },
+        {
+          "hero": "lissa",
+          "health": 110,
+          "level": 13,
+          "equipped": "heal"
+        }
+      ]
+    },
+    {
+      "sourceRun": "fresh-verified-retry-coast",
+      "inputObservedPerRequest": true,
+      "restoredPendingResult": false,
+      "missionIndex": 9,
+      "missionId": "dark-castle",
+      "elapsed": 208,
+      "kills": 25,
+      "gold": 470,
+      "members": [
+        {
+          "hero": "chrom",
+          "health": 108,
+          "level": 11,
+          "equipped": "falchion"
+        },
+        {
+          "hero": "frederick",
+          "health": 112,
+          "level": 11,
+          "equipped": "hammer"
+        },
+        {
+          "hero": "virion",
+          "health": 63,
+          "level": 11,
+          "equipped": "silver-bow"
+        },
+        {
+          "hero": "lissa",
+          "health": 111,
+          "level": 14,
+          "equipped": "heal"
+        }
+      ]
+    }
+  ],
+  "declaredCoastDefeats": [
+    {
+      "sourceRun": "fresh-resume-stage3",
+      "seconds": 179.28,
+      "kills": 33
+    },
+    {
+      "sourceRun": "fresh-retry-coast",
+      "seconds": 123.53,
+      "kills": 14
+    }
+  ],
+  "coastLossQualification": "Input/pilot-confounded. Subsequent guard/lastAttack telemetry exposed missing one-shot pulses and guard/action ordering; do not infer a game balance defect from these losses.",
+  "stoppedCoastPartials": [
+    "fresh-retry2-coast",
+    "fresh-retry3-coast"
+  ],
+  "completedEarnedSave": "fresh-verified-retry-coast/completed-earned-save.json",
+  "finalTreasury": 470,
+  "sourceHashManifest": "source-freeze.json",
+  "gameplayTuning": "No shrine/coast/finale/stat/AI/economy changes. Existing Village60s minima candidate retained; independent pairedVillage run owned by shopagent."
+}

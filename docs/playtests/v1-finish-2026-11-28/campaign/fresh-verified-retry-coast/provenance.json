@@ -1,0 +1,19 @@
+{
+  "mode": "fresh-verified-retry-coast",
+  "provenance": "Exact own fresh-route coast prep, after two actual defeats and two stopped partial input-harness trials. No prior battle replay, no saved gear/gold/XP/stat edits. Every requested one-shot down\u2192poll actual effect\u2192finally up is logged.",
+  "sourceSave": "../fresh-retry-coast/defeat-coast-earned-preparation.json",
+  "sourceSaveSHA256": "b71bc883b0532371b0d74311e7b0583a0071e2df44a667099a6da67cd11c7384",
+  "sourceCode": "../source-freeze.json",
+  "driverSHA256": "bce2bccb11db6fcebf41acb88c8a41dbe1d6224d190fffb8e85fdec757cdcefe",
+  "pilotPolicy": "Attack releases held Control while preserving movement, then holds Space until observed lastAttack changes (700ms bound), finally keyup. Self-heal holds Shift and releases in finally. Rally checks actualrallyReadyAt change; Q/E actual hero; F actual weapon. Eachattempt logs before/after/accepted/guard. False events and scene/hero-transition ambiguities are audited separately. Bow windups no longer cause stationaryguard. Marked current flag prioritized when releasesempty. Native F chooses Heal at shrine. RNG unmodified.",
+  "purchaseAudit": "Raw early helper purchased boolean means row activation, not verified acquisition. Authoritative purchase evidence is actual member inventory/equippedSlot and treasury. Fortify attempt at344G<380 did not buy an item; source inventory retained Physic, and native F explicitly selected Heal+2 at battle start. Physic/Hammer/Silver Bow acquisitions were verified in actual inventory.",
+  "complete": true,
+  "finalCampaignComplete": true,
+  "finalTreasury": 470,
+  "finalInputAudit": {
+    "requestsObserved": 605,
+    "unaccepted": 0,
+    "pageErrors": [],
+    "controllerStability": "All four survived every corrected-run Results (stages5\u201310), so no controlled-hero death autoswitch occurred in these battles. Native Q/E/F gear setup is separately logged."
+  }
+}

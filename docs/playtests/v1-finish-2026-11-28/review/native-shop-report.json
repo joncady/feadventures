@@ -1,0 +1,514 @@
+[
+  {
+    "browserName": "chromium",
+    "width": 667,
+    "mode": "archived-equip",
+    "provenance": "Unmodified archived earned stage9 prep, native equip selection only; not a natural balance trial.",
+    "initial": {
+      "active": true,
+      "phase": "shop",
+      "hero": "lissa",
+      "gold": 75,
+      "rows": [
+        "\u203a Heal +2\nIron Axe\nFortify",
+        "More weapons \u2192  1/3",
+        "Brave Axe",
+        "Silver Axe",
+        "Killer Axe",
+        "Change party",
+        "Deploy \u2192"
+      ],
+      "lissa": {
+        "items": [
+          {
+            "weaponId": "heal",
+            "uses": null,
+            "forge": 2
+          },
+          {
+            "weaponId": "iron-axe",
+            "uses": null
+          },
+          {
+            "weaponId": "fortify",
+            "uses": null
+          }
+        ],
+        "equippedSlot": 0
+      }
+    },
+    "geometry": {
+      "font": 12.086704799107142,
+      "copyBottom": 282.24000549316406,
+      "frameBottom": 476,
+      "buttons": [
+        {
+          "label": "Prev",
+          "h": 44.11647251674107,
+          "w": 67.685546875,
+          "y": 374,
+          "bottom": 447
+        },
+        {
+          "label": "Back",
+          "h": 44.11647251674107,
+          "w": 67.685546875,
+          "y": 374,
+          "bottom": 447
+        },
+        {
+          "label": "Equipped",
+          "h": 44.11647251674107,
+          "w": 67.685546875,
+          "y": 374,
+          "bottom": 447
+        },
+        {
+          "label": "Forge",
+          "h": 44.11647251674107,
+          "w": 67.685546875,
+          "y": 374,
+          "bottom": 447
+        },
+        {
+          "label": "Next",
+          "h": 44.11647251674107,
+          "w": 67.685546875,
+          "y": 374,
+          "bottom": 447
+        }
+      ]
+    },
+    "arena": {
+      "deploying": true,
+      "lissa": {
+        "items": [
+          {
+            "weaponId": "heal",
+            "uses": null,
+            "forge": 2
+          },
+          {
+            "weaponId": "iron-axe",
+            "uses": null
+          },
+          {
+            "weaponId": "fortify",
+            "uses": null
+          }
+        ],
+        "equippedSlot": 2
+      },
+      "treasury": 75
+    },
+    "errors": [],
+    "viewport": {
+      "width": 667,
+      "height": 390
+    }
+  },
+  {
+    "browserName": "chromium",
+    "width": 667,
+    "mode": "free-slot",
+    "provenance": "Functional fixture derived from archived prep with1000G and (free-slot only) Fortify removed. Synthetic shop validation only, never natural campaign evidence.",
+    "initial": {
+      "active": true,
+      "phase": "shop",
+      "hero": "lissa",
+      "gold": 1000,
+      "rows": [
+        "\u203a Heal +2\nIron Axe",
+        "More weapons \u2192  1/3",
+        "Brave Axe",
+        "Fortify",
+        "Silver Axe",
+        "Change party",
+        "Deploy \u2192"
+      ],
+      "lissa": {
+        "items": [
+          {
+            "weaponId": "heal",
+            "uses": null,
+            "forge": 2
+          },
+          {
+            "weaponId": "iron-axe",
+            "uses": null
+          }
+        ],
+        "equippedSlot": 0
+      }
+    },
+    "final": {
+      "active": true,
+      "phase": "shop",
+      "hero": "lissa",
+      "gold": 620,
+      "rows": [
+        "Heal +2\nIron Axe\n\u203a Fortify",
+        "More weapons \u2192  1/3",
+        "Brave Axe",
+        "Silver Axe",
+        "Killer Axe",
+        "Change party",
+        "Deploy \u2192"
+      ],
+      "lissa": {
+        "items": [
+          {
+            "weaponId": "heal",
+            "uses": null,
+            "forge": 2
+          },
+          {
+            "weaponId": "iron-axe",
+            "uses": null
+          },
+          {
+            "weaponId": "fortify",
+            "uses": null
+          }
+        ],
+        "equippedSlot": 2
+      }
+    },
+    "errors": [],
+    "viewport": {
+      "width": 667,
+      "height": 390
+    }
+  },
+  {
+    "browserName": "chromium",
+    "width": 667,
+    "mode": "full-bag",
+    "provenance": "Functional fixture derived from archived prep with1000G and (free-slot only) Fortify removed. Synthetic shop validation only, never natural campaign evidence.",
+    "initial": {
+      "active": true,
+      "phase": "shop",
+      "hero": "lissa",
+      "gold": 1000,
+      "rows": [
+        "\u203a Heal +2\nIron Axe\nFortify",
+        "More weapons \u2192  1/3",
+        "Brave Axe",
+        "Silver Axe",
+        "Killer Axe",
+        "Change party",
+        "Deploy \u2192"
+      ],
+      "lissa": {
+        "items": [
+          {
+            "weaponId": "heal",
+            "uses": null,
+            "forge": 2
+          },
+          {
+            "weaponId": "iron-axe",
+            "uses": null
+          },
+          {
+            "weaponId": "fortify",
+            "uses": null
+          }
+        ],
+        "equippedSlot": 0
+      }
+    },
+    "final": {
+      "active": true,
+      "phase": "shop",
+      "hero": "lissa",
+      "gold": 860,
+      "rows": [
+        "\u203a Mend\nIron Axe\nFortify",
+        "More weapons \u2192  3/3",
+        "Steel Axe",
+        "Heal",
+        "Change party",
+        "Deploy \u2192"
+      ],
+      "lissa": {
+        "items": [
+          {
+            "weaponId": "mend",
+            "uses": null
+          },
+          {
+            "weaponId": "iron-axe",
+            "uses": null
+          },
+          {
+            "weaponId": "fortify",
+            "uses": null
+          }
+        ],
+        "equippedSlot": 0
+      }
+    },
+    "errors": [],
+    "viewport": {
+      "width": 667,
+      "height": 390
+    }
+  },
+  {
+    "browserName": "webkit",
+    "width": 844,
+    "mode": "archived-equip",
+    "provenance": "Unmodified archived earned stage9 prep, native equip selection only; not a natural balance trial.",
+    "initial": {
+      "active": true,
+      "phase": "shop",
+      "hero": "lissa",
+      "gold": 75,
+      "rows": [
+        "\u203a Heal +2\nIron Axe\nFortify",
+        "More weapons \u2192  1/3",
+        "Brave Axe",
+        "Silver Axe",
+        "Killer Axe",
+        "Change party",
+        "Deploy \u2192"
+      ],
+      "lissa": {
+        "items": [
+          {
+            "weaponId": "heal",
+            "uses": null,
+            "forge": 2
+          },
+          {
+            "weaponId": "iron-axe",
+            "uses": null
+          },
+          {
+            "weaponId": "fortify",
+            "uses": null
+          }
+        ],
+        "equippedSlot": 0
+      }
+    },
+    "geometry": {
+      "font": 12.086704799107142,
+      "copyBottom": 282.1875,
+      "frameBottom": 476,
+      "buttons": [
+        {
+          "label": "Prev",
+          "h": 44.11647251674107,
+          "w": 67.685546875,
+          "y": 374,
+          "bottom": 447
+        },
+        {
+          "label": "Back",
+          "h": 44.11647251674107,
+          "w": 67.685546875,
+          "y": 374,
+          "bottom": 447
+        },
+        {
+          "label": "Equipped",
+          "h": 44.11647251674107,
+          "w": 67.685546875,
+          "y": 374,
+          "bottom": 447
+        },
+        {
+          "label": "Forge",
+          "h": 44.11647251674107,
+          "w": 67.685546875,
+          "y": 374,
+          "bottom": 447
+        },
+        {
+          "label": "Next",
+          "h": 44.11647251674107,
+          "w": 67.685546875,
+          "y": 374,
+          "bottom": 447
+        }
+      ]
+    },
+    "arena": {
+      "deploying": true,
+      "lissa": {
+        "items": [
+          {
+            "weaponId": "heal",
+            "uses": null,
+            "forge": 2
+          },
+          {
+            "weaponId": "iron-axe",
+            "uses": null
+          },
+          {
+            "weaponId": "fortify",
+            "uses": null
+          }
+        ],
+        "equippedSlot": 2
+      },
+      "treasury": 75
+    },
+    "errors": [],
+    "viewport": {
+      "width": 844,
+      "height": 390
+    }
+  },
+  {
+    "browserName": "webkit",
+    "width": 844,
+    "mode": "free-slot",
+    "provenance": "Functional fixture derived from archived prep with1000G and (free-slot only) Fortify removed. Synthetic shop validation only, never natural campaign evidence.",
+    "initial": {
+      "active": true,
+      "phase": "shop",
+      "hero": "lissa",
+      "gold": 1000,
+      "rows": [
+        "\u203a Heal +2\nIron Axe",
+        "More weapons \u2192  1/3",
+        "Brave Axe",
+        "Fortify",
+        "Silver Axe",
+        "Change party",
+        "Deploy \u2192"
+      ],
+      "lissa": {
+        "items": [
+          {
+            "weaponId": "heal",
+            "uses": null,
+            "forge": 2
+          },
+          {
+            "weaponId": "iron-axe",
+            "uses": null
+          }
+        ],
+        "equippedSlot": 0
+      }
+    },
+    "final": {
+      "active": true,
+      "phase": "shop",
+      "hero": "lissa",
+      "gold": 620,
+      "rows": [
+        "Heal +2\nIron Axe\n\u203a Fortify",
+        "More weapons \u2192  1/3",
+        "Brave Axe",
+        "Silver Axe",
+        "Killer Axe",
+        "Change party",
+        "Deploy \u2192"
+      ],
+      "lissa": {
+        "items": [
+          {
+            "weaponId": "heal",
+            "uses": null,
+            "forge": 2
+          },
+          {
+            "weaponId": "iron-axe",
+            "uses": null
+          },
+          {
+            "weaponId": "fortify",
+            "uses": null
+          }
+        ],
+        "equippedSlot": 2
+      }
+    },
+    "errors": [],
+    "viewport": {
+      "width": 844,
+      "height": 390
+    }
+  },
+  {
+    "browserName": "webkit",
+    "width": 844,
+    "mode": "full-bag",
+    "provenance": "Functional fixture derived from archived prep with1000G and (free-slot only) Fortify removed. Synthetic shop validation only, never natural campaign evidence.",
+    "initial": {
+      "active": true,
+      "phase": "shop",
+      "hero": "lissa",
+      "gold": 1000,
+      "rows": [
+        "\u203a Heal +2\nIron Axe\nFortify",
+        "More weapons \u2192  1/3",
+        "Brave Axe",
+        "Silver Axe",
+        "Killer Axe",
+        "Change party",
+        "Deploy \u2192"
+      ],
+      "lissa": {
+        "items": [
+          {
+            "weaponId": "heal",
+            "uses": null,
+            "forge": 2
+          },
+          {
+            "weaponId": "iron-axe",
+            "uses": null
+          },
+          {
+            "weaponId": "fortify",
+            "uses": null
+          }
+        ],
+        "equippedSlot": 0
+      }
+    },
+    "final": {
+      "active": true,
+      "phase": "shop",
+      "hero": "lissa",
+      "gold": 860,
+      "rows": [
+        "\u203a Mend\nIron Axe\nFortify",
+        "More weapons \u2192  3/3",
+        "Steel Axe",
+        "Heal",
+        "Change party",
+        "Deploy \u2192"
+      ],
+      "lissa": {
+        "items": [
+          {
+            "weaponId": "mend",
+            "uses": null
+          },
+          {
+            "weaponId": "iron-axe",
+            "uses": null
+          },
+          {
+            "weaponId": "fortify",
+            "uses": null
+          }
+        ],
+        "equippedSlot": 0
+      }
+    },
+    "errors": [],
+    "viewport": {
+      "width": 844,
+      "height": 390
+    }
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "sourceDifferencePaths": [
+    "src/game/data/campaign-catalog.ts",
+    "src/game/data/campaign-expansion.ts"
+  ],
+  "candidateSourceMatchesWorkspace": true,
+  "identicalCanonicalPreparationSHA256": "06c75af5e8b7cec7dee5a519b896eb1fc80516c0c051b9dd0d78e6b0984d66f8",
+  "identicalDriverSHA256": "d03bb35ab18c6b816747191450f117ae50d024b44d2559e35130e90dbf0f352d",
+  "runs": {
+    "baseline": {
+      "elapsed": 163,
+      "kills": 32,
+      "reward": 100,
+      "survivors": 4,
+      "acceptedInputs": 41,
+      "totalInputs": 41,
+      "recomputedEmptyTailSeconds": 70.92032999999897,
+      "lastWaveEndpoint": "integer real Results.elapsed; subsecond precision unavailable",
+      "observerTeardownErrorRetained": "TypeError: Cannot read properties of undefined (reading 'entries')",
+      "pageErrors": []
+    },
+    "candidate": {
+      "elapsed": 133,
+      "kills": 32,
+      "reward": 100,
+      "survivors": 4,
+      "acceptedInputs": 34,
+      "totalInputs": 34,
+      "recomputedEmptyTailSeconds": 37.937129999999016,
+      "lastWaveEndpoint": "integer real Results.elapsed; subsecond precision unavailable",
+      "observerTeardownErrorRetained": "TypeError: Cannot read properties of undefined (reading 'entries')",
+      "pageErrors": []
+    }
+  }
+}

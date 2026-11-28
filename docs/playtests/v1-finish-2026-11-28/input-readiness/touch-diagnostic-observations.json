@@ -1,0 +1,599 @@
+{
+  "limitations": "Successful instrumented observations. Exact cause of original first touchStart failure was not captured; no production root cause claimed. CPU throttle was diagnostic only.",
+  "observations": [
+    {
+      "kind": "normal geometry capture",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "boundsUsed": {
+        "x": 151.234375,
+        "y": 59,
+        "width": 541.484375,
+        "height": 328.765625
+      },
+      "observation": {
+        "rect": {
+          "x": 151.234375,
+          "y": 59,
+          "width": 541.484375,
+          "height": 328.765625
+        },
+        "displayScale": {
+          "x": 1.6547107199538307,
+          "y": 1.6546742074996434
+        },
+        "canvasBounds": {
+          "type": 5,
+          "x": 151.234375,
+          "y": 59,
+          "width": 541.484375,
+          "height": 328.765625
+        },
+        "enabled": true,
+        "visible": true,
+        "ui": "battle"
+      },
+      "firstNativeTouch": null
+    },
+    {
+      "kind": "normal geometry capture",
+      "viewport": {
+        "width": 932,
+        "height": 430
+      },
+      "boundsUsed": {
+        "x": 162.296875,
+        "y": 59,
+        "width": 607.390625,
+        "height": 368.78125
+      },
+      "observation": {
+        "rect": {
+          "x": 162.296875,
+          "y": 59,
+          "width": 607.390625,
+          "height": 368.78125
+        },
+        "displayScale": {
+          "x": 1.4751627093355286,
+          "y": 1.475129226336751
+        },
+        "canvasBounds": {
+          "type": 5,
+          "x": 162.296875,
+          "y": 59,
+          "width": 607.390625,
+          "height": 368.78125
+        },
+        "enabled": true,
+        "visible": true,
+        "ui": "battle"
+      },
+      "firstNativeTouch": null
+    },
+    {
+      "kind": "normal geometry capture",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "boundsUsed": {
+        "x": 151.234375,
+        "y": 59,
+        "width": 541.484375,
+        "height": 328.765625
+      },
+      "observation": {
+        "rect": {
+          "x": 151.234375,
+          "y": 59,
+          "width": 541.484375,
+          "height": 328.765625
+        },
+        "displayScale": {
+          "x": 1.6547107199538307,
+          "y": 1.6546742074996434
+        },
+        "canvasBounds": {
+          "type": 5,
+          "x": 151.234375,
+          "y": 59,
+          "width": 541.484375,
+          "height": 328.765625
+        },
+        "enabled": true,
+        "visible": true,
+        "ui": "battle"
+      },
+      "firstNativeTouch": null
+    },
+    {
+      "kind": "normal geometry capture",
+      "viewport": {
+        "width": 932,
+        "height": 430
+      },
+      "boundsUsed": {
+        "x": 162.296875,
+        "y": 59,
+        "width": 607.390625,
+        "height": 368.78125
+      },
+      "observation": {
+        "rect": {
+          "x": 162.296875,
+          "y": 59,
+          "width": 607.390625,
+          "height": 368.78125
+        },
+        "displayScale": {
+          "x": 1.4751627093355286,
+          "y": 1.475129226336751
+        },
+        "canvasBounds": {
+          "type": 5,
+          "x": 162.296875,
+          "y": 59,
+          "width": 607.390625,
+          "height": 368.78125
+        },
+        "enabled": true,
+        "visible": true,
+        "ui": "battle"
+      },
+      "firstNativeTouch": null
+    },
+    {
+      "kind": "diagnostic CPU8 geometry capture",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "boundsUsed": {
+        "x": 151.234375,
+        "y": 59,
+        "width": 541.484375,
+        "height": 328.765625
+      },
+      "observation": {
+        "rect": {
+          "x": 151.234375,
+          "y": 59,
+          "width": 541.484375,
+          "height": 328.765625
+        },
+        "displayScale": {
+          "x": 1.6547107199538307,
+          "y": 1.6546742074996434
+        },
+        "canvasBounds": {
+          "type": 5,
+          "x": 151.234375,
+          "y": 59,
+          "width": 541.484375,
+          "height": 328.765625
+        },
+        "enabled": true,
+        "visible": true,
+        "ui": "battle"
+      },
+      "firstNativeTouch": null
+    },
+    {
+      "kind": "diagnostic CPU8 geometry capture",
+      "viewport": {
+        "width": 932,
+        "height": 430
+      },
+      "boundsUsed": {
+        "x": 162.296875,
+        "y": 59,
+        "width": 607.390625,
+        "height": 368.78125
+      },
+      "observation": {
+        "rect": {
+          "x": 162.296875,
+          "y": 59,
+          "width": 607.390625,
+          "height": 368.78125
+        },
+        "displayScale": {
+          "x": 1.4751627093355286,
+          "y": 1.475129226336751
+        },
+        "canvasBounds": {
+          "type": 5,
+          "x": 162.296875,
+          "y": 59,
+          "width": 607.390625,
+          "height": 368.78125
+        },
+        "enabled": true,
+        "visible": true,
+        "ui": "battle"
+      },
+      "firstNativeTouch": null
+    },
+    {
+      "kind": "diagnostic CPU8 geometry capture",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "boundsUsed": {
+        "x": 151.234375,
+        "y": 59,
+        "width": 541.484375,
+        "height": 328.765625
+      },
+      "observation": {
+        "rect": {
+          "x": 151.234375,
+          "y": 59,
+          "width": 541.484375,
+          "height": 328.765625
+        },
+        "displayScale": {
+          "x": 1.6547107199538307,
+          "y": 1.6546742074996434
+        },
+        "canvasBounds": {
+          "type": 5,
+          "x": 151.234375,
+          "y": 59,
+          "width": 541.484375,
+          "height": 328.765625
+        },
+        "enabled": true,
+        "visible": true,
+        "ui": "battle"
+      },
+      "firstNativeTouch": null
+    },
+    {
+      "kind": "diagnostic CPU8 geometry capture",
+      "viewport": {
+        "width": 932,
+        "height": 430
+      },
+      "boundsUsed": {
+        "x": 162.296875,
+        "y": 59,
+        "width": 607.390625,
+        "height": 368.78125
+      },
+      "observation": {
+        "rect": {
+          "x": 162.296875,
+          "y": 59,
+          "width": 607.390625,
+          "height": 368.78125
+        },
+        "displayScale": {
+          "x": 1.4751627093355286,
+          "y": 1.475129226336751
+        },
+        "canvasBounds": {
+          "type": 5,
+          "x": 162.296875,
+          "y": 59,
+          "width": 607.390625,
+          "height": 368.78125
+        },
+        "enabled": true,
+        "visible": true,
+        "ui": "battle"
+      },
+      "firstNativeTouch": null
+    },
+    {
+      "kind": "normal composed-path capture",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "boundsUsed": {
+        "x": 151.234375,
+        "y": 59,
+        "width": 541.484375,
+        "height": 328.765625
+      },
+      "observation": {
+        "rect": {
+          "x": 151.234375,
+          "y": 59,
+          "width": 541.484375,
+          "height": 328.765625
+        },
+        "displayScale": {
+          "x": 1.6547107199538307,
+          "y": 1.6546742074996434
+        },
+        "canvasBounds": {
+          "type": 5,
+          "x": 151.234375,
+          "y": 59,
+          "width": 541.484375,
+          "height": 328.765625
+        },
+        "enabled": true,
+        "visible": true,
+        "ui": "battle",
+        "playing": true,
+        "hit": "CANVAS",
+        "hitId": "",
+        "sceneOrder": [
+          "Boot",
+          "Arena",
+          "Interface"
+        ]
+      },
+      "firstNativeTouch": null
+    },
+    {
+      "kind": "normal composed-path capture",
+      "viewport": {
+        "width": 932,
+        "height": 430
+      },
+      "boundsUsed": {
+        "x": 162.296875,
+        "y": 59,
+        "width": 607.390625,
+        "height": 368.78125
+      },
+      "observation": {
+        "rect": {
+          "x": 162.296875,
+          "y": 59,
+          "width": 607.390625,
+          "height": 368.78125
+        },
+        "displayScale": {
+          "x": 1.4751627093355286,
+          "y": 1.475129226336751
+        },
+        "canvasBounds": {
+          "type": 5,
+          "x": 162.296875,
+          "y": 59,
+          "width": 607.390625,
+          "height": 368.78125
+        },
+        "enabled": true,
+        "visible": true,
+        "ui": "battle",
+        "playing": true,
+        "hit": "CANVAS",
+        "hitId": "",
+        "sceneOrder": [
+          "Boot",
+          "Arena",
+          "Interface"
+        ]
+      },
+      "firstNativeTouch": {
+        "kind": "domtouch",
+        "points": [
+          {
+            "x": 249.3666534423828,
+            "y": 316.7525634765625
+          }
+        ],
+        "path": [
+          "CANVAS",
+          "DIV",
+          "SECTION",
+          "MAIN"
+        ]
+      }
+    },
+    {
+      "kind": "normal composed-path capture",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "boundsUsed": {
+        "x": 151.234375,
+        "y": 59,
+        "width": 541.484375,
+        "height": 328.765625
+      },
+      "observation": {
+        "rect": {
+          "x": 151.234375,
+          "y": 59,
+          "width": 541.484375,
+          "height": 328.765625
+        },
+        "displayScale": {
+          "x": 1.6547107199538307,
+          "y": 1.6546742074996434
+        },
+        "canvasBounds": {
+          "type": 5,
+          "x": 151.234375,
+          "y": 59,
+          "width": 541.484375,
+          "height": 328.765625
+        },
+        "enabled": true,
+        "visible": true,
+        "ui": "battle",
+        "playing": true,
+        "hit": "CANVAS",
+        "hitId": "",
+        "sceneOrder": [
+          "Boot",
+          "Arena",
+          "Interface"
+        ]
+      },
+      "firstNativeTouch": null
+    },
+    {
+      "kind": "normal composed-path capture",
+      "viewport": {
+        "width": 932,
+        "height": 430
+      },
+      "boundsUsed": {
+        "x": 162.296875,
+        "y": 59,
+        "width": 607.390625,
+        "height": 368.78125
+      },
+      "observation": {
+        "rect": {
+          "x": 162.296875,
+          "y": 59,
+          "width": 607.390625,
+          "height": 368.78125
+        },
+        "displayScale": {
+          "x": 1.4751627093355286,
+          "y": 1.475129226336751
+        },
+        "canvasBounds": {
+          "type": 5,
+          "x": 162.296875,
+          "y": 59,
+          "width": 607.390625,
+          "height": 368.78125
+        },
+        "enabled": true,
+        "visible": true,
+        "ui": "battle",
+        "playing": true,
+        "hit": "CANVAS",
+        "hitId": "",
+        "sceneOrder": [
+          "Boot",
+          "Arena",
+          "Interface"
+        ]
+      },
+      "firstNativeTouch": {
+        "kind": "domtouch",
+        "points": [
+          {
+            "x": 249.3666534423828,
+            "y": 316.7525634765625
+          }
+        ],
+        "path": [
+          "CANVAS",
+          "DIV",
+          "SECTION",
+          "MAIN"
+        ]
+      }
+    },
+    {
+      "kind": "normal composed-path capture",
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "boundsUsed": {
+        "x": 151.234375,
+        "y": 59,
+        "width": 541.484375,
+        "height": 328.765625
+      },
+      "observation": {
+        "rect": {
+          "x": 151.234375,
+          "y": 59,
+          "width": 541.484375,
+          "height": 328.765625
+        },
+        "displayScale": {
+          "x": 1.6547107199538307,
+          "y": 1.6546742074996434
+        },
+        "canvasBounds": {
+          "type": 5,
+          "x": 151.234375,
+          "y": 59,
+          "width": 541.484375,
+          "height": 328.765625
+        },
+        "enabled": true,
+        "visible": true,
+        "ui": "battle",
+        "playing": true,
+        "hit": "CANVAS",
+        "hitId": "",
+        "sceneOrder": [
+          "Boot",
+          "Arena",
+          "Interface"
+        ]
+      },
+      "firstNativeTouch": null
+    },
+    {
+      "kind": "normal composed-path capture",
+      "viewport": {
+        "width": 932,
+        "height": 430
+      },
+      "boundsUsed": {
+        "x": 162.296875,
+        "y": 59,
+        "width": 607.390625,
+        "height": 368.78125
+      },
+      "observation": {
+        "rect": {
+          "x": 162.296875,
+          "y": 59,
+          "width": 607.390625,
+          "height": 368.78125
+        },
+        "displayScale": {
+          "x": 1.4751627093355286,
+          "y": 1.475129226336751
+        },
+        "canvasBounds": {
+          "type": 5,
+          "x": 162.296875,
+          "y": 59,
+          "width": 607.390625,
+          "height": 368.78125
+        },
+        "enabled": true,
+        "visible": true,
+        "ui": "battle",
+        "playing": true,
+        "hit": "CANVAS",
+        "hitId": "",
+        "sceneOrder": [
+          "Boot",
+          "Arena",
+          "Interface"
+        ]
+      },
+      "firstNativeTouch": {
+        "kind": "domtouch",
+        "points": [
+          {
+            "x": 249.3666534423828,
+            "y": 316.7525634765625
+          }
+        ],
+        "path": [
+          "CANVAS",
+          "DIV",
+          "SECTION",
+          "MAIN"
+        ]
+      }
+    }
+  ]
+}

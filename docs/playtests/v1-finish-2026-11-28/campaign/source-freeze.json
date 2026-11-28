@@ -1,0 +1,9 @@
+{
+  "root": "/tmp/fe-campaign-frozen-2026-11-28",
+  "notes": "Source copied before shrine comparison; public assets and dependencies symlinked, not mutated by pilot.",
+  "sha256": {
+    "/tmp/fe-campaign-frozen-2026-11-28/src/game/data/campaign-expansion.ts": "d7f2e17d5d839843eac2f37c7c35027fb8bcd41e9c6578fa089d70a5a221d5f3",
+    "/tmp/fe-campaign-frozen-2026-11-28/src/game/scenes/ArenaScene.ts": "7fce9b8276ea7985681c7777311b573d9b0e53310c701c00c17895a2c7ca5a7e",
+    "/tmp/fe-campaign-frozen-2026-11-28/src/main.ts": "d6d532138f71a20a03a2cfba0900bb3ba19ae9aec89b15fefb0067b70fff021c"
+  }
+}

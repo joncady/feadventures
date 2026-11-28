@@ -1,0 +1,9 @@
+{
+  "mode": "fresh-retry3-coast",
+  "provenance": "Exact own fresh-start coast prep after two actual defeats and one paused invalid-input attempt. No prior battle replay, no saved gear/gold/XP/stat edit. First pilot requiring80ms attack/Rally taps and observed lastAttack progress.",
+  "sourceSave": "../fresh-retry2-coast/paused-earned-preparation.json",
+  "sourceSaveSHA256": "5e036a270693717aff3806dfd1df3f44ad6659b409af50cfb8112ed983fccfde",
+  "sourceCode": "../source-freeze.json",
+  "driverSHA256": "08f7daee76d0701e381566129679dac9205748d33685f0217bdae97dcbc6dc40",
+  "pilotPolicy": "Attack/self-heal/Rally keyboard taps last80ms so Phaser observes a down frame; earlier0ms taps could be cleared by keyup before update. Bow windups do not trigger stationaryguard. Native marked flag prioritization unchanged. Native F chooses Heal at shrine. RNG unmodified. Prior losses retained but cannot establish balance difficulty while controlled attacks may have been missed."
+}

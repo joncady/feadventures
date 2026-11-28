@@ -1,0 +1,1047 @@
+{
+  "fresh": {
+    "armoryStateAudit": [],
+    "inputVerification": {
+      "requestsObserved": 0,
+      "unacceptedRequests": [],
+      "acceptedAttackValuesNotAdvancing": []
+    },
+    "provenance": {
+      "mode": "fresh",
+      "sourceSave": null,
+      "sourceSaveSHA256": null,
+      "sourceCode": "../source-freeze.json",
+      "runtimeInputs": "Native keyboard/mouse only; exact-entry imports and separate navigation fields used for read-only telemetry/route planning. No clock, stats, positions, enemies or outcome mutation.",
+      "pilotPolicy": {
+        "controlled": "Chrom, then Frederick, then Virion, then any living member",
+        "shrineHoldingPoint": [
+          544,
+          432
+        ],
+        "lissaStage9Staff": "Fortify selected with native F",
+        "defense": "Native guard against nearby physical windups, lateral movement against magic/boss telegraphs, Rally when ready with >1 visible hostile, nearby health pickups below60% controlled HP",
+        "target": "Visible commander then nearest visible ordinary hostile; open courtyard leash145px during shrine approach",
+        "randomness": "Not seeded or overridden. Crits, enemy movement and execution differ between trials; no causal equipment inference from one run each."
+      },
+      "driverRevisions": "Shop helpers adapted after first setup-only attempt for new equipment/purchase modals; later unaffordable Forge uses native Back. Incomplete healer/lower-courtyard exploratory pilots changed only controlled hero/holding point. No battle policy/source edits injected into running processes.",
+      "provenance": "Fresh new story native selection; actual wins stages1\u20132. Stopped only in stage3 shop due pilot helper leaving unaffordable Forge modal open. Continued in fresh-resume-stage3."
+    },
+    "complete": false,
+    "failure": "Error: page.waitForTimeout: Target page, context or browser has been closed",
+    "aborted": "After actual stage2 victory, native shop pilot attempted an unaffordable higher forge, leaving modal open. Stopped setup-only loop; no gameplay defect. Route will resume exact saved stage2 Results checkpoint, with corrected native modal handling; no fabricated progression.",
+    "defeats": [],
+    "victories": [
+      {
+        "restoredPendingResult": false,
+        "missionIndex": 0,
+        "missionId": "east-road",
+        "elapsed": 145,
+        "kills": 48,
+        "gold": 613,
+        "members": [
+          {
+            "hero": "chrom",
+            "health": 96,
+            "level": 2,
+            "equipped": "falchion"
+          },
+          {
+            "hero": "frederick",
+            "health": 84,
+            "level": 2,
+            "equipped": "iron-lance"
+          },
+          {
+            "hero": "virion",
+            "health": 101,
+            "level": 2,
+            "equipped": "iron-bow"
+          },
+          {
+            "hero": "lissa",
+            "health": 102,
+            "level": 3,
+            "equipped": "heal"
+          }
+        ]
+      },
+      {
+        "restoredPendingResult": false,
+        "missionIndex": 1,
+        "missionId": "village-watch",
+        "elapsed": 133,
+        "kills": 32,
+        "gold": 394,
+        "members": [
+          {
+            "hero": "chrom",
+            "health": 97,
+            "level": 3,
+            "equipped": "falchion"
+          },
+          {
+            "hero": "frederick",
+            "health": 100,
+            "level": 3,
+            "equipped": "iron-lance"
+          },
+          {
+            "hero": "virion",
+            "health": 102,
+            "level": 3,
+            "equipped": "iron-bow"
+          },
+          {
+            "hero": "lissa",
+            "health": 97,
+            "level": 4,
+            "equipped": "heal"
+          }
+        ]
+      }
+    ],
+    "stages": {
+      "0": {
+        "lastBattleSeconds": 143.73,
+        "maxObservedEnemies": 8,
+        "minSampledHP": {
+          "chrom": 66,
+          "frederick": 66,
+          "virion": 100,
+          "lissa": 77
+        },
+        "bossFirstSampleSeconds": null
+      },
+      "1": {
+        "lastBattleSeconds": 131.34,
+        "maxObservedEnemies": 6,
+        "minSampledHP": {
+          "chrom": 79,
+          "frederick": 86,
+          "virion": 86,
+          "lissa": 97
+        },
+        "bossFirstSampleSeconds": null
+      }
+    },
+    "pageErrors": [],
+    "withinMissionClockReversals": []
+  },
+  "fresh-resume-stage3": {
+    "armoryStateAudit": [],
+    "inputVerification": {
+      "requestsObserved": 0,
+      "unacceptedRequests": [],
+      "acceptedAttackValuesNotAdvancing": []
+    },
+    "provenance": {
+      "mode": "fresh-resume-stage3",
+      "sourceSave": "docs/playtests/v1-finish-2026-11-28/campaign/fresh/stage-2-earned-checkpoint.json",
+      "sourceSaveSHA256": "f6632e6f67f64165cd7f444bbe469e7a977ede9d17cd486262654fe55cfa7b5d",
+      "sourceCode": "../source-freeze.json",
+      "runtimeInputs": "Native keyboard/mouse only; exact-entry imports and separate navigation fields used for read-only telemetry/route planning. No clock, stats, positions, enemies or outcome mutation.",
+      "pilotPolicy": {
+        "controlled": "Chrom, then Frederick, then Virion, then any living member",
+        "shrineHoldingPoint": [
+          544,
+          432
+        ],
+        "lissaStage9Staff": "Fortify selected with native F",
+        "defense": "Native guard against nearby physical windups, lateral movement against magic/boss telegraphs, Rally when ready with >1 visible hostile, nearby health pickups below60% controlled HP",
+        "target": "Visible commander then nearest visible ordinary hostile; open courtyard leash145px during shrine approach",
+        "randomness": "Not seeded or overridden. Crits, enemy movement and execution differ between trials; no causal equipment inference from one run each."
+      },
+      "driverRevisions": "Shop helpers adapted after first setup-only attempt for new equipment/purchase modals; later unaffordable Forge uses native Back. Incomplete healer/lower-courtyard exploratory pilots changed only controlled hero/holding point. No battle policy/source edits injected into running processes.",
+      "provenance": "Own fresh-start earned route continued from exact stage2 Results save, not historical stage9 fixture. Unsuccessful shop-only setup at stage3 rolled back to Results; native shop replay reproduced same114G, ChromFalchion+3 and other main items+1 before any stage3 battle. No earlier battle rewards/stats rerolled."
+    },
+    "complete": false,
+    "failure": null,
+    "aborted": null,
+    "defeats": [
+      {
+        "mission": 4,
+        "elapsed": 179.28,
+        "kills": 33
+      }
+    ],
+    "victories": [
+      {
+        "restoredPendingResult": true,
+        "missionIndex": 1,
+        "missionId": "village-watch",
+        "elapsed": 133,
+        "kills": 32,
+        "gold": 394,
+        "members": [
+          {
+            "hero": "chrom",
+            "health": 97,
+            "level": 3,
+            "equipped": "falchion"
+          },
+          {
+            "hero": "frederick",
+            "health": 100,
+            "level": 3,
+            "equipped": "iron-lance"
+          },
+          {
+            "hero": "virion",
+            "health": 102,
+            "level": 3,
+            "equipped": "iron-bow"
+          },
+          {
+            "hero": "lissa",
+            "health": 97,
+            "level": 4,
+            "equipped": "heal"
+          }
+        ]
+      },
+      {
+        "restoredPendingResult": false,
+        "missionIndex": 2,
+        "missionId": "plegian-gate",
+        "elapsed": 162,
+        "kills": 24,
+        "gold": 428,
+        "members": [
+          {
+            "hero": "chrom",
+            "health": 102,
+            "level": 4,
+            "equipped": "falchion"
+          },
+          {
+            "hero": "frederick",
+            "health": 105,
+            "level": 4,
+            "equipped": "iron-lance"
+          },
+          {
+            "hero": "virion",
+            "health": 103,
+            "level": 4,
+            "equipped": "iron-bow"
+          },
+          {
+            "hero": "lissa",
+            "health": 104,
+            "level": 5,
+            "equipped": "heal"
+          }
+        ]
+      },
+      {
+        "restoredPendingResult": false,
+        "missionIndex": 3,
+        "missionId": "village",
+        "elapsed": 194,
+        "kills": 33,
+        "gold": 376,
+        "members": [
+          {
+            "hero": "chrom",
+            "health": 103,
+            "level": 5,
+            "equipped": "falchion"
+          },
+          {
+            "hero": "frederick",
+            "health": 86,
+            "level": 5,
+            "equipped": "iron-lance"
+          },
+          {
+            "hero": "virion",
+            "health": 104,
+            "level": 5,
+            "equipped": "iron-bow"
+          },
+          {
+            "hero": "lissa",
+            "health": 106,
+            "level": 7,
+            "equipped": "heal"
+          }
+        ]
+      }
+    ],
+    "stages": {
+      "2": {
+        "lastBattleSeconds": 161.09,
+        "maxObservedEnemies": 10,
+        "minSampledHP": {
+          "chrom": 76,
+          "frederick": 76,
+          "virion": 78,
+          "lissa": 85
+        },
+        "bossFirstSampleSeconds": null
+      },
+      "3": {
+        "lastBattleSeconds": 192.94,
+        "maxObservedEnemies": 10,
+        "minSampledHP": {
+          "chrom": 78,
+          "frederick": 86,
+          "virion": 97,
+          "lissa": 69
+        },
+        "bossFirstSampleSeconds": 141.33
+      },
+      "4": {
+        "lastBattleSeconds": 178.21,
+        "maxObservedEnemies": 16,
+        "minSampledHP": {
+          "chrom": 0,
+          "frederick": 18,
+          "virion": 0,
+          "lissa": 0
+        },
+        "bossFirstSampleSeconds": null
+      }
+    },
+    "pageErrors": [],
+    "withinMissionClockReversals": []
+  },
+  "fresh-retry-coast": {
+    "armoryStateAudit": [],
+    "inputVerification": {
+      "requestsObserved": 0,
+      "unacceptedRequests": [],
+      "acceptedAttackValuesNotAdvancing": []
+    },
+    "provenance": {
+      "mode": "fresh-retry-coast",
+      "provenance": "Own fresh-start earned coast preparation restored exactly after actual coast defeat179.28s; no earlier battle replay, no equipment/stat/gold edits. Subsequent chapters carry earned outcomes in same context.",
+      "sourceSave": "../fresh-resume-stage3/defeat-coast-earned-preparation.json",
+      "sourceSaveSHA256": "83b3aa34986891e3cdacf4d0d657ddd6587ade7aad15680d3e570daa9cc9a11f",
+      "sourceCode": "../source-freeze.json",
+      "driverSnapshot": "driver-source.txt (run from campaign root as native-driver.mjs to preserve relative imports)",
+      "driverSHA256": "a47357b3fb2b944d693e030446233d3ab275ef46838df7075020bf073715b70a",
+      "pilotPolicy": "Native keys/mouse; same fighter/guard/attack policy, but advance missions prioritize their marked current flag once releases are empty instead of fighting every survivor. This corrects a pilot objective error, not game difficulty. At shrine native F explicitly equips Heal for faster single-target recovery; Fortify remains a group-heal option, not a flat upgrade. No RNG override."
+    },
+    "complete": false,
+    "failure": null,
+    "aborted": null,
+    "defeats": [
+      {
+        "mission": 4,
+        "elapsed": 123.53,
+        "kills": 14
+      }
+    ],
+    "victories": [],
+    "stages": {
+      "4": {
+        "lastBattleSeconds": 122.36,
+        "maxObservedEnemies": 16,
+        "minSampledHP": {
+          "chrom": 0,
+          "frederick": 0,
+          "virion": 7,
+          "lissa": 0
+        },
+        "bossFirstSampleSeconds": null
+      }
+    },
+    "pageErrors": [],
+    "withinMissionClockReversals": []
+  },
+  "fresh-retry2-coast": {
+    "armoryStateAudit": [],
+    "inputVerification": {
+      "requestsObserved": 0,
+      "unacceptedRequests": [],
+      "acceptedAttackValuesNotAdvancing": []
+    },
+    "provenance": {
+      "mode": "fresh-retry2-coast",
+      "provenance": "Own fresh-start earned coast preparation restored exactly after second coast defeat123.53s. No prior battle replay, no saved gold/equipment/XP/stat changes. Third coast attempt (two declared defeats).",
+      "sourceSave": "../fresh-retry-coast/defeat-coast-earned-preparation.json",
+      "sourceSaveSHA256": "b71bc883b0532371b0d74311e7b0583a0071e2df44a667099a6da67cd11c7384",
+      "sourceCode": "../source-freeze.json",
+      "driverSHA256": "dcc4a5422002f934b9e19c9599ef3bd0c9338ebd99ba7f1f542e7378f0e45dde",
+      "pilotPolicy": "Only combat policy correction from preceding retry: bow windups no longer trigger stationary guard; controller closes/attacks normally instead. Melee guard, native Rally/pickups, magic evasion and objective flag prioritization remain unchanged. Extra guard/lastAttack/velocity telemetry is read-only. Native F will choose Heal at shrine. RNG unmodified."
+    },
+    "complete": false,
+    "failure": null,
+    "aborted": "Stopped using native P after telemetry showed lastAttack=-Infinity despite nearby ready targets; rapid0ms keyboard taps were not recognized reliably. Fixing driver to80ms taps before further balance inference.",
+    "defeats": [],
+    "victories": [],
+    "stages": {
+      "4": {
+        "lastBattleSeconds": 93.3,
+        "maxObservedEnemies": 16,
+        "minSampledHP": {
+          "chrom": 0,
+          "frederick": 0,
+          "virion": 38,
+          "lissa": 0
+        },
+        "bossFirstSampleSeconds": null
+      }
+    },
+    "pageErrors": [],
+    "withinMissionClockReversals": []
+  },
+  "fresh-retry3-coast": {
+    "armoryStateAudit": [],
+    "inputVerification": {
+      "requestsObserved": 0,
+      "unacceptedRequests": [],
+      "acceptedAttackValuesNotAdvancing": []
+    },
+    "provenance": {
+      "mode": "fresh-retry3-coast",
+      "provenance": "Exact own fresh-start coast prep after two actual defeats and one paused invalid-input attempt. No prior battle replay, no saved gear/gold/XP/stat edit. First pilot requiring80ms attack/Rally taps and observed lastAttack progress.",
+      "sourceSave": "../fresh-retry2-coast/paused-earned-preparation.json",
+      "sourceSaveSHA256": "5e036a270693717aff3806dfd1df3f44ad6659b409af50cfb8112ed983fccfde",
+      "sourceCode": "../source-freeze.json",
+      "driverSHA256": "08f7daee76d0701e381566129679dac9205748d33685f0217bdae97dcbc6dc40",
+      "pilotPolicy": "Attack/self-heal/Rally keyboard taps last80ms so Phaser observes a down frame; earlier0ms taps could be cleared by keyup before update. Bow windups do not trigger stationaryguard. Native marked flag prioritization unchanged. Native F chooses Heal at shrine. RNG unmodified. Prior losses retained but cannot establish balance difficulty while controlled attacks may have been missed."
+    },
+    "complete": false,
+    "failure": null,
+    "aborted": "Superseded before any acceptance conclusion:80ms timing was being replaced by down\u2192observe actual state change\u2192finally up. Prior80ms samples show actual attacks, but final pilot will verify every one-shot.",
+    "defeats": [],
+    "victories": [],
+    "stages": {
+      "4": {
+        "lastBattleSeconds": 26.98,
+        "maxObservedEnemies": 8,
+        "minSampledHP": {
+          "chrom": 97,
+          "frederick": 93,
+          "virion": 91,
+          "lissa": 74
+        },
+        "bossFirstSampleSeconds": null
+      }
+    },
+    "pageErrors": [],
+    "withinMissionClockReversals": []
+  },
+  "fresh-verified-retry-coast": {
+    "armoryStateAudit": [
+      {
+        "hero": "lissa",
+        "item": "physic",
+        "rawHelperPurchasedFlag": true,
+        "actualOwned": true,
+        "actualEquipped": "physic",
+        "treasury": 227
+      },
+      {
+        "hero": "frederick",
+        "item": "hammer",
+        "rawHelperPurchasedFlag": true,
+        "actualOwned": true,
+        "actualEquipped": "hammer",
+        "treasury": 320
+      },
+      {
+        "hero": "virion",
+        "item": "silver-bow",
+        "rawHelperPurchasedFlag": true,
+        "actualOwned": true,
+        "actualEquipped": "silver-bow",
+        "treasury": 90
+      },
+      {
+        "hero": "lissa",
+        "item": "fortify",
+        "rawHelperPurchasedFlag": true,
+        "actualOwned": false,
+        "actualEquipped": "physic",
+        "treasury": 344
+      }
+    ],
+    "inputVerification": {
+      "requestsObserved": 605,
+      "unacceptedRequests": [],
+      "acceptedAttackValuesNotAdvancing": []
+    },
+    "provenance": {
+      "mode": "fresh-verified-retry-coast",
+      "provenance": "Exact own fresh-route coast prep, after two actual defeats and two stopped partial input-harness trials. No prior battle replay, no saved gear/gold/XP/stat edits. Every requested one-shot down\u2192poll actual effect\u2192finally up is logged.",
+      "sourceSave": "../fresh-retry-coast/defeat-coast-earned-preparation.json",
+      "sourceSaveSHA256": "b71bc883b0532371b0d74311e7b0583a0071e2df44a667099a6da67cd11c7384",
+      "sourceCode": "../source-freeze.json",
+      "driverSHA256": "bce2bccb11db6fcebf41acb88c8a41dbe1d6224d190fffb8e85fdec757cdcefe",
+      "pilotPolicy": "Attack releases held Control while preserving movement, then holds Space until observed lastAttack changes (700ms bound), finally keyup. Self-heal holds Shift and releases in finally. Rally checks actualrallyReadyAt change; Q/E actual hero; F actual weapon. Eachattempt logs before/after/accepted/guard. False events and scene/hero-transition ambiguities are audited separately. Bow windups no longer cause stationaryguard. Marked current flag prioritized when releasesempty. Native F chooses Heal at shrine. RNG unmodified.",
+      "purchaseAudit": "Raw early helper purchased boolean means row activation, not verified acquisition. Authoritative purchase evidence is actual member inventory/equippedSlot and treasury. Fortify attempt at344G<380 did not buy an item; source inventory retained Physic, and native F explicitly selected Heal+2 at battle start. Physic/Hammer/Silver Bow acquisitions were verified in actual inventory.",
+      "complete": true,
+      "finalCampaignComplete": true,
+      "finalTreasury": 470,
+      "finalInputAudit": {
+        "requestsObserved": 605,
+        "unaccepted": 0,
+        "pageErrors": [],
+        "controllerStability": "All four survived every corrected-run Results (stages5\u201310), so no controlled-hero death autoswitch occurred in these battles. Native Q/E/F gear setup is separately logged."
+      }
+    },
+    "complete": true,
+    "failure": null,
+    "aborted": null,
+    "defeats": [],
+    "victories": [
+      {
+        "restoredPendingResult": false,
+        "missionIndex": 4,
+        "missionId": "valm-landing",
+        "elapsed": 175,
+        "kills": 48,
+        "gold": 467,
+        "members": [
+          {
+            "hero": "chrom",
+            "health": 101,
+            "level": 7,
+            "equipped": "falchion"
+          },
+          {
+            "hero": "frederick",
+            "health": 104,
+            "level": 7,
+            "equipped": "iron-lance"
+          },
+          {
+            "hero": "virion",
+            "health": 106,
+            "level": 7,
+            "equipped": "iron-bow"
+          },
+          {
+            "hero": "lissa",
+            "health": 60,
+            "level": 8,
+            "equipped": "heal"
+          }
+        ]
+      },
+      {
+        "restoredPendingResult": false,
+        "missionIndex": 5,
+        "missionId": "castle-defense",
+        "elapsed": 175,
+        "kills": 30,
+        "gold": 391,
+        "members": [
+          {
+            "hero": "chrom",
+            "health": 72,
+            "level": 8,
+            "equipped": "falchion"
+          },
+          {
+            "hero": "frederick",
+            "health": 91,
+            "level": 8,
+            "equipped": "iron-lance"
+          },
+          {
+            "hero": "virion",
+            "health": 107,
+            "level": 8,
+            "equipped": "iron-bow"
+          },
+          {
+            "hero": "lissa",
+            "health": 106,
+            "level": 9,
+            "equipped": "physic"
+          }
+        ]
+      },
+      {
+        "restoredPendingResult": false,
+        "missionIndex": 6,
+        "missionId": "chonsin-pass",
+        "elapsed": 162,
+        "kills": 33,
+        "gold": 480,
+        "members": [
+          {
+            "hero": "chrom",
+            "health": 107,
+            "level": 9,
+            "equipped": "falchion"
+          },
+          {
+            "hero": "frederick",
+            "health": 110,
+            "level": 9,
+            "equipped": "iron-lance"
+          },
+          {
+            "hero": "virion",
+            "health": 88,
+            "level": 9,
+            "equipped": "iron-bow"
+          },
+          {
+            "hero": "lissa",
+            "health": 107,
+            "level": 10,
+            "equipped": "physic"
+          }
+        ]
+      },
+      {
+        "restoredPendingResult": false,
+        "missionIndex": 7,
+        "missionId": "conqueror-hall",
+        "elapsed": 175,
+        "kills": 25,
+        "gold": 344,
+        "members": [
+          {
+            "hero": "chrom",
+            "health": 97,
+            "level": 9,
+            "equipped": "falchion"
+          },
+          {
+            "hero": "frederick",
+            "health": 110,
+            "level": 9,
+            "equipped": "hammer"
+          },
+          {
+            "hero": "virion",
+            "health": 108,
+            "level": 9,
+            "equipped": "silver-bow"
+          },
+          {
+            "hero": "lissa",
+            "health": 12,
+            "level": 11,
+            "equipped": "physic"
+          }
+        ]
+      },
+      {
+        "restoredPendingResult": false,
+        "missionIndex": 8,
+        "missionId": "grimleal-approach",
+        "elapsed": 171,
+        "kills": 33,
+        "gold": 586,
+        "members": [
+          {
+            "hero": "chrom",
+            "health": 108,
+            "level": 11,
+            "equipped": "falchion"
+          },
+          {
+            "hero": "frederick",
+            "health": 105,
+            "level": 11,
+            "equipped": "hammer"
+          },
+          {
+            "hero": "virion",
+            "health": 110,
+            "level": 11,
+            "equipped": "silver-bow"
+          },
+          {
+            "hero": "lissa",
+            "health": 110,
+            "level": 13,
+            "equipped": "heal"
+          }
+        ]
+      },
+      {
+        "restoredPendingResult": false,
+        "missionIndex": 9,
+        "missionId": "dark-castle",
+        "elapsed": 208,
+        "kills": 25,
+        "gold": 470,
+        "members": [
+          {
+            "hero": "chrom",
+            "health": 108,
+            "level": 11,
+            "equipped": "falchion"
+          },
+          {
+            "hero": "frederick",
+            "health": 112,
+            "level": 11,
+            "equipped": "hammer"
+          },
+          {
+            "hero": "virion",
+            "health": 63,
+            "level": 11,
+            "equipped": "silver-bow"
+          },
+          {
+            "hero": "lissa",
+            "health": 111,
+            "level": 14,
+            "equipped": "heal"
+          }
+        ]
+      }
+    ],
+    "stages": {
+      "4": {
+        "lastBattleSeconds": 173.44,
+        "maxObservedEnemies": 9,
+        "minSampledHP": {
+          "chrom": 89,
+          "frederick": 53,
+          "virion": 82,
+          "lissa": 60
+        },
+        "bossFirstSampleSeconds": null
+      },
+      "5": {
+        "lastBattleSeconds": 175.03,
+        "maxObservedEnemies": 11,
+        "minSampledHP": {
+          "chrom": 51,
+          "frederick": 69,
+          "virion": 66,
+          "lissa": 94
+        },
+        "bossFirstSampleSeconds": null
+      },
+      "6": {
+        "lastBattleSeconds": 161.04,
+        "maxObservedEnemies": 6,
+        "minSampledHP": {
+          "chrom": 83,
+          "frederick": 103,
+          "virion": 98,
+          "lissa": 91
+        },
+        "bossFirstSampleSeconds": 144.44
+      },
+      "7": {
+        "lastBattleSeconds": 174.03,
+        "maxObservedEnemies": 8,
+        "minSampledHP": {
+          "chrom": 67,
+          "frederick": 38,
+          "virion": 88,
+          "lissa": 21
+        },
+        "bossFirstSampleSeconds": 151.16
+      },
+      "8": {
+        "lastBattleSeconds": 171.29,
+        "maxObservedEnemies": 12,
+        "minSampledHP": {
+          "chrom": 70,
+          "frederick": 59,
+          "virion": 96,
+          "lissa": 15
+        },
+        "bossFirstSampleSeconds": 142.26
+      },
+      "9": {
+        "lastBattleSeconds": 207.66,
+        "maxObservedEnemies": 7,
+        "minSampledHP": {
+          "chrom": 100,
+          "frederick": 55,
+          "virion": 74,
+          "lissa": 70
+        },
+        "bossFirstSampleSeconds": 168.29
+      }
+    },
+    "pageErrors": [],
+    "withinMissionClockReversals": []
+  },
+  "shrine-fortify": {
+    "armoryStateAudit": [],
+    "inputVerification": {
+      "requestsObserved": 0,
+      "unacceptedRequests": [],
+      "acceptedAttackValuesNotAdvancing": []
+    },
+    "provenance": {
+      "mode": "shrine-fortify",
+      "sourceSave": "docs/playtests/campaign-balance-1.3.1/mixed/earned-late-campaign-checkpoint.json",
+      "sourceSaveSHA256": "96520e5ad57181ecea3461f849fadb0c8ec0623a4a3876b5f576ab9c936ec5f0",
+      "sourceCode": "../source-freeze.json",
+      "runtimeInputs": "Native keyboard/mouse only; exact-entry imports and separate navigation fields used for read-only telemetry/route planning. No clock, stats, positions, enemies or outcome mutation.",
+      "pilotPolicy": {
+        "controlled": "Chrom, then Frederick, then Virion, then any living member",
+        "shrineHoldingPoint": [
+          544,
+          432
+        ],
+        "lissaStage9Staff": "Fortify selected with native F",
+        "defense": "Native guard against nearby physical windups, lateral movement against magic/boss telegraphs, Rally when ready with >1 visible hostile, nearby health pickups below60% controlled HP",
+        "target": "Visible commander then nearest visible ordinary hostile; open courtyard leash145px during shrine approach",
+        "randomness": "Not seeded or overridden. Crits, enemy movement and execution differ between trials; no causal equipment inference from one run each."
+      },
+      "driverRevisions": "Shop helpers adapted after first setup-only attempt for new equipment/purchase modals; later unaffordable Forge uses native Back. Incomplete healer/lower-courtyard exploratory pilots changed only controlled hero/holding point. No battle policy/source edits injected into running processes.",
+      "bundledSourceSave": "../fixtures/earned-shrine-input.json"
+    },
+    "complete": false,
+    "failure": null,
+    "aborted": null,
+    "defeats": [
+      {
+        "mission": 8,
+        "elapsed": 79.56,
+        "kills": 8
+      }
+    ],
+    "victories": [],
+    "stages": {
+      "8": {
+        "lastBattleSeconds": 78.5,
+        "maxObservedEnemies": 14,
+        "minSampledHP": {
+          "chrom": 0,
+          "frederick": 0,
+          "virion": 13,
+          "lissa": 0
+        },
+        "bossFirstSampleSeconds": null
+      }
+    },
+    "pageErrors": [],
+    "withinMissionClockReversals": []
+  },
+  "shrine-heal": {
+    "armoryStateAudit": [],
+    "inputVerification": {
+      "requestsObserved": 0,
+      "unacceptedRequests": [],
+      "acceptedAttackValuesNotAdvancing": []
+    },
+    "provenance": {
+      "mode": "shrine-heal",
+      "sourceSave": "docs/playtests/campaign-balance-1.3.1/mixed/earned-late-campaign-checkpoint.json",
+      "sourceSaveSHA256": "96520e5ad57181ecea3461f849fadb0c8ec0623a4a3876b5f576ab9c936ec5f0",
+      "sourceCode": "../source-freeze.json",
+      "runtimeInputs": "Native keyboard/mouse only; exact-entry imports and separate navigation fields used for read-only telemetry/route planning. No clock, stats, positions, enemies or outcome mutation.",
+      "pilotPolicy": {
+        "controlled": "Chrom, then Frederick, then Virion, then any living member",
+        "shrineHoldingPoint": [
+          544,
+          432
+        ],
+        "lissaStage9Staff": "Original Heal +2 for archived fixture; no gear mutation",
+        "defense": "Native guard against nearby physical windups, lateral movement against magic/boss telegraphs, Rally when ready with >1 visible hostile, nearby health pickups below60% controlled HP",
+        "target": "Visible commander then nearest visible ordinary hostile; open courtyard leash145px during shrine approach",
+        "randomness": "Not seeded or overridden. Crits, enemy movement and execution differ between trials; no causal equipment inference from one run each."
+      },
+      "driverRevisions": "Shop helpers adapted after first setup-only attempt for new equipment/purchase modals; later unaffordable Forge uses native Back. Incomplete healer/lower-courtyard exploratory pilots changed only controlled hero/holding point. No battle policy/source edits injected into running processes.",
+      "bundledSourceSave": "../fixtures/earned-shrine-input.json"
+    },
+    "complete": true,
+    "failure": null,
+    "aborted": null,
+    "defeats": [],
+    "victories": [
+      {
+        "restoredPendingResult": false,
+        "missionIndex": 8,
+        "missionId": "grimleal-approach",
+        "elapsed": 302,
+        "kills": 29,
+        "gold": 437,
+        "members": [
+          {
+            "hero": "chrom",
+            "health": 107,
+            "level": 10,
+            "equipped": "falchion"
+          },
+          {
+            "hero": "frederick",
+            "health": 0,
+            "level": 9,
+            "equipped": "hammer"
+          },
+          {
+            "hero": "virion",
+            "health": 0,
+            "level": 10,
+            "equipped": "silver-bow"
+          },
+          {
+            "hero": "lissa",
+            "health": 28,
+            "level": 13,
+            "equipped": "heal"
+          }
+        ]
+      },
+      {
+        "restoredPendingResult": false,
+        "missionIndex": 9,
+        "missionId": "dark-castle",
+        "elapsed": 239,
+        "kills": 25,
+        "gold": 810,
+        "observation": "Actual terminal Results scene data retained after native campaign-complete transition; not a separate victory-event log entry.",
+        "members": [
+          {
+            "hero": "chrom",
+            "health": 108,
+            "level": 11,
+            "equipped": "falchion"
+          },
+          {
+            "hero": "frederick",
+            "health": 109,
+            "level": 10,
+            "equipped": "hammer"
+          },
+          {
+            "hero": "virion",
+            "health": 0,
+            "level": 11,
+            "equipped": "silver-bow"
+          },
+          {
+            "hero": "lissa",
+            "health": 1,
+            "level": 14,
+            "equipped": "heal"
+          }
+        ]
+      }
+    ],
+    "stages": {
+      "8": {
+        "lastBattleSeconds": 301.01,
+        "maxObservedEnemies": 16,
+        "minSampledHP": {
+          "chrom": 23,
+          "frederick": 0,
+          "virion": 0,
+          "lissa": 10
+        },
+        "bossFirstSampleSeconds": 142.05
+      },
+      "9": {
+        "lastBattleSeconds": 237.57,
+        "maxObservedEnemies": 6,
+        "minSampledHP": {
+          "chrom": 96,
+          "frederick": 48,
+          "virion": 0,
+          "lissa": 34
+        },
+        "bossFirstSampleSeconds": 168.16
+      }
+    },
+    "pageErrors": [],
+    "withinMissionClockReversals": []
+  },
+  "shrine-healercontrol": {
+    "armoryStateAudit": [],
+    "inputVerification": {
+      "requestsObserved": 0,
+      "unacceptedRequests": [],
+      "acceptedAttackValuesNotAdvancing": []
+    },
+    "provenance": {
+      "mode": "shrine-healercontrol",
+      "sourceSave": "docs/playtests/campaign-balance-1.3.1/mixed/earned-late-campaign-checkpoint.json",
+      "sourceSaveSHA256": "96520e5ad57181ecea3461f849fadb0c8ec0623a4a3876b5f576ab9c936ec5f0",
+      "sourceCode": "../source-freeze.json",
+      "runtimeInputs": "Native keyboard/mouse only; exact-entry imports and separate navigation fields used for read-only telemetry/route planning. No clock, stats, positions, enemies or outcome mutation.",
+      "pilotPolicy": {
+        "controlled": "Lissa while alive",
+        "shrineHoldingPoint": [
+          544,
+          432
+        ],
+        "lissaStage9Staff": "Original Heal +2 for archived fixture; no gear mutation",
+        "defense": "Native guard against nearby physical windups, lateral movement against magic/boss telegraphs, Rally when ready with >1 visible hostile, nearby health pickups below60% controlled HP",
+        "target": "Visible commander then nearest visible ordinary hostile; open courtyard leash145px during shrine approach",
+        "randomness": "Not seeded or overridden. Crits, enemy movement and execution differ between trials; no causal equipment inference from one run each."
+      },
+      "driverRevisions": "Shop helpers adapted after first setup-only attempt for new equipment/purchase modals; later unaffordable Forge uses native Back. Incomplete healer/lower-courtyard exploratory pilots changed only controlled hero/holding point. No battle policy/source edits injected into running processes.",
+      "bundledSourceSave": "../fixtures/earned-shrine-input.json"
+    },
+    "complete": false,
+    "failure": "Error: page.evaluate: Target page, context or browser has been closed",
+    "aborted": "Stopped to cap concurrent natural trials at two while parent runs full regression suite. No victory/defeat conclusion from this incomplete exploratory strategy.",
+    "defeats": [],
+    "victories": [],
+    "stages": {
+      "8": {
+        "lastBattleSeconds": 89.75,
+        "maxObservedEnemies": 18,
+        "minSampledHP": {
+          "chrom": 0,
+          "frederick": 0,
+          "virion": 0,
+          "lissa": 24
+        },
+        "bossFirstSampleSeconds": null
+      }
+    },
+    "pageErrors": [],
+    "withinMissionClockReversals": []
+  },
+  "shrine-low": {
+    "armoryStateAudit": [],
+    "inputVerification": {
+      "requestsObserved": 0,
+      "unacceptedRequests": [],
+      "acceptedAttackValuesNotAdvancing": []
+    },
+    "provenance": {
+      "mode": "shrine-low",
+      "sourceSave": "docs/playtests/campaign-balance-1.3.1/mixed/earned-late-campaign-checkpoint.json",
+      "sourceSaveSHA256": "96520e5ad57181ecea3461f849fadb0c8ec0623a4a3876b5f576ab9c936ec5f0",
+      "sourceCode": "../source-freeze.json",
+      "runtimeInputs": "Native keyboard/mouse only; exact-entry imports and separate navigation fields used for read-only telemetry/route planning. No clock, stats, positions, enemies or outcome mutation.",
+      "pilotPolicy": {
+        "controlled": "Chrom, then Frederick, then Virion, then any living member",
+        "shrineHoldingPoint": [
+          544,
+          680
+        ],
+        "lissaStage9Staff": "Original Heal +2 for archived fixture; no gear mutation",
+        "defense": "Native guard against nearby physical windups, lateral movement against magic/boss telegraphs, Rally when ready with >1 visible hostile, nearby health pickups below60% controlled HP",
+        "target": "Visible commander then nearest visible ordinary hostile; open courtyard leash145px during shrine approach",
+        "randomness": "Not seeded or overridden. Crits, enemy movement and execution differ between trials; no causal equipment inference from one run each."
+      },
+      "driverRevisions": "Shop helpers adapted after first setup-only attempt for new equipment/purchase modals; later unaffordable Forge uses native Back. Incomplete healer/lower-courtyard exploratory pilots changed only controlled hero/holding point. No battle policy/source edits injected into running processes.",
+      "bundledSourceSave": "../fixtures/earned-shrine-input.json"
+    },
+    "complete": false,
+    "failure": "Error: page.evaluate: Target page, context or browser has been closed",
+    "aborted": "Stopped to cap concurrent natural trials at two while parent runs full regression suite. No victory/defeat conclusion from this incomplete exploratory strategy.",
+    "defeats": [],
+    "victories": [],
+    "stages": {
+      "8": {
+        "lastBattleSeconds": 25.57,
+        "maxObservedEnemies": 12,
+        "minSampledHP": {
+          "chrom": 106,
+          "frederick": 108,
+          "virion": 106,
+          "lissa": 93
+        },
+        "bossFirstSampleSeconds": null
+      }
+    },
+    "pageErrors": [],
+    "withinMissionClockReversals": []
+  },
+  "fixtureSHA256": "96520e5ad57181ecea3461f849fadb0c8ec0623a4a3876b5f576ab9c936ec5f0"
+}

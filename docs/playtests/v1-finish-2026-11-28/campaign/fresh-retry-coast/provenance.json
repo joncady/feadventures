@@ -1,0 +1,10 @@
+{
+  "mode": "fresh-retry-coast",
+  "provenance": "Own fresh-start earned coast preparation restored exactly after actual coast defeat179.28s; no earlier battle replay, no equipment/stat/gold edits. Subsequent chapters carry earned outcomes in same context.",
+  "sourceSave": "../fresh-resume-stage3/defeat-coast-earned-preparation.json",
+  "sourceSaveSHA256": "83b3aa34986891e3cdacf4d0d657ddd6587ade7aad15680d3e570daa9cc9a11f",
+  "sourceCode": "../source-freeze.json",
+  "driverSnapshot": "driver-source.txt (run from campaign root as native-driver.mjs to preserve relative imports)",
+  "driverSHA256": "a47357b3fb2b944d693e030446233d3ab275ef46838df7075020bf073715b70a",
+  "pilotPolicy": "Native keys/mouse; same fighter/guard/attack policy, but advance missions prioritize their marked current flag once releases are empty instead of fighting every survivor. This corrects a pilot objective error, not game difficulty. At shrine native F explicitly equips Heal for faster single-target recovery; Fortify remains a group-heal option, not a flat upgrade. No RNG override."
+}

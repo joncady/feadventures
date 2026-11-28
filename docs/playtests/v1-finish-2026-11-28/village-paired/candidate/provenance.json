@@ -1,0 +1,11 @@
+{
+  "variant": "candidate",
+  "checkpointSha256": "ff12857af9dca577f8ae86005eccf67f9aa06e1231c4bf4bbc8f583b14a2a4a0",
+  "driverSha256": "d03bb35ab18c6b816747191450f117ae50d024b44d2559e35130e90dbf0f352d",
+  "preparationSha256": "06c75af5e8b7cec7dee5a519b896eb1fc80516c0c051b9dd0d78e6b0984d66f8",
+  "noAdditionalPurchasesOrForges": true,
+  "nativeInputsAcknowledged": 34,
+  "rng": "unseeded",
+  "stoppedAt": "genuine Village Watch Results",
+  "sourceProof": "../source-proof.json"
+}

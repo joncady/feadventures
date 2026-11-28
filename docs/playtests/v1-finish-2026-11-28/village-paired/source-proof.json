@@ -1,0 +1,277 @@
+{
+  "notes": "Frozen current source copies; public assets and dependencies read-only symlinks. Baseline/candidate source differences limited to two Village pacing values. Baseline is counterfactual75s timing in otherwise-same candidate, not entire published v1.3.0. Vite cache dirs and dev ports differ only for isolation.",
+  "sourceCheckpoint": "/Users/joncady/Developer/fire-emblem/docs/playtests/v1-finish-2026-11-28/campaign/fresh/stage-1-earned-checkpoint.json",
+  "checkpointSha256": "ff12857af9dca577f8ae86005eccf67f9aa06e1231c4bf4bbc8f583b14a2a4a0",
+  "sourceDifferences": [
+    {
+      "path": "src/game/data/campaign-catalog.ts",
+      "diff": "--- baseline/src/game/data/campaign-catalog.ts\n+++ candidate/src/game/data/campaign-catalog.ts\n@@ -19,7 +19,7 @@\n }\n export const EXPANDED_CHAPTERS:readonly MissionChapter[]=[\n  {id:'east-road',title:'Reports from the East',arc:'plegia',targetSeconds:150,enemyLevel:1,rewardGold:80,advanceGates:[{x:448,y:272,radius:110},{x:832,y:272,radius:110},{x:1184,y:272,radius:110}]},\n- {id:'village-watch',title:'The Village Watch',arc:'plegia',targetSeconds:180,enemyLevel:2,rewardGold:100},\n+ {id:'village-watch',title:'The Village Watch',arc:'plegia',targetSeconds:150,enemyLevel:2,rewardGold:100},\n  {id:'plegian-gate',title:'Through the Plegian Gate',arc:'plegia',targetSeconds:180,enemyLevel:3,rewardGold:110,advanceGates:[{x:448,y:352,radius:100},{x:448,y:96,radius:100}]},\n  {id:'village',title:'The Mad King',arc:'plegia',targetSeconds:195,enemyLevel:4,rewardGold:150,plannedCommander:'gangrel'},\n  {id:'valm-landing',title:'A Valmese Foothold',arc:'valm',targetSeconds:180,enemyLevel:5,rewardGold:120,advanceGates:[{x:448,y:272,radius:110},{x:832,y:272,radius:110},{x:1184,y:272,radius:110}]},\n"
+    },
+    {
+      "path": "src/game/data/campaign-expansion.ts",
+      "diff": "--- baseline/src/game/data/campaign-expansion.ts\n+++ candidate/src/game/data/campaign-expansion.ts\n@@ -12,7 +12,7 @@\n const original=(id:string):MapDefinition=>CAMPAIGN_MAPS.find(map=>map.id===id)!;\n /** Authored progression, independent of the selected party. Normal-input trials tune these targets. */\n const CHAPTER_BUDGETS:Partial<Record<MissionId,Partial<MapDefinition['waves']>>>= {\n- 'village-watch':{minimumMs:75000,releaseIntervalMs:10000,healthScale:1.15},\n+ 'village-watch':{minimumMs:60000,releaseIntervalMs:10000,healthScale:1.15},\n  'plegian-gate':{minimumMs:75000,healthScale:1.3},\n  village:{minimumMs:60000,healthScale:1.45,bossHealth:950},\n  'valm-landing':{minimumMs:50000,intermissionMs:10000,healthScale:1.6},\n"
+    }
+  ],
+  "sourceHashes": {
+    "src/game/data/animation-layout.ts": {
+      "baseline": "38d1622d53e6cea4456d7a2ef5027e101cb0ddf7f2b084eabb942784d63702dc",
+      "candidate": "38d1622d53e6cea4456d7a2ef5027e101cb0ddf7f2b084eabb942784d63702dc"
+    },
+    "src/game/data/audio-assets.ts": {
+      "baseline": "93f9f4738751356a5f536938ba89780e29e72871b5bdcde5906e07f76064fe16",
+      "candidate": "93f9f4738751356a5f536938ba89780e29e72871b5bdcde5906e07f76064fe16"
+    },
+    "src/game/data/battlefield.ts": {
+      "baseline": "13f698d62617f33dafead040b2600b509d7647c72674e78e05019ee819dcc32a",
+      "candidate": "13f698d62617f33dafead040b2600b509d7647c72674e78e05019ee819dcc32a"
+    },
+    "src/game/data/black-keep-chunks.ts": {
+      "baseline": "27a9087d91b858517d4ae19737a9f616a2a438f2b7df0243fa58ee2f1004b0de",
+      "candidate": "27a9087d91b858517d4ae19737a9f616a2a438f2b7df0243fa58ee2f1004b0de"
+    },
+    "src/game/data/campaign-catalog.ts": {
+      "baseline": "718e730d2bc61628b068de0877f29b101bff5bddb458917a1d6dd7c33ae773cf",
+      "candidate": "2601a090ad1f2e35b3e28889a0d50332d5ba599b98f2ec741404705d34a2c2e5"
+    },
+    "src/game/data/campaign-dialogue.ts": {
+      "baseline": "e0cef399c23219cfcbabfa90edeb8c749dd7ddbc9f1a484fde70b3c26e567313",
+      "candidate": "e0cef399c23219cfcbabfa90edeb8c749dd7ddbc9f1a484fde70b3c26e567313"
+    },
+    "src/game/data/campaign-expansion.ts": {
+      "baseline": "33b2fea8a40a62a7a2073a37c647d7159e479b89ff1639f7190b71f02d8606b9",
+      "candidate": "d7f2e17d5d839843eac2f37c7c35027fb8bcd41e9c6578fa089d70a5a221d5f3"
+    },
+    "src/game/data/commanders.ts": {
+      "baseline": "4bb1213e6dbe9783d8ab365880d3b031c8eab8d836323d64d7249897c72b1a02",
+      "candidate": "4bb1213e6dbe9783d8ab365880d3b031c8eab8d836323d64d7249897c72b1a02"
+    },
+    "src/game/data/config.ts": {
+      "baseline": "233d9b64946bb08f89c1124145b75f67960fbfc9c3dcb181e9be1a2ea6846f06",
+      "candidate": "233d9b64946bb08f89c1124145b75f67960fbfc9c3dcb181e9be1a2ea6846f06"
+    },
+    "src/game/data/critical-voices.ts": {
+      "baseline": "afdabda8b26c1b41e22aa962be067f80b5e268854c074f97034b576f7a70a06d",
+      "candidate": "afdabda8b26c1b41e22aa962be067f80b5e268854c074f97034b576f7a70a06d"
+    },
+    "src/game/data/east-road-chunks.ts": {
+      "baseline": "5175acc7006b2ff62c0ba172c815a52e31987b3c66d3d593c183bdf5decc1314",
+      "candidate": "5175acc7006b2ff62c0ba172c815a52e31987b3c66d3d593c183bdf5decc1314"
+    },
+    "src/game/data/equipment.ts": {
+      "baseline": "1a7790026c35ee3eba983c952a0fcb837831610c7a1e521b8f46af695765706f",
+      "candidate": "1a7790026c35ee3eba983c952a0fcb837831610c7a1e521b8f46af695765706f"
+    },
+    "src/game/data/expansion-layouts.ts": {
+      "baseline": "d887dcc23419ef5aa15f96245223b9f76ea1e517d45eb1c65cbaae191d6b5ad2",
+      "candidate": "d887dcc23419ef5aa15f96245223b9f76ea1e517d45eb1c65cbaae191d6b5ad2"
+    },
+    "src/game/data/map-art/chapters/castle-defense.json": {
+      "baseline": "f9243e8c47c2a799d43a2dda0229932e714506ff727ad421005c101e8af4902c",
+      "candidate": "f9243e8c47c2a799d43a2dda0229932e714506ff727ad421005c101e8af4902c"
+    },
+    "src/game/data/map-art/chapters/chonsin-pass.json": {
+      "baseline": "e30035d2822717cd0d4cb77ec982acb48880b003fef2e3f3cb87721da6776421",
+      "candidate": "e30035d2822717cd0d4cb77ec982acb48880b003fef2e3f3cb87721da6776421"
+    },
+    "src/game/data/map-art/chapters/conqueror-hall.json": {
+      "baseline": "1cb21163f32032c2985a1ce69c0380d0b7a795905a32885ffecb0378d70adfda",
+      "candidate": "1cb21163f32032c2985a1ce69c0380d0b7a795905a32885ffecb0378d70adfda"
+    },
+    "src/game/data/map-art/chapters/dark-castle.json": {
+      "baseline": "34264f9b65f94d05c4acf54d00ae5861021b56feaca8d0a745004e98610abc6e",
+      "candidate": "34264f9b65f94d05c4acf54d00ae5861021b56feaca8d0a745004e98610abc6e"
+    },
+    "src/game/data/map-art/chapters/east-road.json": {
+      "baseline": "3c080421e4f0e05c2a17cb685dc92def0ec4e1e63cb48870716e69daf8ca1831",
+      "candidate": "3c080421e4f0e05c2a17cb685dc92def0ec4e1e63cb48870716e69daf8ca1831"
+    },
+    "src/game/data/map-art/chapters/grimleal-approach.json": {
+      "baseline": "a6c9994ed6142136c6e47f572ae7cd6147b44fb1cc8b930b5439f7c976cc6dde",
+      "candidate": "a6c9994ed6142136c6e47f572ae7cd6147b44fb1cc8b930b5439f7c976cc6dde"
+    },
+    "src/game/data/map-art/chapters/plegian-gate.json": {
+      "baseline": "19f0fa5e288168b02a5217b538e955d17d73d88afd239f0302f4ee561bde64b9",
+      "candidate": "19f0fa5e288168b02a5217b538e955d17d73d88afd239f0302f4ee561bde64b9"
+    },
+    "src/game/data/map-art/chapters/valm-landing.json": {
+      "baseline": "7147aeda4bf787043253ab128d50ced312a917dba4dc70b59fab93f4dbb81945",
+      "candidate": "7147aeda4bf787043253ab128d50ced312a917dba4dc70b59fab93f4dbb81945"
+    },
+    "src/game/data/map-art/chapters/village-watch.json": {
+      "baseline": "87df3874650a23ecc11f67fb09865c5d18788f348457992ef3a2ef48d48b1903",
+      "candidate": "87df3874650a23ecc11f67fb09865c5d18788f348457992ef3a2ef48d48b1903"
+    },
+    "src/game/data/map-art/chapters/village.json": {
+      "baseline": "8292e024be139adae187d3fc498dd16349f0df68d2bbe8465490e49a78314420",
+      "candidate": "8292e024be139adae187d3fc498dd16349f0df68d2bbe8465490e49a78314420"
+    },
+    "src/game/data/map-art/generated.ts": {
+      "baseline": "93c631bbe481aa93cf2e39bc9f713eb4963213cf3b421d03fca4f7f135a3ba30",
+      "candidate": "93c631bbe481aa93cf2e39bc9f713eb4963213cf3b421d03fca4f7f135a3ba30"
+    },
+    "src/game/data/map-art.ts": {
+      "baseline": "0eed6963ffd5b4ffbf18f411592dbd4e4e5ac0ee30fcb7cdb1b1d436b49eb587",
+      "candidate": "0eed6963ffd5b4ffbf18f411592dbd4e4e5ac0ee30fcb7cdb1b1d436b49eb587"
+    },
+    "src/game/data/map-chunks.ts": {
+      "baseline": "1262cc93b97bc0e3353980de777a23e1ad09a36106c53514fec35227ce7b448a",
+      "candidate": "1262cc93b97bc0e3353980de777a23e1ad09a36106c53514fec35227ce7b448a"
+    },
+    "src/game/data/maps.ts": {
+      "baseline": "97798cc9ddc8a3da86de54627f422d5744a6426fa20e67d0b6e67de3b3323cf4",
+      "candidate": "97798cc9ddc8a3da86de54627f422d5744a6426fa20e67d0b6e67de3b3323cf4"
+    },
+    "src/game/data/rally-voices.ts": {
+      "baseline": "3a2afee30abe819d4a47262cd5e4291528b11577c7556d34cb4209d595084f6c",
+      "candidate": "3a2afee30abe819d4a47262cd5e4291528b11577c7556d34cb4209d595084f6c"
+    },
+    "src/game/data/version.ts": {
+      "baseline": "947363d52401f0b9f9f9aa97a65a9b65549efec7e33114bd8985728d0cc58d95",
+      "candidate": "947363d52401f0b9f9f9aa97a65a9b65549efec7e33114bd8985728d0cc58d95"
+    },
+    "src/game/data/village-layout.ts": {
+      "baseline": "427a9801b138dd38e68b8ff8479f8a2fe0aadd553bf50a91a8f3c9aa1d29a9c2",
+      "candidate": "427a9801b138dd38e68b8ff8479f8a2fe0aadd553bf50a91a8f3c9aa1d29a9c2"
+    },
+    "src/game/input/TouchControls.ts": {
+      "baseline": "57b4bff5d4c0e09edaa2fc105fb0bfc3fc0ef98c4d58706cd7330dded65381df",
+      "candidate": "57b4bff5d4c0e09edaa2fc105fb0bfc3fc0ef98c4d58706cd7330dded65381df"
+    },
+    "src/game/input/control-preferences.ts": {
+      "baseline": "571748232665afa5d866d93b3fddd311a13092f3d5c1ae7b880e9e46a4df03cc",
+      "candidate": "571748232665afa5d866d93b3fddd311a13092f3d5c1ae7b880e9e46a4df03cc"
+    },
+    "src/game/platform/mobile-landscape.ts": {
+      "baseline": "65047adf4ebbaa16911c2e4bcfd21a4084e41ce537b37919c48af4549122c477",
+      "candidate": "65047adf4ebbaa16911c2e4bcfd21a4084e41ce537b37919c48af4549122c477"
+    },
+    "src/game/rendering/sharp-rendering.ts": {
+      "baseline": "8939af8eabe9f4de6d66d6108d2c845f2b8f8b9aa80029b501ff5c7bd9900fd7",
+      "candidate": "8939af8eabe9f4de6d66d6108d2c845f2b8f8b9aa80029b501ff5c7bd9900fd7"
+    },
+    "src/game/scenes/ArenaScene.ts": {
+      "baseline": "7fce9b8276ea7985681c7777311b573d9b0e53310c701c00c17895a2c7ca5a7e",
+      "candidate": "7fce9b8276ea7985681c7777311b573d9b0e53310c701c00c17895a2c7ca5a7e"
+    },
+    "src/game/scenes/BootScene.ts": {
+      "baseline": "8d5636096126c69a12c617e46f307591d6222f370ef5d321b20cf9eb174210a9",
+      "candidate": "8d5636096126c69a12c617e46f307591d6222f370ef5d321b20cf9eb174210a9"
+    },
+    "src/game/scenes/CampaignScene.ts": {
+      "baseline": "d2a1c6b42b494bfe556c8f01db1c359524e9448ae1ac9b4c940760563929cee8",
+      "candidate": "d2a1c6b42b494bfe556c8f01db1c359524e9448ae1ac9b4c940760563929cee8"
+    },
+    "src/game/scenes/DevScene.ts": {
+      "baseline": "b1521d8cf331f298ef7d4ebbf6a70921a85e7effa36b3cfefc2ad967d99f7d59",
+      "candidate": "b1521d8cf331f298ef7d4ebbf6a70921a85e7effa36b3cfefc2ad967d99f7d59"
+    },
+    "src/game/scenes/InterfaceScene.ts": {
+      "baseline": "ea313396816bd9fdcfd9ddb388d9829915cf6410019a8ac848c6dc78c7f241a8",
+      "candidate": "ea313396816bd9fdcfd9ddb388d9829915cf6410019a8ac848c6dc78c7f241a8"
+    },
+    "src/game/scenes/ResultsScene.ts": {
+      "baseline": "484b9a4ecbe7dffec5b5a2155aa58087c1d80c6ec4d5651760dd490400ad7db7",
+      "candidate": "484b9a4ecbe7dffec5b5a2155aa58087c1d80c6ec4d5651760dd490400ad7db7"
+    },
+    "src/game/systems/BattleHud.ts": {
+      "baseline": "aec443ced1d5103ca852b46139f92891e0a8122016f80f1974a92244049cc4bd",
+      "candidate": "aec443ced1d5103ca852b46139f92891e0a8122016f80f1974a92244049cc4bd"
+    },
+    "src/game/systems/audio-preferences.ts": {
+      "baseline": "d8aa3dde904b668e8b6ba2ad4ff5d2b8a80da5ded428b568431c7197b9158e31",
+      "candidate": "d8aa3dde904b668e8b6ba2ad4ff5d2b8a80da5ded428b568431c7197b9158e31"
+    },
+    "src/game/systems/campaign-save.ts": {
+      "baseline": "2b5861cb014866a0ed030ccb0c60c8f10ff5f5967aeb3f5042e70529a733f2aa",
+      "candidate": "2b5861cb014866a0ed030ccb0c60c8f10ff5f5967aeb3f5042e70529a733f2aa"
+    },
+    "src/game/systems/campaign.ts": {
+      "baseline": "563e83e4363bc0a91b72d2a7329ea0c2a8c87ab66ffbd2bbb6a73a9319e02902",
+      "candidate": "563e83e4363bc0a91b72d2a7329ea0c2a8c87ab66ffbd2bbb6a73a9319e02902"
+    },
+    "src/game/systems/combat.ts": {
+      "baseline": "1ba1e66bd679ced2eb5d111ec5fe29f55fbdf0cb4b5677a9bf53064d136377a5",
+      "candidate": "1ba1e66bd679ced2eb5d111ec5fe29f55fbdf0cb4b5677a9bf53064d136377a5"
+    },
+    "src/game/systems/critical-voice-gate.ts": {
+      "baseline": "85a969e840526a6e92c4d6a2ca238d8bc9e15fee6568ba4a4c62f678ffdf9ef2",
+      "candidate": "85a969e840526a6e92c4d6a2ca238d8bc9e15fee6568ba4a4c62f678ffdf9ef2"
+    },
+    "src/game/systems/critical.ts": {
+      "baseline": "954631b82f5c2c0f9b7e593764eaf1681679ec79f31db67365005ca8c845adf2",
+      "candidate": "954631b82f5c2c0f9b7e593764eaf1681679ec79f31db67365005ca8c845adf2"
+    },
+    "src/game/systems/follow-formation.ts": {
+      "baseline": "4a6e6933f3ab83aead5bc14ab7fe447f7bdd8df7a13149d9cd32885fae68b51e",
+      "candidate": "4a6e6933f3ab83aead5bc14ab7fe447f7bdd8df7a13149d9cd32885fae68b51e"
+    },
+    "src/game/systems/guard.ts": {
+      "baseline": "08e6a763c388fc2d9d417b98bd2fe9107d72cf2de6641bdfdaf1f8d77f09ba88",
+      "candidate": "08e6a763c388fc2d9d417b98bd2fe9107d72cf2de6641bdfdaf1f8d77f09ba88"
+    },
+    "src/game/systems/healing.ts": {
+      "baseline": "64995d54c4aa5e2719aa4f767a2629071b3ae816f1b3e22983126aee28622aaa",
+      "candidate": "64995d54c4aa5e2719aa4f767a2629071b3ae816f1b3e22983126aee28622aaa"
+    },
+    "src/game/systems/mission-objective.ts": {
+      "baseline": "fe0b132dd0fb98c6a0334bc9d4ac65637dc04ee30c666abe6480ff42da43a3ae",
+      "candidate": "fe0b132dd0fb98c6a0334bc9d4ac65637dc04ee30c666abe6480ff42da43a3ae"
+    },
+    "src/game/systems/navigation.ts": {
+      "baseline": "8649b32389f518110b2904e90f00b0f070a13e617a42baa5b6fbbb0e85455528",
+      "candidate": "8649b32389f518110b2904e90f00b0f070a13e617a42baa5b6fbbb0e85455528"
+    },
+    "src/game/systems/progression.ts": {
+      "baseline": "e13215f219fa18a2df5bda87aa6a419bde855fd6d3859aa45462dceb6fb2b03e",
+      "candidate": "e13215f219fa18a2df5bda87aa6a419bde855fd6d3859aa45462dceb6fb2b03e"
+    },
+    "src/game/systems/rally-voice-selection.ts": {
+      "baseline": "61461faada2c3481be1e235183dc29f7bff6e545c1085bdd15075fe1c9ff5a67",
+      "candidate": "61461faada2c3481be1e235183dc29f7bff6e545c1085bdd15075fe1c9ff5a67"
+    },
+    "src/game/systems/rules.ts": {
+      "baseline": "c02b039c477b9e8d06cf086f4341ae93a108534638cb8bac50c1b3dbd1f0a41e",
+      "candidate": "c02b039c477b9e8d06cf086f4341ae93a108534638cb8bac50c1b3dbd1f0a41e"
+    },
+    "src/game/systems/stage-one.ts": {
+      "baseline": "0664f89dde178cf9c2f6b21015aba8897712409f12a74e179daf81ad47d10df7",
+      "candidate": "0664f89dde178cf9c2f6b21015aba8897712409f12a74e179daf81ad47d10df7"
+    },
+    "src/game/systems/unit-profile.ts": {
+      "baseline": "01de49939f16199f4c3ddb77da7127f8127ab1851dc5810ded853957d6b35eb6",
+      "candidate": "01de49939f16199f4c3ddb77da7127f8127ab1851dc5810ded853957d6b35eb6"
+    },
+    "src/game/systems/voice-gate.ts": {
+      "baseline": "4d15ccfdecdb78e0d3f7bc1dd60f752c340c89858aa94259c4eed984db85f649",
+      "candidate": "4d15ccfdecdb78e0d3f7bc1dd60f752c340c89858aa94259c4eed984db85f649"
+    },
+    "src/game/systems/weapon-attack.ts": {
+      "baseline": "4d838787875454bc01a2afd9b447504cda3968732104f4ad1ccac8ba1e30932f",
+      "candidate": "4d838787875454bc01a2afd9b447504cda3968732104f4ad1ccac8ba1e30932f"
+    },
+    "src/game/systems/weapon-capabilities.ts": {
+      "baseline": "e685b4a603c906abc76f8f96daee7df87716643be77857d3dd08287c85fc3d41",
+      "candidate": "e685b4a603c906abc76f8f96daee7df87716643be77857d3dd08287c85fc3d41"
+    },
+    "src/game/systems/weapon-summary.ts": {
+      "baseline": "a989e5ac1a36cd9f9209113f9448c348dffa53f3a863439023b016418bb56a98",
+      "candidate": "a989e5ac1a36cd9f9209113f9448c348dffa53f3a863439023b016418bb56a98"
+    },
+    "src/game/ui/FirstTimeGuide.ts": {
+      "baseline": "eaf6a15e2c8546e315a108140403563dc4c9b60e7cda388f2a0d9219da7f404a",
+      "candidate": "eaf6a15e2c8546e315a108140403563dc4c9b60e7cda388f2a0d9219da7f404a"
+    },
+    "src/main.ts": {
+      "baseline": "d6d532138f71a20a03a2cfba0900bb3ba19ae9aec89b15fefb0067b70fff021c",
+      "candidate": "d6d532138f71a20a03a2cfba0900bb3ba19ae9aec89b15fefb0067b70fff021c"
+    },
+    "src/style.css": {
+      "baseline": "00a1aafab82e6e677c484826504a82c96d02ce45e13c454b5ceb6d367ee42864",
+      "candidate": "00a1aafab82e6e677c484826504a82c96d02ce45e13c454b5ceb6d367ee42864"
+    },
+    "src/vite-env.d.ts": {
+      "baseline": "d0ea7da3089301459894e9482d625cc2327ea8b2bd81535b7ba0b443b240c58f",
+      "candidate": "d0ea7da3089301459894e9482d625cc2327ea8b2bd81535b7ba0b443b240c58f"
+    }
+  }
+}

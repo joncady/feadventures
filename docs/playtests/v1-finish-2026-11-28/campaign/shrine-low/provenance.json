@@ -1,0 +1,20 @@
+{
+  "mode": "shrine-low",
+  "sourceSave": "docs/playtests/campaign-balance-1.3.1/mixed/earned-late-campaign-checkpoint.json",
+  "sourceSaveSHA256": "96520e5ad57181ecea3461f849fadb0c8ec0623a4a3876b5f576ab9c936ec5f0",
+  "sourceCode": "../source-freeze.json",
+  "runtimeInputs": "Native keyboard/mouse only; exact-entry imports and separate navigation fields used for read-only telemetry/route planning. No clock, stats, positions, enemies or outcome mutation.",
+  "pilotPolicy": {
+    "controlled": "Chrom, then Frederick, then Virion, then any living member",
+    "shrineHoldingPoint": [
+      544,
+      680
+    ],
+    "lissaStage9Staff": "Original Heal +2 for archived fixture; no gear mutation",
+    "defense": "Native guard against nearby physical windups, lateral movement against magic/boss telegraphs, Rally when ready with >1 visible hostile, nearby health pickups below60% controlled HP",
+    "target": "Visible commander then nearest visible ordinary hostile; open courtyard leash145px during shrine approach",
+    "randomness": "Not seeded or overridden. Crits, enemy movement and execution differ between trials; no causal equipment inference from one run each."
+  },
+  "driverRevisions": "Shop helpers adapted after first setup-only attempt for new equipment/purchase modals; later unaffordable Forge uses native Back. Incomplete healer/lower-courtyard exploratory pilots changed only controlled hero/holding point. No battle policy/source edits injected into running processes.",
+  "bundledSourceSave": "../fixtures/earned-shrine-input.json"
+}

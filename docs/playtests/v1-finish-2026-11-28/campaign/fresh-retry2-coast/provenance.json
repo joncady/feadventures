@@ -1,0 +1,9 @@
+{
+  "mode": "fresh-retry2-coast",
+  "provenance": "Own fresh-start earned coast preparation restored exactly after second coast defeat123.53s. No prior battle replay, no saved gold/equipment/XP/stat changes. Third coast attempt (two declared defeats).",
+  "sourceSave": "../fresh-retry-coast/defeat-coast-earned-preparation.json",
+  "sourceSaveSHA256": "b71bc883b0532371b0d74311e7b0583a0071e2df44a667099a6da67cd11c7384",
+  "sourceCode": "../source-freeze.json",
+  "driverSHA256": "dcc4a5422002f934b9e19c9599ef3bd0c9338ebd99ba7f1f542e7378f0e45dde",
+  "pilotPolicy": "Only combat policy correction from preceding retry: bow windups no longer trigger stationary guard; controller closes/attacks normally instead. Melee guard, native Rally/pickups, magic evasion and objective flag prioritization remain unchanged. Extra guard/lastAttack/velocity telemetry is read-only. Native F will choose Heal at shrine. RNG unmodified."
+}

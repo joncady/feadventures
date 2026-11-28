@@ -1,0 +1,170 @@
+[
+  {
+    "browser": "chromium",
+    "url": "http://127.0.0.1:5177/feadventures/",
+    "viewport": {
+      "width": 667,
+      "height": 375
+    },
+    "version": "1.3.1",
+    "campaign": {
+      "campaignId": "awakening-ten",
+      "missionId": "east-road",
+      "missionIndex": 0,
+      "gold": 120,
+      "members": [
+        {
+          "hero": "chrom",
+          "health": 100,
+          "progress": {
+            "level": 1,
+            "xp": 0,
+            "stats": {
+              "hp": 100,
+              "str": 20,
+              "mag": 15,
+              "skill": 10,
+              "speed": 10,
+              "luck": 10,
+              "def": 0,
+              "res": 0
+            },
+            "base": {
+              "hp": 100,
+              "str": 20,
+              "mag": 15,
+              "skill": 10,
+              "speed": 10,
+              "luck": 10,
+              "def": 0,
+              "res": 0
+            }
+          },
+          "loadout": {
+            "items": [
+              {
+                "weaponId": "falchion",
+                "uses": null
+              },
+              {
+                "weaponId": "iron-sword",
+                "uses": null
+              }
+            ],
+            "equippedSlot": 1
+          }
+        }
+      ],
+      "complete": false
+    },
+    "fit": {
+      "x": 75.09375,
+      "y": 59,
+      "width": 516.78125,
+      "height": 313.765625,
+      "right": 591.875,
+      "bottom": 372.765625,
+      "viewport": {
+        "width": 667,
+        "height": 375
+      },
+      "fits": true
+    },
+    "errors": [],
+    "failed": [],
+    "badResponses": [],
+    "checks": [
+      "Production /feadventures/ asset load",
+      "Native fresh story/three dialogue advances",
+      "Native Manage equipment touch action",
+      "Native F9/Escape preserves underlying modal",
+      "Native Prev/Equip changes saved checkpoint without charge",
+      "Portrait gate and landscape restore",
+      "One canvas / no duplicate runtime"
+    ]
+  },
+  {
+    "browser": "webkit",
+    "url": "http://127.0.0.1:5177/feadventures/",
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "version": "1.3.1",
+    "campaign": {
+      "campaignId": "awakening-ten",
+      "missionId": "east-road",
+      "missionIndex": 0,
+      "gold": 120,
+      "members": [
+        {
+          "hero": "chrom",
+          "health": 100,
+          "progress": {
+            "level": 1,
+            "xp": 0,
+            "stats": {
+              "hp": 100,
+              "str": 20,
+              "mag": 15,
+              "skill": 10,
+              "speed": 10,
+              "luck": 10,
+              "def": 0,
+              "res": 0
+            },
+            "base": {
+              "hp": 100,
+              "str": 20,
+              "mag": 15,
+              "skill": 10,
+              "speed": 10,
+              "luck": 10,
+              "def": 0,
+              "res": 0
+            }
+          },
+          "loadout": {
+            "items": [
+              {
+                "weaponId": "falchion",
+                "uses": null
+              },
+              {
+                "weaponId": "iron-sword",
+                "uses": null
+              }
+            ],
+            "equippedSlot": 1
+          }
+        }
+      ],
+      "complete": false
+    },
+    "fit": {
+      "x": 151.234375,
+      "y": 59,
+      "width": 541.484375,
+      "height": 328.765625,
+      "right": 692.71875,
+      "bottom": 387.765625,
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "fits": true
+    },
+    "errors": [],
+    "failed": [],
+    "badResponses": [],
+    "checks": [
+      "Production /feadventures/ asset load",
+      "Native fresh story/three dialogue advances",
+      "Native Manage equipment touch action",
+      "Native F9/Escape preserves underlying modal",
+      "Native Prev/Equip changes saved checkpoint without charge",
+      "Portrait gate and landscape restore",
+      "One canvas / no duplicate runtime"
+    ]
+  }
+]

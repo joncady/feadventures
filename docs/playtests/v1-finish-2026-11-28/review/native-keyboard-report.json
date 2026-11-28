@@ -1,0 +1,79 @@
+{
+  "provenance": "Fresh native new story, ordinary keyboard dialogue/manage/Prev/equip; no synthetic stats or forced results.",
+  "final": {
+    "active": true,
+    "phase": "shop",
+    "focus": 2,
+    "rows": [
+      "Falchion\n› Iron Sword",
+      "Killing Edge",
+      "Change party",
+      "Deploy →"
+    ],
+    "loadout": {
+      "items": [
+        {
+          "weaponId": "falchion",
+          "uses": null
+        },
+        {
+          "weaponId": "iron-sword",
+          "uses": null
+        }
+      ],
+      "equippedSlot": 1
+    },
+    "gold": 120
+  },
+  "saved": {
+    "campaignId": "awakening-ten",
+    "missionId": "east-road",
+    "missionIndex": 0,
+    "gold": 120,
+    "members": [
+      {
+        "hero": "chrom",
+        "health": 100,
+        "progress": {
+          "level": 1,
+          "xp": 0,
+          "stats": {
+            "hp": 100,
+            "str": 20,
+            "mag": 15,
+            "skill": 10,
+            "speed": 10,
+            "luck": 10,
+            "def": 0,
+            "res": 0
+          },
+          "base": {
+            "hp": 100,
+            "str": 20,
+            "mag": 15,
+            "skill": 10,
+            "speed": 10,
+            "luck": 10,
+            "def": 0,
+            "res": 0
+          }
+        },
+        "loadout": {
+          "items": [
+            {
+              "weaponId": "falchion",
+              "uses": null
+            },
+            {
+              "weaponId": "iron-sword",
+              "uses": null
+            }
+          ],
+          "equippedSlot": 1
+        }
+      }
+    ],
+    "complete": false
+  },
+  "errors": []
+}

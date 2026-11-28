@@ -1,0 +1,52 @@
+{
+  "uniqueAuthenticResults": 10,
+  "successfulBattleSeconds": 1700,
+  "normalCheckpointCarryAudit": [
+    {
+      "missionIndex": 1,
+      "progressAndFullHPVerified": true,
+      "treasuryProvenance": "previous Results treasury"
+    },
+    {
+      "missionIndex": 2,
+      "progressAndFullHPVerified": true,
+      "treasuryProvenance": "previous Results treasury"
+    },
+    {
+      "missionIndex": 3,
+      "progressAndFullHPVerified": true,
+      "treasuryProvenance": "previous Results treasury"
+    },
+    {
+      "missionIndex": 4,
+      "progressAndFullHPVerified": true,
+      "treasuryProvenance": "exact natively forged preparation checkpoint376\u219296 (280G)"
+    },
+    {
+      "missionIndex": 5,
+      "progressAndFullHPVerified": true,
+      "treasuryProvenance": "previous Results treasury"
+    },
+    {
+      "missionIndex": 6,
+      "progressAndFullHPVerified": true,
+      "treasuryProvenance": "previous Results treasury"
+    },
+    {
+      "missionIndex": 7,
+      "progressAndFullHPVerified": true,
+      "treasuryProvenance": "previous Results treasury"
+    },
+    {
+      "missionIndex": 8,
+      "progressAndFullHPVerified": true,
+      "treasuryProvenance": "previous Results treasury"
+    },
+    {
+      "missionIndex": 9,
+      "progressAndFullHPVerified": true,
+      "treasuryProvenance": "previous Results treasury"
+    }
+  ],
+  "limits": "Early stages1\u20134 inputs unverified per request; checkpoint-resumed earned journey, not uninterrupted. Losses/partials excluded from successful battle total."
+}
