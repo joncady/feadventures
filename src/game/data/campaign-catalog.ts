@@ -19,7 +19,7 @@ export interface MissionChapter {
 }
 export const EXPANDED_CHAPTERS:readonly MissionChapter[]=[
  {id:'east-road',title:'Reports from the East',arc:'plegia',targetSeconds:150,enemyLevel:1,rewardGold:80,advanceGates:[{x:448,y:272,radius:110},{x:832,y:272,radius:110},{x:1184,y:272,radius:110}]},
- {id:'village-watch',title:'The Village Watch',arc:'plegia',targetSeconds:180,enemyLevel:2,rewardGold:100},
+ {id:'village-watch',title:'The Village Watch',arc:'plegia',targetSeconds:150,enemyLevel:2,rewardGold:100},
  {id:'plegian-gate',title:'Through the Plegian Gate',arc:'plegia',targetSeconds:180,enemyLevel:3,rewardGold:110,advanceGates:[{x:448,y:352,radius:100},{x:448,y:96,radius:100}]},
  {id:'village',title:'The Mad King',arc:'plegia',targetSeconds:195,enemyLevel:4,rewardGold:150,plannedCommander:'gangrel'},
  {id:'valm-landing',title:'A Valmese Foothold',arc:'valm',targetSeconds:180,enemyLevel:5,rewardGold:120,advanceGates:[{x:448,y:272,radius:110},{x:832,y:272,radius:110},{x:1184,y:272,radius:110}]},

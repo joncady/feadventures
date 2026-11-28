@@ -1,6 +1,27 @@
 import { waitForAsyncReady } from './async-readiness';
-import {test,expect} from '@playwright/test';
+import {test,expect,type Page} from '@playwright/test';
 test.use({hasTouch:true,viewport:{width:844,height:390}});
+// CSS viewport changes can precede Phaser's FIT/input refresh. Size alone is
+// insufficient: take gesture coordinates only after an actual frame and matching
+// DOM, input-transform and control-layout geometry, with prior touches released.
+async function readyTouchLayout(page:Page){
+ await page.evaluate(async()=>{const entry=document.querySelector<HTMLScriptElement>('script[type="module"][src*="/src/main.ts"]')!.src,{game}=await import(entry);await new Promise<void>(resolve=>game.events.once('poststep',()=>resolve()));});
+ const geometry=()=>page.evaluate(async()=>{
+  const entry=document.querySelector<HTMLScriptElement>('script[type="module"][src*="/src/main.ts"]')!.src,{game}=await import(entry),ui=game.scene.getScene('Interface'),controls=ui.touchControls,rect=game.canvas.getBoundingClientRect(),bounds=game.scale.canvasBounds,layout=game.registry.get('touch-control-layout');
+  const expectedSize=Math.max(48,44*896/rect.width),close=(a:number,b:number,tolerance=.5)=>Math.abs(a-b)<=tolerance;
+  const ready=rect.width>0&&rect.height>0&&game.input.enabled&&controls.enabled&&controls.root.visible&&
+   close(bounds.x,rect.x)&&close(bounds.y,rect.y)&&close(bounds.width,rect.width)&&close(bounds.height,rect.height)&&
+   close(game.scale.displayScale.x,896/rect.width,.001)&&close(game.scale.displayScale.y,544/rect.height,.001)&&
+   !!layout&&layout.actions.every((action:any)=>close(action.size,expectedSize,.01))&&
+   controls.owner===undefined&&controls.attackOwner===undefined&&controls.guardOwner===undefined&&
+   game.input.pointers.filter((pointer:any)=>pointer.wasTouch).every((pointer:any)=>!pointer.isDown);
+  return {ready,bounds:{x:rect.x,y:rect.y,width:rect.width,height:rect.height},layout};
+ });
+ let settled:Awaited<ReturnType<typeof geometry>>|undefined;
+ await expect.poll(async()=>{settled=await geometry();return settled.ready;}).toBe(true);
+ return settled!;
+}
+
 test('dual touch sticks aim through all angles and retain independent pointer ownership',async({page})=>{
  // Twelve real CDP gesture sequences across two orientations exceed one-minute software-WebGL budgets.
  test.setTimeout(process.env.CI?120000:60000);
@@ -13,7 +34,7 @@ test('dual touch sticks aim through all angles and retain independent pointer ow
  const snapshot=()=>page.evaluate(async()=>{const{game}=await import(String('/src/main.ts'));const a=game.scene.getScene('Arena');return{move:a.touchMovement,aim:a.touchAim,last:a.lastAttack,layout:game.registry.get('touch-control-layout')};});
  for(const viewport of [{width:844,height:390},{width:932,height:430}]){
   await page.setViewportSize(viewport);await expect.poll(async()=>{const s=await snapshot();const b=(await page.locator('canvas').boundingBox())!;return s.layout.actions[0].size*b.width/896;}).toBeGreaterThan(43.9);
-  const b=(await page.locator('canvas').boundingBox())!,l=(await snapshot()).layout;
+  const ready=await readyTouchLayout(page),b=ready.bounds,l=ready.layout;
   const at=(x:number,y:number,id:number)=>({x:b.x+x*b.width/896,y:b.y+y*b.height/544,id});
   const move=at(l.joystick.x+l.radius*.7,l.joystick.y,1),aim=(x:number,y:number)=>at(l.attack.x+x*l.attack.radius*.8,l.attack.y+y*l.attack.radius*.8,2);
   expect(l.attack.radius*2.4*b.width/896).toBeGreaterThan(71);
@@ -44,8 +65,7 @@ test('touch staff stick heals allies; self heal, guard, and pause remain separat
  await page.evaluate(async()=>{const{game}=await import(String('/src/main.ts'));game.scene.start('Arena',{hero:'lissa',tactical:true,companions:['chrom'],missionIndex:0});});
  await waitForAsyncReady(page, async()=>{const{game}=await import(String('/src/main.ts'));return game.scene.getScene('Arena').player?.active;});
  await page.evaluate(async()=>{const{game}=await import(String('/src/main.ts'));const a=game.scene.getScene('Arena');a.autoPlaceDeployment();a.launchBattle();a.releases=[];a.enemies.clear(true,true);a.updateEnemy=()=>{};a.health=50;a.partyStates.get('lissa').health=50;const u=a.allies.getChildren().find((u:any)=>u.getData('companionHero')==='chrom');u.body.reset(a.player.x+80,a.player.y);u.setData('health',20);a.partyStates.get('chrom').health=20;game.events.emit('ui-state',{...game.registry.get('interface-state'),phase:'battle',playing:true,paused:false,settingsOpen:false});});
- const cdp=await page.context().newCDPSession(page),b=(await page.locator('canvas').boundingBox())!;
- const l=await page.evaluate(async()=>{const{game}=await import(String('/src/main.ts'));return game.registry.get('touch-control-layout');});
+ const cdp=await page.context().newCDPSession(page),ready=await readyTouchLayout(page),b=ready.bounds,l=ready.layout;
  const at=(x:number,y:number,id:number)=>({x:b.x+x*b.width/896,y:b.y+y*b.height/544,id});
  const state=()=>page.evaluate(async()=>{const{game}=await import(String('/src/main.ts'));const a=game.scene.getScene('Arena');return{hp:a.health,ally:a.partyStates.get('chrom').health,aim:a.touchAim,move:a.touchMovement,guard:a.touchGuard,last:a.lastAttack,paused:game.scene.isPaused('Arena')};});
  const attack=at(l.attack.x+l.attack.radius*.8,l.attack.y,1);

@@ -11,7 +11,7 @@ import {loadCampaign,saveCampaign} from './game/systems/campaign-save';
 import './style.css';
 import {ResultsScene} from './game/scenes/ResultsScene';
 import {CampaignScene} from './game/scenes/CampaignScene';
-import {completeMission,acceptMissionResult,changeCampaignParty,newCampaign,cloneMembers,buyCampaignItem,upgradeCampaignItem,type CampaignState,type CampaignMember} from './game/systems/campaign';
+import {completeMission,acceptMissionResult,changeCampaignParty,newCampaign,cloneMembers,buyCampaignItem,equipCampaignItem,upgradeCampaignItem,type CampaignState,type CampaignMember} from './game/systems/campaign';
 import {getMap} from './game/data/maps';
 import {mapForCampaign,mapsForCampaign} from './game/data/campaign-expansion';
 import {chapterFor,missionIdAt,type CampaignId,type MissionId} from './game/data/campaign-catalog';
@@ -372,8 +372,9 @@ game.events.on('campaign-edit-party',()=>{
  missionCheckpoint=[];checkpointGold=0;game.scene.stop('Campaign');game.scene.start('Boot');game.scene.start('Interface');
  element('menu').hidden=false;element('end').hidden=true;publishInterface();game.scene.bringToTop('Interface');
 });
-function publishShop(message:string):void {if(!campaign)return;game.events.emit('campaign-shop-state',{gold:campaign.gold,members:campaign.members,message});}
-game.events.on('campaign-shop-buy',({hero:target,itemId}:{hero:Hero;itemId:string})=>{if(!campaign)return;const ok=buyCampaignItem(campaign,target,itemId);if(ok)checkpointCampaign();game.events.emit('ux-feedback',{kind:ok?'confirm':'reject',message:ok?'Weapon purchased':'Cannot purchase: check gold and class'});publishShop(ok?'Weapon purchased. F switches equipment in battle.':'Not enough gold, already owned, or unavailable to this class.');});
+function publishShop(message:string,purchase?:{hero:Hero;itemId:string}):void {if(!campaign)return;game.events.emit('campaign-shop-state',{gold:campaign.gold,members:campaign.members,message,purchase});}
+game.events.on('campaign-shop-buy',({hero:target,itemId}:{hero:Hero;itemId:string})=>{if(!campaign)return;const ok=buyCampaignItem(campaign,target,itemId);if(ok)checkpointCampaign();game.events.emit('ux-feedback',{kind:ok?'confirm':'reject',message:ok?'Weapon purchased':'Cannot purchase: check gold and class'});publishShop(ok?'Purchase complete.':'Not enough gold, already owned, or unavailable to this class.',ok?{hero:target,itemId}:undefined);});
+game.events.on('campaign-shop-equip',({hero:target,slot}:{hero:Hero;slot:number})=>{if(!campaign)return;const ok=equipCampaignItem(campaign,target,slot);if(ok)checkpointCampaign();game.events.emit('ux-feedback',{kind:ok?'confirm':'reject'});publishShop(ok?'Equipped for the next battle.':'Cannot equip this item.');});
 game.events.on('campaign-shop-upgrade',({hero:target,slot}:{hero:Hero;slot:number})=>{if(!campaign)return;const ok=upgradeCampaignItem(campaign,target,slot);if(ok)checkpointCampaign();game.events.emit('ux-feedback',{kind:ok?'confirm':'reject'});publishShop(ok?'Equipment upgraded.':'Not enough gold or this item is fully forged.');});
 game.events.on('campaign-migration-acknowledge',()=>{if(campaign?.migrationNotice){campaign.migrationNotice.acknowledged=true;checkpointCampaign();}});
 game.events.on('campaign-continue',()=>{if(!campaign)return;game.scene.stop('Campaign');if(campaign.complete){showMenu();return;}hero=campaign.members[0].hero;companions=campaign.members.slice(1).map(m=>m.hero);missionCheckpoint=cloneMembers(campaign.members);checkpointGold=campaign.gold;checkpointCampaign();game.scene.start('Interface');start();notice(mapForCampaign(campaign.campaignId??'classic-four',campaign.missionIndex)!.objective.label);});

@@ -1,5 +1,5 @@
 import {test} from 'node:test';import assert from 'node:assert/strict';
-import {changeCampaignParty,newCampaign,buyCampaignItem,upgradeCampaignItem,cloneMembers} from '../src/game/systems/campaign';
+import {changeCampaignParty,newCampaign,buyCampaignItem,equipCampaignItem,upgradeCampaignItem,cloneMembers} from '../src/game/systems/campaign';
 import {equippedWeapon,itemWeapon,WEAPONS} from '../src/game/data/equipment';
 import {StageOne} from '../src/game/systems/stage-one';
 test('campaign purchases honor classes, treasury, uniqueness and three-slot inventory',()=>{const s=newCampaign(['chrom','morgan','lissa']);assert.equal(buyCampaignItem(s,'chrom','thunder'),false);assert.equal(buyCampaignItem(s,'morgan','heal'),false);assert.equal(buyCampaignItem(s,'morgan','thunder'),false);assert.equal(s.gold,120);assert.equal(buyCampaignItem(s,'lissa','steel-axe'),true);assert.equal(s.gold,0);assert.equal(s.members[2].loadout.items.length,3);assert.equal(buyCampaignItem(s,'chrom','killing-edge'),false);});
@@ -15,4 +15,22 @@ test('preparation party edits retain mission, treasury and benched equipment and
  assert.deepEqual(state.members[0],prior[1]);assert.equal(state.members[1].progress.xp,0);
  assert.equal(changeCampaignParty(state,['chrom','lissa']),true);assert.deepEqual(state.members,prior);
  assert.equal(changeCampaignParty(state,['chrom','chrom']),false);assert.equal(state.gold,gold);
+});
+
+
+test('preparation equip preserves purchase semantics and forged inventory without spending gold',()=>{
+ const state=newCampaign(['lissa'],'awakening-ten');state.missionIndex=8;state.gold=1000;
+ const member=state.members[0];member.loadout.items[0].forge=2;
+ assert.equal(buyCampaignItem(state,'lissa','fortify'),true);
+ assert.equal(member.loadout.items[member.loadout.equippedSlot].weaponId,'heal');
+ const inventory=structuredClone(member.loadout.items),gold=state.gold;
+ assert.equal(equipCampaignItem(state,'lissa',2),true);
+ assert.equal(member.loadout.items[member.loadout.equippedSlot].weaponId,'fortify');
+ assert.deepEqual(member.loadout.items,inventory);assert.equal(state.gold,gold);
+ for(const slot of [-1,.5,3,NaN])assert.equal(equipCampaignItem(state,'lissa',slot),false);
+ assert.equal(equipCampaignItem(state,'chrom',0),false);
+ member.loadout.items[1]={weaponId:'thoron',uses:null};assert.equal(equipCampaignItem(state,'lissa',1),false);
+ assert.equal(member.loadout.equippedSlot,2);
+ state.complete=true;assert.equal(equipCampaignItem(state,'lissa',0),false);
+ state.complete=false;state.pendingResult={missionIndex:8,reason:'test',kills:0,elapsed:0,gold:0,reward:0,progressBefore:[]};assert.equal(equipCampaignItem(state,'lissa',0),false);
 });

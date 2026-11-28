@@ -113,3 +113,16 @@ test('final chapter spaces twenty-four guards without weakening their stats or t
  assert.equal(stage.advance(60000,true),'wave');assert.equal(stage.advance(105000,true),'rest');assert.equal(stage.advance(115000,true),'wave');
  assert.equal(stage.advance(159999,true),undefined);assert.equal(stage.advance(160000,true),'boss-warning');assert.equal(stage.advance(167999,true),undefined);assert.equal(stage.advance(168000,true),'boss');
 });
+
+test('Village Watch shortens only its two hold-wave timers, preserving pressure and classic missions',async()=>{
+ const {CAMPAIGN_MAPS}=await import('../src/game/data/maps');
+ const map=EXPANDED_CAMPAIGN_MAPS.find(map=>map.id==='village-watch')!;
+ assert.equal(EXPANDED_CHAPTERS.find(chapter=>chapter.id==='village-watch')!.targetSeconds,150);
+ assert.equal(map.objective.victory,'hold-waves');assert.equal(map.waves.minimumMs,60000);
+ assert.equal(map.waves.count,2);assert.equal(map.camps.length,4);assert.equal(map.waves.batches??4,4);
+ assert.equal(map.waves.releaseIntervalMs,10000);assert.equal(map.waves.intermissionMs,8000);
+ assert.equal(map.waves.healthScale,1.15);assert.equal(map.waves.damageScale,1.2);assert.equal(map.waves.bossHealth,0);
+ assert.deepEqual(CAMPAIGN_MAPS.map(map=>({id:map.id,minimum:map.waves.minimumMs,boss:map.waves.bossHealth})),[
+  {id:'east-road',minimum:38000,boss:0},{id:'village',minimum:44000,boss:700},{id:'castle-defense',minimum:40000,boss:900},{id:'dark-castle',minimum:38000,boss:1400},
+ ]);
+});

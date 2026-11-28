@@ -14,6 +14,14 @@ export function campaignForgeCost(campaignId:CampaignId|undefined,forge:number):
 export function newCampaign(party:Hero[],campaignId?:CampaignId):CampaignState {return {...(campaignId!==undefined?{campaignId,missionId:missionIdAt(0,campaignId)}:{}),missionIndex:0,gold:120,members:party.map(hero=>({hero,health:100,progress:newProgress(),loadout:initialLoadout(hero)})),complete:false};}
 export function cloneMembers(members:CampaignMember[]):CampaignMember[]{return structuredClone(members);}
 export function buyCampaignItem(state:CampaignState,hero:Hero,itemId:string):boolean {const member=state.members.find(m=>m.hero===hero),price=SHOP_PRICES[itemId];if(!member||!WEAPONS[itemId]||!price||(state.campaignId==='awakening-ten'&&(WEAPONS[itemId].unlockMission??1)>state.missionIndex+1)||state.gold<price||member.loadout.items.some(item=>item.weaponId===itemId)||!canEquip(hero,{weaponId:itemId,uses:null}))return false;const item={weaponId:itemId,uses:null};if(member.loadout.items.length<3)member.loadout.items.push(item);else member.loadout.items[member.loadout.equippedSlot]=item;state.gold-=price;return true;}
+/** Preparation equip changes are free and preserve inventory, forging and treasury. */
+export function equipCampaignItem(state:CampaignState,hero:Hero,slot:number):boolean {
+ const member=state.members.find(m=>m.hero===hero);
+ if(state.complete||state.pendingResult||!member||!Number.isInteger(slot)||slot<0)return false;
+ const item=member.loadout.items[slot];
+ if(!item||!canEquip(hero,item))return false;
+ member.loadout.equippedSlot=slot;return true;
+}
 export function upgradeCampaignItem(state:CampaignState,hero:Hero,slot:number):boolean {
  const member=state.members.find(m=>m.hero===hero);
  if(!member||!Number.isInteger(slot)||slot<0)return false;

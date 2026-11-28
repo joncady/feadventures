@@ -12,7 +12,7 @@ export interface ExpandedMissionDefinition extends MapDefinition {
 const original=(id:string):MapDefinition=>CAMPAIGN_MAPS.find(map=>map.id===id)!;
 /** Authored progression, independent of the selected party. Normal-input trials tune these targets. */
 const CHAPTER_BUDGETS:Partial<Record<MissionId,Partial<MapDefinition['waves']>>>= {
- 'village-watch':{minimumMs:75000,releaseIntervalMs:10000,healthScale:1.15},
+ 'village-watch':{minimumMs:60000,releaseIntervalMs:10000,healthScale:1.15},
  'plegian-gate':{minimumMs:75000,healthScale:1.3},
  village:{minimumMs:60000,healthScale:1.45,bossHealth:950},
  'valm-landing':{minimumMs:50000,intermissionMs:10000,healthScale:1.6},
