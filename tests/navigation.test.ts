@@ -91,3 +91,12 @@ test('recovers an embedded body to nearby legal terrain without moving valid uni
   assert.ok(field.hasRoute(safe));
   assert.equal(field.recoveryPoint(safe), undefined);
 });
+
+test('pursuers can take different legal steps on an equal-length route', () => {
+ const field=new NavigationField(320,240,[]);
+ field.setTarget({x:248,y:184});
+ const origin={x:72,y:72};
+ const steps=Array.from({length:4},(_,bias)=>field.nextWaypoint(origin,false,bias));
+ assert.equal(new Set(steps.map(point=>JSON.stringify(point))).size,2);
+ assert.ok(steps.every(point=>point&&field.canTravel(origin,point)));
+});

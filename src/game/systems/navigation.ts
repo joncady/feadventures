@@ -103,16 +103,22 @@ export class NavigationField {
     return cell >= 0 && this.distances[cell] >= 0;
   }
 
-  nextWaypoint(from: Point, retreat = false): Point | undefined {
+  nextWaypoint(from: Point, retreat = false, routeBias = 0): Point | undefined {
     const cell = this.nearestCell(from);
     if (cell < 0 || this.distances[cell] < 0) return undefined;
-    let next = cell;
-    for (const neighbor of this.neighbors[cell]) {
-      if (this.distances[neighbor] < 0) continue;
-      if (retreat ? this.distances[neighbor] > this.distances[next] : this.distances[neighbor] < this.distances[next]) next = neighbor;
+    const neighbors = this.neighbors[cell];
+    let next: number | undefined;
+    const better = (a: number, b: number) => retreat ? a > b : a < b;
+    for (let i = 0; i < neighbors.length; i++) {
+      const neighbor = neighbors[(i + routeBias) % neighbors.length];
+      const distance = this.distances[neighbor];
+      if (distance >= 0 && better(distance, this.distances[next ?? cell]) &&
+          this.canTravel(from, this.points[neighbor])) next = neighbor;
     }
-    const waypoint = this.points[next];
-    return this.canTravel(from, waypoint) ? waypoint : this.points[cell];
+    if (next !== undefined) return this.points[next];
+    // A grid edge may be legal from its center but blocked from this exact point.
+    const center = this.points[cell];
+    return this.canTravel(from, center) ? center : undefined;
   }
 
   /** Flyers over blocked terrain project to the closest legal ground destination. */

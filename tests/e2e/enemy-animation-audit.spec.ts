@@ -31,3 +31,36 @@ test('every enemy walks without mirrored diagonals and holds correctly oriented 
   for(const action of r.actions){expect(action.key).toBe(`${r.type}-action`);expect(action.flip).toBe(r.type==='archer'?action.sign<0:action.sign>0);}
  }
 });
+
+test('enemy downhill facing follows applied motion during a steering reversal', async ({page})=>{
+ await page.goto('/?battle=legacy');
+ await page.getByRole('button',{name:'Begin battle'}).press('Enter');
+ const poses=await page.evaluate(async()=>{
+  const entry=document.querySelector<HTMLScriptElement>('script[type="module"][src*="/src/main.ts"]')!.src;
+  const {game}=await import(entry);
+  const arena=game.scene.getScene('Arena');
+  game.scene.pause('Arena');
+  arena.enemies.clear(true,true);
+  const enemy=arena.createHostile(180,220,'soldier');
+  const body=enemy.body;
+
+  return [-1,1].map(sign=>{
+   arena.placeSwappedBody(enemy,{x:180,y:220});
+   body.setVelocity(sign*60,60);
+   body.update(1/60);
+   body.postUpdate();
+
+   // Steering is already planning the opposite turn while Arcade has just
+   // applied the previous velocity to this frame's visible position.
+   const planned=sign===1?'down-left':'down-right';
+   enemy.anims.play(`soldier-walk-${planned}`);
+   arena.physics.world.emit('worldstep',1/60);
+   arena.events.emit('postupdate');
+   return {animation:enemy.anims.currentAnim.key,frame:Number(enemy.frame.name),flipped:enemy.flipX};
+  });
+ });
+ expect(poses).toEqual([
+  {animation:'soldier-walk-down-left',frame:24,flipped:false},
+  {animation:'soldier-walk-down-right',frame:28,flipped:false},
+ ]);
+});

@@ -2,7 +2,7 @@ import Phaser from 'phaser';
 import {COMMANDER_IDS} from '../data/commanders';
 import {CAMPAIGN_MAPS} from '../data/maps';
 import {EXPANDED_CAMPAIGN_MAPS} from '../data/campaign-expansion';
-import { MOVEMENT_ROWS } from '../data/animation-layout';
+import { movementRowsFor } from '../data/animation-layout';
 import { AUDIO_ASSETS } from '../data/audio-assets';
 import { ENEMY_TYPES, HEROES, HERO_SHEETS } from '../data/config';
 export class BootScene extends Phaser.Scene {
@@ -50,11 +50,8 @@ export class BootScene extends Phaser.Scene {
       this.anims.create({ key: `${key}-idle`, frames: this.anims.generateFrameNumbers(key, { start: 0, end: 3 }), frameRate: 5, repeat: -1 });
       this.anims.create({ key: `${key}-walk`, frames: this.anims.generateFrameNumbers(key, { start: 0, end: 3 }), frameRate: 8, repeat: -1 });
     }
-    // Verified against source contact sheets: down-left row 6, down-right row 7.
-    const movementRows = Object.entries(MOVEMENT_ROWS);
     for (const key of [...HEROES, ...ENEMY_TYPES.map(type => type.key),...COMMANDER_IDS]) {
-      for (const [name, importedRow] of movementRows) {
-        const row = importedRow;
+      for (const [name, row] of Object.entries(movementRowsFor(key))) {
         this.anims.create({ key: `${key}-walk-${name}`, frames: this.anims.generateFrameNumbers(key, { start: row * 4, end: row * 4 + 3 }), frameRate: 8, repeat: -1 });
       }
     }

@@ -4,7 +4,9 @@
 body { margin: 0; background: radial-gradient(ellipse at top, #2b3c40, #101a20 65%); min-height: 100vh; }
 main { max-width: 960px; margin: auto; padding: 32px 20px; }
 header, footer, .hud { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
-header { margin-bottom: 22px; } h1 { font-size: clamp(24px, 4vw, 38px); margin: 8px 0; font-weight: 500; } h2 { font-size: 34px; margin: 10px 0; }
+header { margin-bottom: 16px; }
+.game-brand { display: flex; align-items: center; gap: 10px; }
+.game-brand img { object-fit: contain; image-rendering: pixelated; } h1 { font-size: clamp(24px, 4vw, 38px); margin: 8px 0; font-weight: 500; } h2 { font-size: 34px; margin: 10px 0; }
 .eyebrow, .version { font: 11px system-ui; letter-spacing: 2px; color: #d9be7b; }
 .version { border: 1px solid #617475; border-radius: 3px; padding: 9px; white-space: nowrap; }
 .game-shell { position: relative; border: 1px solid #9c895c; box-shadow: 0 18px 70px #0008; background: #162321; overflow: hidden; }
@@ -62,7 +64,7 @@ footer { margin-top: 18px; flex-wrap: wrap; font: 12px system-ui; color: #b0c1bd
   main { padding: max(10px,env(safe-area-inset-top)) max(8px,env(safe-area-inset-right)) max(10px,env(safe-area-inset-bottom)) max(8px,env(safe-area-inset-left)); }
   main > header { margin-bottom: 10px; gap: 8px; }
   main > header h1 { font-size: 20px; margin: 4px 0 0; }
-  main > header .eyebrow { margin: 0; font-size: 10px; letter-spacing: 1.5px; }
+  .game-brand img { width: 18px; height: 24px; }
   main > header .version { display: block; font-size: 10px; padding: 6px; letter-spacing: 1px; }
 }
 @media (pointer: coarse) and (orientation: landscape) and (max-height: 600px) {
@@ -102,3 +104,16 @@ footer { margin-top: 18px; flex-wrap: wrap; font: 12px system-ui; color: #b0c1bd
 .rotate-device {font-size:64px;color:#d5b46b;}
 
 .game-shell.portrait-blocked #game { visibility:hidden; position:absolute; inset:0; }
+
+#audio-settings.preparation-settings[open] {
+  position: fixed;
+  width: min(460px, calc(100vw - 32px));
+  height: auto;
+  max-height: calc(100dvh - 32px);
+  margin: auto;
+  padding: 18px;
+  overflow: auto;
+  clip-path: none;
+  white-space: normal;
+  border: 1px solid #9c895c;
+}

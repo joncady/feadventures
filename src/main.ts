@@ -311,9 +311,14 @@ for(const category of ['music','effects','voices'] as const)element<HTMLInputEle
 element('music').setAttribute('aria-label',muted?'Unmute audio':'Mute audio');element('music').setAttribute('aria-pressed',String(!muted));element<HTMLInputElement>('audio-enabled').checked=!muted;element<HTMLInputElement>('character-voices').checked=audioSettings.characterVoices;element<HTMLSelectElement>('spell-effect').value=audioSettings.spellEffect;
 element('audio-options').addEventListener('click', () => {
   if (playing && !paused) togglePause();
-  settingsOpen = true; audioDialog.show(); publishInterface();
+  settingsOpen = true;
+  const inPreparations=game.scene.isActive('Campaign');
+  audioDialog.classList.toggle('preparation-settings',inPreparations);
+  if(!audioDialog.open){if(inPreparations)audioDialog.showModal();else audioDialog.show();}
+  publishInterface();
 });
 element<HTMLInputElement>('audio-enabled').addEventListener('change', () => element('music').click());
+audioDialog.addEventListener('cancel',event=>{event.preventDefault();element('audio-close').click();});
 element('audio-close').addEventListener('click', () => { settingsOpen = false; audioDialog.close(); publishInterface(); if(playing) element('game').focus(); });
 for (const category of ['music', 'effects', 'voices'] as const) {
   element<HTMLInputElement>(`${category}-volume`).addEventListener('input', event => {
@@ -395,7 +400,7 @@ function openCampaign(state:CampaignState,testRun=false):void {
 game.events.on('campaign-resume',()=>{const saved=readSave();if(!saved){game.events.emit('ux-feedback',{kind:'reject',message:'No valid saved campaign available.'});return;}openCampaign(saved.campaign);game.events.emit('ux-feedback',{kind:'confirm',message:saved.campaign.pendingResult?'Mission results restored.':'Campaign restored. Battles restart from deployment.'});});
 game.events.on('dev-jump',(index:number,requestedCampaign?:CampaignId)=>{const campaignId:CampaignId=requestedCampaign??campaign?.campaignId??'classic-four';if(!Number.isInteger(index)||index<0||index>=mapsForCampaign(campaignId).length)return;const test=newCampaign([hero,...companions],campaignId);test.missionIndex=index;test.missionId=missionIdAt(index,campaignId);openCampaign(test,true);game.events.emit('ux-feedback',{kind:'confirm',message:'Developer test mission — regular save preserved.'});});
 game.events.on('dev-close',closeDev);
-function openDev():void {if(devOpen||startButton.disabled)return;devOpen=true;devPausedScenes=['Boot','Arena','Interface','Campaign','Results'].filter(key=>game.scene.isActive(key));for(const key of devPausedScenes)game.scene.pause(key);game.scene.start('Dev',{campaignId:campaign?.campaignId??'awakening-ten'});game.scene.bringToTop('Dev');}
+function openDev():void {if(devOpen||settingsOpen||startButton.disabled)return;devOpen=true;devPausedScenes=['Boot','Arena','Interface','Campaign','Results'].filter(key=>game.scene.isActive(key));for(const key of devPausedScenes)game.scene.pause(key);game.scene.start('Dev',{campaignId:campaign?.campaignId??'awakening-ten'});game.scene.bringToTop('Dev');}
 game.events.on('dev-open',openDev);
 window.addEventListener('keydown',event=>{if(event.defaultPrevented)return;if((event.code!=='F9'&&event.code!=='Backquote')||event.repeat)return;event.preventDefault();openDev();});
 

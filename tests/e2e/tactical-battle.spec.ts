@@ -127,3 +127,26 @@ test('a real arrow crosses an intact defense and enemy melee damages that wall',
  const result=await page.evaluate(async()=>{const entry='/src/main.ts';const{game}=await import(entry);game.scene.pause('Arena');const s=game.scene.getScene('Arena');s.enemies.clear(true,true);const ally=s.allies.getChildren().find((a:any)=>a.getData('companionHero')==='morgan');const home=ally.getData('home');s.player.body.reset(1000,750);s.player.body.updateFromGameObject();s.updateEnemy(ally,s.time.now);const resting=ally.body.velocity.length();const enemy=s.createHostile(home.x+120,home.y,'soldier');const local=s.chooseTarget(ally)===enemy;enemy.body.reset(home.x+400,home.y);enemy.body.updateFromGameObject();const distant=s.chooseTarget(ally,enemy);s.enemies.clear(true,true);ally.body.reset(home.x+160,home.y);ally.body.updateFromGameObject();s.brains.delete(ally);s.updateEnemy(ally,s.time.now);const returning=ally.body.velocity.x<0;s.switchCharacter(1);s.switchCharacter(1);const morgan=s.allies.getChildren().find((a:any)=>a.getData('companionHero')==='morgan');return {resting,local,distant:!!distant,returning,anchor:morgan.getData('home'),home};});
  expect(result.resting).toBe(0);expect(result.local).toBe(true);expect(result.distant).toBe(false);expect(result.returning).toBe(true);expect(result.anchor).toEqual(result.home);
  });
+
+test('repeated control swaps preserve both sprites through the Arcade post-update', async ({page})=>{
+ await deploy(page);
+ await point(page,117,509);
+ const swaps=await page.evaluate(async()=>{
+  const entry=document.querySelector<HTMLScriptElement>('script[type="module"][src*="/src/main.ts"]')!.src;
+  const {game}=await import(entry);
+  const arena=game.scene.getScene('Arena');
+  game.scene.pause('Arena');
+  const positions=()=>Object.fromEntries([arena.player,...arena.allies.getChildren()]
+   .map((sprite:any)=>[sprite===arena.player?arena.hero:sprite.getData('companionHero'),{x:sprite.x,y:sprite.y}]));
+  const before=positions();
+  for(let i=0;i<12;i++){
+   const incoming=arena.allies.getChildren().find((ally:any)=>ally.getData('companionHero')===arena.party[(arena.party.indexOf(arena.hero)+1)%arena.party.length]);
+   if(!arena.switchCharacter(1))throw new Error('Could not switch to living companion');
+   // A swap in Arena.update is immediately followed by the world post-update.
+   arena.player.body.postUpdate();
+   incoming.body.postUpdate();
+  }
+  return {before,after:positions()};
+ });
+ expect(swaps.after).toEqual(swaps.before);
+});

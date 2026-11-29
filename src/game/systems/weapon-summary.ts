@@ -1,10 +1,20 @@
 import type {Hero} from '../data/config';import {attackCooldown,type Progress} from './progression';
 import type {WeaponDefinition} from '../data/equipment';import {weaponCapabilities} from './weapon-capabilities';
+
+export function weaponPreview(weapon:WeaponDefinition,context?:{hero:Hero;progress:Progress}) {
+ const ability=weaponCapabilities(weapon),shape=ability.shape;
+ const effect=ability.healing?.kind==='area'? `Area ${ability.healing.radius} / ${ability.healing.maxTargets} allies`
+  : weapon.type==='staff'?'':shape.kind==='impact'?`AOE ${shape.radius}`:shape.kind==='line'?'Piercing line':ability.burst?`${ability.burst.count} hits`:shape.kind==='cone'?'Melee':'Single shot';
+ const range=weapon.minRange?`${weapon.minRange}–${weapon.range}`:String(weapon.range);
+ const ready=`${((context?attackCooldown(context.progress,context.hero,weapon)*2.4:weapon.cooldown)/1000).toFixed(2)}s`;
+ return {effect,range,ready,crit:weapon.criticalBonus?`+${weapon.criticalBonus}%`:undefined};
+}
+
 /** Compact comparison vocabulary stays consistent between purchase and forge previews. */
 export function weaponSummary(weapon:WeaponDefinition,context?:{hero:Hero;progress:Progress}):string {
- const ability=weaponCapabilities(weapon),shape=ability.shape;
- const behavior=ability.healing?.kind==='area'?`Heal +${weapon.healingBonus??0} · Area ${ability.healing.radius} / ${ability.healing.maxTargets} allies`:weapon.type==='staff'?`Heal +${weapon.healingBonus??0}`:shape.kind==='impact'?`AOE ${shape.radius}`:shape.kind==='line'?'Piercing line':ability.burst?`${ability.burst.count} hits`:shape.kind==='cone'?'Melee':'Single shot';
- return `${behavior} · ${weapon.type==='staff'?'':`Power ${weapon.damage} · `}Range ${weapon.minRange?`${weapon.minRange}–`:''}${weapon.range} · Ready ${((context?attackCooldown(context.progress,context.hero,weapon)*2.4:weapon.cooldown)/1000).toFixed(2)}s${weapon.criticalBonus?` · Crit +${weapon.criticalBonus}%`:''}`;
+ const {effect,range,ready,crit}=weaponPreview(weapon,context);
+ const behavior=weapon.type==='staff'?`Heal +${weapon.healingBonus??0}${effect?` · ${effect}`:''}`:`${effect} · Power ${weapon.damage}`;
+ return `${behavior} · Range ${range} · Ready ${ready}${crit?` · Crit ${crit}`:''}`;
 }
 
 export function forgeBenefit(before:WeaponDefinition,after:WeaponDefinition):string {

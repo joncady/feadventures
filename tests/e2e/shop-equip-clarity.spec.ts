@@ -21,38 +21,39 @@ async function resume(page:Page){
  await expect.poll(()=>page.evaluate(async()=>{const entry=document.querySelector<HTMLScriptElement>('script[type="module"][src*="/src/main.ts"]')!.src,{game}=await import(entry);return game.scene.isActive('Campaign');})).toBe(true);
  for(let i=0;i<3;i++)await page.keyboard.press('Enter');
 }
-async function shopState(page:Page){return page.evaluate(async()=>{const entry=document.querySelector<HTMLScriptElement>('script[type="module"][src*="/src/main.ts"]')!.src,{game}=await import(entry),scene=game.scene.getScene('Campaign'),scale=game.canvas.getBoundingClientRect().width/896;const texts=scene.content.list.filter((o:any)=>o.text).map((o:any)=>o.text);return {rows:scene.rows.map((row:any)=>row.text),texts,member:scene.dataState.members[0],gold:scene.dataState.gold,hero:scene.heroIndex,purchase:scene.purchase,equipment:scene.equipment,modal:scene.rows.map((row:any)=>({label:row.text,height:row.input.hitArea.height*scale})),copy:scene.content.list.filter((o:any)=>o.getData('purchase-copy')||o.getData('equipment-copy')).map((o:any)=>({text:o.text,bottom:o.getBounds().bottom,font:parseFloat(o.style.fontSize)*scale})),saved:JSON.parse(localStorage.getItem('feadventures.campaign.v1')!)};});}
+async function shopState(page:Page){return page.evaluate(async()=>{const entry=document.querySelector<HTMLScriptElement>('script[type="module"][src*="/src/main.ts"]')!.src,{game}=await import(entry),scene=game.scene.getScene('Campaign'),scale=game.canvas.getBoundingClientRect().width/896;const texts=scene.content.list.filter((o:any)=>o.text).map((o:any)=>o.text);return {rows:scene.rows.map((row:any)=>row.text),texts,member:scene.dataState.members[0],gold:scene.dataState.gold,hero:scene.heroIndex,purchase:scene.purchase,replacement:scene.replacement,modal:scene.rows.map((row:any)=>({label:row.text,height:row.input.hitArea.height*scale})),copy:scene.content.list.filter((o:any)=>o.getData('purchase-copy')||o.getData('equipment-copy')).map((o:any)=>({text:o.text,bottom:o.getBounds().bottom,font:parseFloat(o.style.fontSize)*scale})),saved:JSON.parse(localStorage.getItem('feadventures.campaign.v1')!)};});}
 async function activate(page:Page,label:string,touch:boolean){
- const point=await page.evaluate(async(label:string)=>{const entry=document.querySelector<HTMLScriptElement>('script[type="module"][src*="/src/main.ts"]')!.src,{game}=await import(entry),scene=game.scene.getScene('Campaign'),row=scene.rows.find((r:any)=>r.text===label||(label==='Manage equipment'&&r.getData('equipment-manage'))||(label==='More weapons'&&r.text.startsWith('More weapons')));if(!row)throw new Error(`Missing shop action: ${label}`);const bounds=row.getBounds(),canvas=game.canvas.getBoundingClientRect();return{x:canvas.left+bounds.centerX*canvas.width/896,y:canvas.top+bounds.centerY*canvas.height/544};},label);
+ const point=await page.evaluate(async(label:string)=>{const entry=document.querySelector<HTMLScriptElement>('script[type="module"][src*="/src/main.ts"]')!.src,{game}=await import(entry),scene=game.scene.getScene('Campaign'),row=scene.rows.find((r:any)=>r.text===label||(label==='Forge'&&r.text.startsWith('Forge ·')));if(!row)throw new Error(`Missing shop action: ${label}`);const bounds=row.getBounds(),canvas=game.canvas.getBoundingClientRect();return{x:canvas.left+bounds.centerX*canvas.width/896,y:canvas.top+bounds.centerY*canvas.height/544};},label);
  if(touch)await page.touchscreen.tap(point.x,point.y);else await page.mouse.click(point.x,point.y);
 }
-async function offer(page:Page,label:string,touch:boolean){for(let i=0;i<8;i++){if((await shopState(page)).rows.includes(label))return activate(page,label,touch);await activate(page,'More weapons',touch);}throw new Error(`Offer not found: ${label}`);}
+
 for(const viewport of [{width:1280,height:800},{width:667,height:375},{width:844,height:390}]){
  const touch=viewport.width<1000;
  test.describe(`shop equip ${viewport.width}`,()=>{
   test.use({viewport,hasTouch:touch,isMobile:touch,deviceScaleFactor:touch?2:1});
   test('native purchase choice, owned equip and forge persist through reload',async({page})=>{
    const errors:string[]=[];page.on('pageerror',error=>errors.push(error.message));await prepare(page);
-   await offer(page,'Fortify',touch);
+   await activate(page,'Fortify',touch);
    let state=await shopState(page);expect(state.gold).toBe(620);expect(state.member.loadout.equippedSlot).toBe(0);expect(state.copy[0].text).toContain('Heal +2 is still equipped.');
    expect(state.modal.map((r:any)=>r.label)).toEqual(['Keep current','Equip now']);expect(Math.min(...state.modal.map((r:any)=>r.height))).toBeGreaterThanOrEqual(44);
    expect(state.copy[0].font).toBeGreaterThanOrEqual(12);expect(state.copy[0].bottom).toBeLessThan(374);
    await page.keyboard.press('e');expect((await shopState(page)).hero).toBe(0); // Modal owns input; Q/E must not switch recipients.
    await page.keyboard.press('Enter');state=await shopState(page);expect(state.purchase).toBeUndefined();expect(state.saved.campaign.members[0].loadout.equippedSlot).toBe(0);
-   const manageHeight=await page.evaluate(async()=>{const entry=document.querySelector<HTMLScriptElement>('script[type="module"][src*="/src/main.ts"]')!.src,{game}=await import(entry),scene=game.scene.getScene('Campaign'),row=scene.rows.find((r:any)=>r.getData('equipment-manage'));return row.input.hitArea.height*game.canvas.getBoundingClientRect().width/896;});expect(manageHeight).toBeGreaterThanOrEqual(44);
-   await activate(page,'Manage equipment',touch);await activate(page,'Prev',touch);
-   state=await shopState(page);expect(state.equipment.slot).toBe(2);expect(state.copy[0].text).toContain('Heal +2 equipped');expect(Math.min(...state.modal.map((r:any)=>r.height))).toBeGreaterThanOrEqual(44);expect(state.copy[0].bottom).toBeLessThan(374);
-   if(touch)await activate(page,'Equip',true);else {await page.keyboard.press('ArrowRight');await page.keyboard.press('ArrowRight');await page.keyboard.press('Enter');}
-   state=await shopState(page);expect(state.saved.campaign.members[0].loadout.equippedSlot).toBe(2);expect(state.gold).toBe(620);expect(state.texts).toContain('Equipped: Fortify');
-   await activate(page,'Manage equipment',touch);await activate(page,'Forge',touch);state=await shopState(page);expect(state.gold).toBe(520);expect(state.member.loadout.items[2].forge).toBe(1);expect(state.texts).toContain('Equipped: Fortify +1');
-   await page.reload();await resume(page);state=await shopState(page);expect(state.member.loadout.items[2].weaponId).toBe('fortify');expect(state.member.loadout.items[2].forge).toBe(1);expect(state.member.loadout.equippedSlot).toBe(2);expect(state.purchase).toBeUndefined();expect(state.equipment).toBeUndefined();
+   expect(state.rows).toContain('Mend');
+   expect(state.rows.some((label:string)=>label.startsWith('More weapons'))).toBe(false);
+   await activate(page,'Fortify',touch);
+   if(touch)await activate(page,'Equip',true);
+   else {await page.keyboard.press('ArrowRight');await page.keyboard.press('Enter');}
+   state=await shopState(page);expect(state.saved.campaign.members[0].loadout.equippedSlot).toBe(2);expect(state.gold).toBe(620);expect(state.rows).toContain('Fortify  ✓');
+   await activate(page,'Forge',touch);state=await shopState(page);expect(state.gold).toBe(520);expect(state.member.loadout.items[2].forge).toBe(1);expect(state.rows).toContain('Fortify +1  ✓');
+   await page.reload();await resume(page);state=await shopState(page);expect(state.member.loadout.items[2].weaponId).toBe('fortify');expect(state.member.loadout.items[2].forge).toBe(1);expect(state.member.loadout.equippedSlot).toBe(2);expect(state.purchase).toBeUndefined();
    expect(errors).toEqual([]);
   });
   test('full inventory cancel and replacement preserve the equipped item through deployment',async({page})=>{
    const errors:string[]=[];page.on('pageerror',error=>errors.push(error.message));await prepare(page,{replacementReady:true});
-   let state=await shopState(page);expect(state.gold).toBe(520);expect(state.member.loadout.items).toHaveLength(3);expect(state.member.loadout.items[2]).toMatchObject({weaponId:'fortify',forge:1});expect(state.member.loadout.equippedSlot).toBe(2);expect(state.texts).toContain('Equipped: Fortify +1');
-   await offer(page,'Mend',touch);expect((await shopState(page)).rows).toEqual(['Cancel','Replace']);await activate(page,'Cancel',touch);expect((await shopState(page)).gold).toBe(520);
-   await offer(page,'Mend',touch);await activate(page,'Replace',touch);state=await shopState(page);expect(state.gold).toBe(380);expect(state.member.loadout.items).toHaveLength(3);expect(state.member.loadout.items[2].weaponId).toBe('mend');expect(state.member.loadout.equippedSlot).toBe(2);expect(state.copy[0].text).toContain('Lissa has Mend equipped.');await activate(page,'Continue',touch);
+   let state=await shopState(page);expect(state.gold).toBe(520);expect(state.member.loadout.items).toHaveLength(3);expect(state.member.loadout.items[2]).toMatchObject({weaponId:'fortify',forge:1});expect(state.member.loadout.equippedSlot).toBe(2);expect(state.rows).toContain('Fortify +1  ✓');
+   await activate(page,'Mend',touch);expect((await shopState(page)).rows).toEqual(['Cancel','Replace']);await activate(page,'Cancel',touch);expect((await shopState(page)).gold).toBe(520);
+   await activate(page,'Mend',touch);await activate(page,'Replace',touch);state=await shopState(page);expect(state.gold).toBe(380);expect(state.member.loadout.items).toHaveLength(3);expect(state.member.loadout.items[2].weaponId).toBe('mend');expect(state.member.loadout.equippedSlot).toBe(2);expect(state.copy[0].text).toContain('Lissa has Mend equipped.');await activate(page,'Continue',touch);
    await activate(page,'Deploy →',touch);
    await expect.poll(()=>page.evaluate(async()=>{const entry=document.querySelector<HTMLScriptElement>('script[type="module"][src*="/src/main.ts"]')!.src,{game}=await import(entry);return game.scene.isActive('Arena');})).toBe(true);
    const loadout=await page.evaluate(async()=>{const entry=document.querySelector<HTMLScriptElement>('script[type="module"][src*="/src/main.ts"]')!.src,{game}=await import(entry);return game.scene.getScene('Arena').partyStates.get('lissa').loadout;});expect(loadout.items[loadout.equippedSlot].weaponId).toBe('mend');expect(errors).toEqual([]);
@@ -64,27 +65,48 @@ for(const viewport of [{width:1280,height:800},{width:667,height:375},{width:844
 test.describe('immediate equip choice',()=>{
  test.use({viewport:{width:667,height:375},hasTouch:true,isMobile:true,deviceScaleFactor:2});
  test('Equip now checkpoints immediately and MAX items remain freely equippable with no gold',async({page})=>{
-  await prepare(page,{gold:380,forge:3});await offer(page,'Fortify',true);
+  await prepare(page,{gold:380,forge:3});await activate(page,'Fortify',true);
   await page.keyboard.press('ArrowRight');await page.keyboard.press('Enter');
-  let state=await shopState(page);expect(state.gold).toBe(0);expect(state.saved.campaign.members[0].loadout.equippedSlot).toBe(2);expect(state.texts).toContain('Equipped: Fortify');
-  await activate(page,'Manage equipment',true);await activate(page,'Next',true);
-  state=await shopState(page);expect(state.equipment.slot).toBe(0);expect(state.copy[0].text).toContain('Fully forged (+3)');expect(state.rows).toContain('Equip');expect(state.rows).toContain('Max');
+  let state=await shopState(page);expect(state.gold).toBe(0);expect(state.saved.campaign.members[0].loadout.equippedSlot).toBe(2);expect(state.rows).toContain('Fortify  ✓');
+  await activate(page,'Heal +3',true);
+  state=await shopState(page);expect(state.rows).toContain('Equip');expect(state.rows).toContain('Max forge');
   await activate(page,'Equip',true);state=await shopState(page);expect(state.gold).toBe(0);expect(state.member.loadout.equippedSlot).toBe(0);expect(state.member.loadout.items[0].forge).toBe(3);
-  await page.keyboard.press('e');state=await shopState(page);expect(state.hero).toBe(1);expect(state.purchase).toBeUndefined();expect(state.equipment).toBeUndefined();
+  await page.keyboard.press('e');state=await shopState(page);expect(state.hero).toBe(1);expect(state.purchase).toBeUndefined();
  });
 });
 
 
 test('Escape dismisses the owned shop modal but passes through while Campaign is paused by developer overlay',async({page})=>{
- await prepare(page);await activate(page,'Manage equipment',false);
- expect((await shopState(page)).equipment).toBeDefined();await page.keyboard.press('Escape');expect((await shopState(page)).equipment).toBeUndefined();
- await activate(page,'Manage equipment',false);const before=(await shopState(page)).equipment;
+ await prepare(page);await activate(page,'Fortify',false);
+ expect((await shopState(page)).purchase).toBeDefined();await page.keyboard.press('Escape');expect((await shopState(page)).purchase).toBeUndefined();
+ await activate(page,'Mend',false);const before=(await shopState(page)).replacement;
  await page.keyboard.press('F9');
  const scenes=()=>page.evaluate(async()=>{const entry=document.querySelector<HTMLScriptElement>('script[type="module"][src*="/src/main.ts"]')!.src,{game}=await import(entry);return{dev:game.scene.isActive('Dev'),campaign:game.scene.isActive('Campaign'),paused:game.scene.isPaused('Campaign')};});
  await expect.poll(scenes).toEqual({dev:true,campaign:false,paused:true});
- await page.keyboard.press('ArrowRight');expect((await shopState(page)).equipment).toEqual(before);
+ await page.keyboard.press('ArrowRight');expect((await shopState(page)).replacement).toEqual(before);
  await page.keyboard.press('Escape');await expect.poll(scenes).toEqual({dev:false,campaign:true,paused:false});
- expect((await shopState(page)).equipment).toEqual(before);await page.keyboard.press('Escape');expect((await shopState(page)).equipment).toBeUndefined();
+ expect((await shopState(page)).replacement).toEqual(before);await page.keyboard.press('Escape');expect((await shopState(page)).replacement).toBeUndefined();
  await page.evaluate(()=>{(window as any).__unhandledShopEscape=0;window.addEventListener('keydown',event=>{if(event.key==='Escape'&&!event.defaultPrevented)(window as any).__unhandledShopEscape++;});});
  await page.keyboard.press('Escape');expect(await page.evaluate(()=>(window as any).__unhandledShopEscape)).toBe(1);
+});
+
+test('Preparations opens audio settings without activating the underlying shop', async ({page}) => {
+ await prepare(page);
+ await activate(page,'Settings',false);
+ const settings=page.getByRole('dialog',{name:'Audio settings'});
+ await expect(settings).toBeVisible();
+ const saved=(await shopState(page)).saved;
+ await page.locator('#music-volume').focus();
+ await page.keyboard.press('ArrowRight');
+ await page.keyboard.press('F9');
+ expect(await page.evaluate(async()=>{
+  const entry=document.querySelector<HTMLScriptElement>('script[type="module"][src*="/src/main.ts"]')!.src;
+  const {game}=await import(entry);
+  await new Promise(resolve=>game.events.once('poststep',resolve));
+  return game.scene.isActive('Campaign')&&!game.scene.isActive('Dev');
+ })).toBe(true);
+ await expect(settings).toBeVisible();
+ await page.keyboard.press('Escape');
+ await expect(settings).toBeHidden();
+ expect((await shopState(page)).saved).toEqual(saved);
 });

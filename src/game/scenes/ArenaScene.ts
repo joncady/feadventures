@@ -155,6 +155,22 @@ export class ArenaScene extends Phaser.Scene {
     if (isFlying(this.hero)) this.player.setDepth(12);
     this.enemies = this.physics.add.group();
     this.allies = this.physics.add.group();
+    let physicsStepped = false;
+    const recordStep = () => { physicsStepped = true; };
+    const syncHostileWalks = () => {
+      if (!physicsStepped) return;
+      physicsStepped = false;
+      for (const unit of this.enemies.getChildren() as Enemy[]) {
+        if (unit.active && unit.body?.enable) this.syncHostileWalkFacing(unit);
+      }
+    };
+    this.physics.world.on(Phaser.Physics.Arcade.Events.WORLD_STEP, recordStep);
+    // Arcade applies this frame's displacement before this post-update listener.
+    this.events.on(Phaser.Scenes.Events.POST_UPDATE, syncHostileWalks);
+    this.events.once(Phaser.Scenes.Events.SHUTDOWN, () => {
+      this.physics.world?.off(Phaser.Physics.Arcade.Events.WORLD_STEP, recordStep);
+      this.events.off(Phaser.Scenes.Events.POST_UPDATE, syncHostileWalks);
+    });
     if(this.tactical&&['defend','survive'].includes(this.map.objective.kind)){this.camp=this.physics.add.sprite(this.map.heroCamp.x,this.map.heroCamp.y,'hero-camp').setDepth(5).setImmovable(true);(this.camp.body as Phaser.Physics.Arcade.Body).moves=false;this.add.text(this.map.heroCamp.x,this.map.heroCamp.y-62,this.map.objective.kind==='defend'?'VILLAGE':'KEEP',{fontFamily:'FE',fontSize:'12px',color:'#d8edff',backgroundColor:'#183e57'}).setOrigin(.5).setDepth(21);this.camp.setData({faction:'ally',weapon:'tome',health:this.map.heroCamp.health,maxHealth:this.map.heroCamp.health,defense:8,resistance:5});const field=new NavigationField(this.width,this.height,this.terrain);field.setTarget(this.bodyCenter(this.camp));this.targetFields.set(this.camp,field);}
     if(this.tactical)for(const section of this.map.siegeWalls){
       const [x,y,width,height]=section.rect;
@@ -451,7 +467,7 @@ return this.insideDeployment(point) && (isFlying(this.selectedDeployment as Hero
     enemy.setSize(28,28).setOffset(11,15).setCollideWorldBounds(true).setDepth(9);enemy.body!.updateFromGameObject();
     const icon=this.add.image(x,y,`weapon-${type.weapon}`).setDisplaySize(16,16).setDepth(21);
     const health=Math.round(('health' in type?Number(type.health):100)*(this.missionIndex===undefined?1:this.map.waves.healthScale??1));
-    const marker=this.add.text(x,y,'',{fontFamily:'FE',fontSize:'11px',backgroundColor:'#15201b'}).setDepth(21);enemy.setData({weaponIcon:icon,weaponMarker:marker,weapon:type.weapon,defense:type.defense,resistance:type.resistance,health,maxHealth:health,speed:type.speed,damage:Math.round(type.damage*(this.missionIndex===undefined?1:this.map.waves.damageScale)),flying:('flying' in type&&type.flying===true),level:this.missionIndex===undefined?1:this.campaignId==='awakening-ten'?chapterFor(this.map.id as MissionId).enemyLevel:this.missionIndex+1});enemy.once('destroy',()=>{marker.destroy();icon.destroy();});return enemy;
+    const marker=this.add.text(x,y,'',{fontFamily:'FE',fontSize:'11px',backgroundColor:'#15201b'}).setDepth(21);enemy.setData({weaponIcon:icon,weaponMarker:marker,weapon:type.weapon,defense:type.defense,resistance:type.resistance,health,maxHealth:health,speed:type.speed,damage:Math.round(type.damage*(this.missionIndex===undefined?1:this.map.waves.damageScale)),routeBias:Math.floor(Math.random()*4),flying:('flying' in type&&type.flying===true),level:this.missionIndex===undefined?1:this.campaignId==='awakening-ten'?chapterFor(this.map.id as MissionId).enemyLevel:this.missionIndex+1});enemy.once('destroy',()=>{marker.destroy();icon.destroy();});return enemy;
   }
   private switchCharacter(step:number):boolean {
     if(!this.tactical || this.deploying || this.ended)return false;
@@ -464,8 +480,11 @@ return this.insideDeployment(point) && (isFlying(this.selectedDeployment as Hero
     const next=this.partyStates.get(hero)!;next.health=ally.getData('health');const nextBrain=this.brains.get(ally);if(nextBrain)next.lastAttack=Math.max(next.lastAttack,nextBrain.nextAttackAt-attackCooldown(next.progress,hero,equippedWeapon(next.loadout))*2.4);
     const from={x:this.player.x,y:this.player.y},to={x:ally.x,y:ally.y};const shot=this.playerShot;
     this.hero=hero;this.health=next.health;this.progression=next.progress;this.lastAttack=next.lastAttack;this.lastDamage=next.lastDamage;
-    this.player.setTexture(hero).setFlipX(false).clearTint().setDepth(isFlying(hero)?12:10).setSize(28,28).setOffset(11,15);this.player.body!.reset(to.x,to.y);this.player.body!.updateFromGameObject();this.player.setVelocity(0);this.player.anims.play(`${hero}-idle`);
-    ally.setTexture(previous).setFlipX(false).setDepth(isFlying(previous)?12:9).setSize(28,28).setOffset(11,15);ally.body!.reset(from.x,from.y);ally.body!.updateFromGameObject();ally.setVelocity(0);
+    this.player.setTexture(hero).setFlipX(false).clearTint().setDepth(isFlying(hero)?12:10).setSize(28,28).setOffset(11,15);
+    this.placeSwappedBody(this.player,to);
+    this.player.anims.play(`${hero}-idle`);
+    ally.setTexture(previous).setFlipX(false).setDepth(isFlying(previous)?12:9).setSize(28,28).setOffset(11,15);
+    this.placeSwappedBody(ally,from);
     const p=weaponProfile(previous,state.loadout);ally.setData({companionHero:previous,flying:isFlying(previous),weapon:p.weapon,health:state.health,maxHealth:state.progress.stats.hp,progression:state.progress,loadout:state.loadout,damage:attackPower(state.progress,previous,equippedWeapon(state.loadout)),speed:p.speed*PLAYER_SPEED_SCALE+2*(state.progress.stats.speed-state.progress.base.speed),defense:state.progress.stats.def,resistance:state.progress.stats.res,home:this.deployment[previous],pendingShot:shot,nextAttackAt:state.lastAttack+attackCooldown(state.progress,previous,equippedWeapon(state.loadout))*2.4});
     (ally.getData('weaponIcon') as Phaser.GameObjects.Image).setTexture(`weapon-${p.weapon}`);this.playerWeapon.setTexture(`weapon-${this.profile().weapon}`);
     this.brains.delete(ally);for(const unit of [...this.enemies.getChildren(),...this.allies.getChildren()]){const brain=this.brains.get(unit as Enemy);if(brain?.targetUnit===this.player)brain.targetUnit=ally;else if(brain?.targetUnit===ally)brain.targetUnit=this.player;}
@@ -474,6 +493,16 @@ return this.insideDeployment(point) && (isFlying(this.selectedDeployment as Hero
     this.playerShot=undefined;this.actionUntil=0;this.pointerAim=undefined;this.pointerAttack=false;this.guard=newGuard();this.touchGuard=false;this.touchAim=undefined;this.touchMovement={x:0,y:0};this.touchSelfHeal=false;this.guardGuide.clear();this.facing={x:1,y:0};this.keyboardFacing={...this.facing};
     this.battleHud.destroy();this.battleHud=new BattleHud(this,hero,()=>this.switchCharacter(1));this.battleHud.synchronize(this.progression);
     this.feedback('confirm',`${HERO_NAMES[hero]} · controlling`);this.game.events.emit('controlled-character',hero);this.game.events.emit('hero-voice',{hero,event:'select'});this.publishHud();return true;
+  }
+  private placeSwappedBody(unit:Enemy, position:Point):void {
+    const body=unit.body as Phaser.Physics.Arcade.Body;
+    body.reset(position.x,position.y);
+    body.updateFromGameObject();
+    // Phaser postUpdate applies the delta from prevFrame to the sprite.
+    // reset() records the sprite corner before the configured offset is applied.
+    body.prev.copy(body.position);
+    body.prevFrame.copy(body.position);
+    // Neither swapped body uses Arcade directControl.
   }
   private finishTactical(victory:boolean,reason?:string):void {
     if(this.ended)return;for(const unit of this.allies.getChildren() as Enemy[]){const prior=unit.getData('autoHealPrior') as number|undefined;if(prior!==undefined)this.setCompanionSlot(unit,prior);}this.ended=true;this.guard.active=false;this.touchGuard=false;this.guardGuide.clear();this.releases=[];this.playerShot=undefined;this.arrows.clear(true,true);this.physics.pause();this.time.removeAllEvents();this.aimGuide.clear();this.telegraphs.clear();this.partyStates.get(this.hero)!.health=this.health;const members=this.party.map(hero=>{const state=this.partyStates.get(hero)!;return {hero,health:state.health,progress:state.progress,loadout:state.loadout};});const victoryReason=victory?(this.map.objective.victory==='defeat-all'?'All enemy forces defeated.':this.map.objective.kind==='advance'?'Exit reached. The party survived the attacks.':this.map.objective.kind==='defend'?this.map.commander?`${COMMANDERS[this.map.commander].name} defeated. The village stands.`:`${this.stage.settings.waves} attacks survived. The village stands.`:this.map.objective.kind==='survive'?this.map.commander?`${COMMANDERS[this.map.commander].name} defeated. The remaining attackers retreat.`:'The castle held. The attackers retreat.':this.map.commander?`${COMMANDERS[this.map.commander].name} defeated. The remaining guards surrender.`:'Keep commander defeated. The remaining guards surrender.'):reason;this.game.events.emit('game-over',{wave:this.wave,kills:this.kills,victory,reason:victoryReason,missionIndex:this.missionIndex,missionId:this.missionIndex!==undefined?this.map.id:undefined,members:cloneMembers(members),gold:this.missionGold,elapsed:Math.floor(this.battleClock/1000),heldKeys:this.keys.SPACE.isDown?[keyFor('attack')]:[]});
@@ -577,7 +606,7 @@ return this.insideDeployment(point) && (isFlying(this.selectedDeployment as Hero
   private following(unit:Enemy,origin:Point,target:Point):boolean {return this.tactical&&this.missionIndex!==undefined&&this.map.companionBehavior==='follow'?this.followFormation.moving(this.followIdentity(unit),origin,target):Phaser.Math.Distance.BetweenPoints(origin,target)>(this.tactical?16:70);}
   private followSpeed(unit:Enemy,origin:Point,target:Point):number {const distance=Phaser.Math.Distance.BetweenPoints(origin,target);return unit.getData('speed')*(this.missionIndex!==undefined&&this.map.companionBehavior==='follow'?Phaser.Math.Clamp(distance/130,.45,.94):this.tactical&&unit.getData('companionHero')&&!this.rallying(unit)?Phaser.Math.Clamp(distance/130,.45,.75):1);}
   private retaliationRadius(unit:Enemy):number {return this.tactical&&this.map.companionBehavior==='hold'?(unit.getData('companionHero')?this.map.companionRadius:Math.min(300,this.map.companionRadius)):480;}
-  private chooseTarget(unit: Enemy, current?: Enemy): Enemy | undefined {
+  private chooseTarget(unit: Enemy, current?: Enemy, attack=unitDefinition(unit.texture.key).attack): Enemy | undefined {
     if(this.enemyWeapon(unit)==='staff')return undefined;
     if(this.rallying(unit)&&Phaser.Math.Distance.BetweenPoints(this.bodyCenter(unit),this.allyAnchor(unit))>150)return undefined;
     const retaliation=unit.getData('retaliation') as {unit:Enemy;until:number}|undefined;
@@ -601,7 +630,14 @@ return this.insideDeployment(point) && (isFlying(this.selectedDeployment as Hero
       let field=this.siegeRoutes.get(unit);if(!field){field=new NavigationField(this.width,this.height,this.terrain);this.siegeRoutes.set(unit,field);}field.setTarget(origin);
       const ranged=this.enemyWeapon(unit)==='bow'||this.enemyWeapon(unit)==='tome';
       if(this.faction(unit)==='enemy'){
-        const reachable=living.filter(t=>field.hasRoute(this.bodyCenter(t)));
+        const reachable=living.filter(target=>{
+          const center=this.bodyCenter(target);
+          if(field.hasRoute(center))return true;
+          if(!ranged)return false;
+          const distance=Phaser.Math.Distance.BetweenPoints(origin,center);
+          return distance>=(attack.minRange??0)&&distance<=attack.range&&
+            this.hasLineOfSight(origin,center,this.enemyWeapon(unit)==='bow');
+        });
         if(!reachable.length){living=this.siegeWalls.filter(w=>w.active&&field.hasRoute(this.structureTarget(w,origin)));}
         else living=reachable;
       }else if(!ranged)living=living.filter(t=>field.hasRoute(this.bodyCenter(t)));
@@ -707,7 +743,7 @@ return this.insideDeployment(point) && (isFlying(this.selectedDeployment as Hero
       brain = { type: definition.key, phase: 'chase', aim: { x: 1, y: 0 }, target: { x: 0, y: 0 }, strikeAt: 0, recoverUntil: 0, nextAttackAt: Math.max(time + 250, enemy.getData('nextAttackAt') ?? 0), retreating: false };
       this.brains.set(enemy, brain);
     }
-    if (brain.phase === 'chase') brain.targetUnit = this.chooseTarget(enemy, brain.targetUnit);
+    if (brain.phase === 'chase') brain.targetUnit = this.chooseTarget(enemy,brain.targetUnit,definition.attack);
     const targetUnit = brain.targetUnit;
     if (!targetUnit?.active) {
       brain.phase = 'chase'; brain.targetUnit = undefined;
@@ -757,16 +793,42 @@ return this.insideDeployment(point) && (isFlying(this.selectedDeployment as Hero
     }
     const holdPosition = attack.kind === 'melee' ? distance <= attack.range * 0.9 && visible : distance >= (attack.minRange??0) && distance <= attack.range && visible && !brain.retreating;
     if (holdPosition) { enemy.setVelocity(0).setFlipX(false); enemy.anims.play(`${enemy.texture.key}-idle`, true); return; }
-    const waypoint = !brain.retreating && (this.unitFlying(enemy) || route.canTravel(origin, target))
-      ? target : route.nextWaypoint(origin, brain.retreating);
+    const direct = !brain.retreating && (this.unitFlying(enemy) || route.canTravel(origin, target));
+    const routeBias = enemy.getData('routeBias') ?? 0;
+    const waypoint = direct
+      ? this.crowdDetour(enemy,origin,target,route,routeBias) ?? target
+      : route.nextWaypoint(origin,brain.retreating,routeBias);
     if (!waypoint) { enemy.setVelocity(0).setFlipX(false); enemy.anims.play(`${enemy.texture.key}-idle`,true); return; }
     const movement = direction(waypoint.x - origin.x, waypoint.y - origin.y);
     const speed = enemy.getData('speed') as number;
     // Reach cell centers without overshooting them at low frame rates.
     const stepSpeed = Math.min(speed, Phaser.Math.Distance.Between(origin.x, origin.y, waypoint.x, waypoint.y) / Math.max(this.game.loop.delta / 1000, 0.001));
     enemy.setVelocity(movement.x * stepSpeed, movement.y * stepSpeed).setFlipX(false);
-    if (stepSpeed > 1) { enemy.setFlipX(false); enemy.anims.play(`${enemy.texture.key}-walk-${this.directionName(movement)}`, true); }
+    if (stepSpeed > 1) this.playWalk(enemy,movement);
     else enemy.anims.stop();
+  }
+  private syncHostileWalkFacing(unit:Enemy):void {
+    const body=unit.body as Phaser.Physics.Arcade.Body;
+    if(!unit.anims.isPlaying||!unit.anims.currentAnim?.key.startsWith(`${unit.texture.key}-walk-`))return;
+    const dx=body.deltaXFinal(),dy=body.deltaYFinal();
+    // Ignore tiny contact corrections. Attack and recovery poses are owned by combat.
+    if(Math.hypot(dx,dy)<.25)return;
+    this.playWalk(unit,direction(dx,dy));
+  }
+  private playWalk(unit:Enemy,movement:Point):void {
+    unit.setFlipX(false).anims.play(`${unit.texture.key}-walk-${this.directionName(movement)}`,true);
+  }
+  private crowdDetour(unit:Enemy,origin:Point,target:Point,route:NavigationField,bias:number):Point|undefined {
+    if(this.faction(unit)!=='enemy'||this.unitFlying(unit))return undefined;
+    const aim=direction(target.x-origin.x,target.y-origin.y);
+    const touching=(unit.body as Phaser.Physics.Arcade.Body).touching;
+    if(!(aim.x>.3&&touching.right||aim.x<-.3&&touching.left||
+         aim.y>.3&&touching.down||aim.y<-.3&&touching.up))return undefined;
+    const preferred=bias%2===0?1:-1;
+    for(const side of [preferred,-preferred]){
+      const flank={x:origin.x-aim.y*side*34,y:origin.y+aim.x*side*34};
+      if(route.canTravel(origin,flank))return flank;
+    }
   }
   private directionName(aim: Point): string {
     const x = Math.abs(aim.x) > 0.3 ? Math.sign(aim.x) : 0;
@@ -885,11 +947,14 @@ return this.insideDeployment(point) && (isFlying(this.selectedDeployment as Hero
       const label = enemy.getData('boss')?(enemy.getData('commanderId')?COMMANDERS[enemy.getData('commanderId') as CommanderId].name.toUpperCase():'COMMANDER'):enemy.getData('level')>1?`LV ${enemy.getData('level')}`:this.faction(enemy) === 'ally' ? (enemy.getData('companionHero') ? String(enemy.getData('companionHero')).replace('robin-female','ROBIN F').toUpperCase() : 'ALLY') : `${matchup === 1 ? '+' : matchup === -1 ? '-' : ''}`;
       const marker = enemy.getData('weaponMarker') as Phaser.GameObjects.Text | undefined;
       const icon = enemy.getData('weaponIcon') as Phaser.GameObjects.Image | undefined;
-      icon?.setVisible(enemy.visible);marker?.setVisible(enemy.visible);if(!enemy.visible)continue;
+      const regularHostile=this.faction(enemy)==='enemy'&&!enemy.getData('boss')&&!rect;
+      const showDetails=!regularHostile||Phaser.Math.Distance.BetweenPoints(this.bodyCenter(this.player),this.bodyCenter(enemy))<145;
+      icon?.setVisible(enemy.visible&&showDetails);marker?.setVisible(enemy.visible&&showDetails);if(!enemy.visible)continue;
       icon?.setPosition(Math.min(x + 48, this.width - 8), y + 3);
       if (marker) marker.setPosition(Math.min(x + 58, this.width - 12), y - 4).setText(label).setColor(this.faction(enemy) === 'ally' ? '#9de6ff' : `#${color.toString(16).padStart(6, '0')}`);
-      this.healthBar.fillStyle(0x15201b).fillRect(x, y, 40, 7)
-        .fillStyle(this.faction(enemy) === 'ally' ? 0x9de6ff : 0xe56565).fillRect(x + 1, y + 1, 38 * fraction, 5);
+      const width=regularHostile?28:40, left=x+(40-width)/2;
+      this.healthBar.fillStyle(0x15201b).fillRect(left, y, width, regularHostile?5:7)
+        .fillStyle(this.faction(enemy) === 'ally' ? 0x9de6ff : 0xe56565).fillRect(left + 1, y + 1, (width-2) * fraction, regularHostile?3:5);
     }
   }
   private startWave(): void {

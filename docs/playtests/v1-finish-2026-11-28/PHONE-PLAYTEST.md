@@ -8,8 +8,8 @@ Open https://joncady.github.io/feadventures/ in your normal phone browser, refre
 
 1. Start a new ten-chapter story with Chrom, Frederick, Virion and Lissa, or record your chosen party. Use the default damage setting (50%); record any deliberate change.
 2. Try the controls walkthrough. Check that Next/Skip, movement, aim and actions are readable and reachable with both thumbs.
-3. In the shop, open owned equipment. Check which item says Equipped and distinguish Equip from spending gold on Forge. Switch an owned item, leave/reload the preparation checkpoint, and confirm it stays equipped.
-4. When buying a new weapon or staff into an open slot, choose Keep current once and confirm the old item remains equipped. Use Manage equipment to equip the new item. On a later purchase, try Equip now. A full bag instead asks you to confirm replacement of the currently equipped item.
+3. In Preparations, select an owned item under Equipment. Check the equipped checkmark, the stat tiles, and the difference between Equip and Forge. Switch an item, reload, and confirm it stays equipped.
+4. Choose an offer in the Armory. When buying into an open slot, try Keep current and confirm the old item remains equipped. Select the new item under Equipment to equip it. On a later purchase, try Equip now. A full bag asks you to confirm replacement of the currently equipped item.
 
 ## Campaign feel
 

@@ -1,20 +1,25 @@
-import {weaponSummary,forgeBenefit} from '../systems/weapon-summary';
+import {weaponPreview,forgeBenefit} from '../systems/weapon-summary';
 import { reducedMotion } from '../input/control-preferences';
 import Phaser from 'phaser';
 import {mapForCampaign} from '../data/campaign-expansion';
 import type {CampaignId} from '../data/campaign-catalog';
 import { HERO_NAMES, type Hero } from '../data/config';
-import { CLASS_NAMES, WEAPONS, canEquip, itemWeapon, shopWeaponIds, type Loadout } from '../data/equipment';
-import {attackCooldown,type Progress} from '../systems/progression';
+import { WEAPONS, canEquip, itemWeapon, shopWeaponIds, type Loadout, type WeaponDefinition } from '../data/equipment';
+import type {Progress} from '../systems/progression';
 import { SHOP_PRICES,campaignForgeCost,type LegacyEquipmentNotice } from '../systems/campaign';
 import { missionBrief, missionDialogue } from '../data/campaign-dialogue';
+const PREPARATIONS_PANEL_BOTTOM = 527;
+const PREPARATIONS_FOOTER_BOTTOM = PREPARATIONS_PANEL_BOTTOM - 12;
+type ShopStat = {label:string;value:string};
+type ShopWeaponDetails = {weapon:WeaponDefinition;member:CampaignMemberView};
 export interface CampaignMemberView {hero:Hero;progress:Progress;loadout:Loadout;health:number;}
 export interface CampaignSceneData {campaignId?:CampaignId;migrationNotice?:LegacyEquipmentNotice;missionIndex:number;gold:number;party:Hero[];members:CampaignMemberView[];skipDialogue?:boolean;complete?:boolean;victory?:boolean;victoryReason?:string;}
 export class CampaignScene extends Phaser.Scene {
- private dataState!:CampaignSceneData;private line=0;private phase:'dialogue'|'shop'='dialogue';private heroIndex=0;private focus=0;private rows:Phaser.GameObjects.Text[]=[];private choiceActions:(()=>void)[]=[];private content?:Phaser.GameObjects.Container;private message='';private finished=false;private armoryPage=0;private detailsText?:Phaser.GameObjects.Text;private replacement?:{hero:Hero;itemId:string};private equipment?:{hero:Hero;slot:number};private purchase?:{hero:Hero;itemId:string};private resizeFrame=0;private renderedWidth=0;
+ private dataState!:CampaignSceneData;private line=0;private phase:'dialogue'|'shop'='dialogue';private heroIndex=0;private focus=0;private rows:Phaser.GameObjects.Text[]=[];private choiceActions:(()=>void)[]=[];private content?:Phaser.GameObjects.Container;private message='';private finished=false;private ownedSlot?:number;private detailsText?:Phaser.GameObjects.Text;private replacement?:{hero:Hero;itemId:string};private purchase?:{hero:Hero;itemId:string};private resizeFrame=0;private renderedWidth=0;
  private readonly style={fontFamily:'FE',fontSize:'16px',color:'#44351e'};
+ private armoryStats?:Phaser.GameObjects.Container;
  constructor(){super('Campaign');}
- init(data:CampaignSceneData):void{this.dataState=data;this.line=0;this.phase=data.skipDialogue?'shop':'dialogue';this.heroIndex=0;this.focus=0;this.message='';this.finished=false;this.armoryPage=0;this.replacement=undefined;this.equipment=undefined;this.purchase=undefined;this.resizeFrame=0;this.renderedWidth=0;}
+ init(data:CampaignSceneData):void{this.dataState=data;this.line=0;this.phase=data.skipDialogue?'shop':'dialogue';this.heroIndex=0;this.focus=0;this.message='';this.finished=false;this.ownedSlot=undefined;this.replacement=undefined;this.purchase=undefined;this.resizeFrame=0;this.renderedWidth=0;}
  create():void{
   this.cameras.main.setBackgroundColor('#132f3a');
   const background=mapForCampaign(this.dataState.campaignId??'classic-four',Math.min(this.dataState.missionIndex,this.dataState.campaignId==='awakening-ten'?9:3))!.backgroundKey;
@@ -23,12 +28,12 @@ export class CampaignScene extends Phaser.Scene {
   this.game.events.on('campaign-shop-state',listener);
   const key=(event:KeyboardEvent)=>{
    // Paused scenes keep window listeners, but their overlay owns keyboard input.
-   if(this.finished||!this.sys.isActive()||this.registry.get('controls-open'))return;
-   const k=event.key.toLowerCase(),modal=Boolean(this.equipment||this.purchase||this.replacement);
+   if(this.finished||!this.sys.isActive()||this.registry.get('controls-open')||document.querySelector<HTMLDialogElement>('#audio-settings')?.open)return;
+   const k=event.key.toLowerCase(),modal=Boolean(this.purchase||this.replacement);
    if(k==='escape'){
     if(!modal)return;
     event.preventDefault();event.stopImmediatePropagation();
-    if(!event.repeat){this.equipment=undefined;this.purchase=undefined;this.replacement=undefined;this.focus=0;this.render();}
+    if(!event.repeat){this.purchase=undefined;this.replacement=undefined;this.focus=0;this.render();}
     return;
    }
    if(!['w','a','s','d','arrowup','arrowdown','arrowleft','arrowright',' ','enter','q','e'].includes(k))return;
@@ -53,21 +58,21 @@ export class CampaignScene extends Phaser.Scene {
   if(this.phase==='dialogue'&&!this.dataState.complete){this.renderDialogue();return;}
   add(this.panel(44,32,808,80));const brief=missionBrief(this.dataState.missionIndex,this.dataState.campaignId);add(this.text(65,45,this.dataState.complete?'Campaign complete':brief.title,24));add(this.text(65,79,this.dataState.complete?'The roads are safe. Your companions fought together to the end.':brief.objective,13));
   if(this.dataState.victoryReason)add(this.text(65,115,this.dataState.victoryReason,12).setColor('#eadab7'));
-  if(this.dataState.complete){add(this.panel(180,160,536,260));add(this.text(218,190,'The campaign is won.',25));add(this.text(218,239,`Treasury: ${this.dataState.gold} gold\n${this.dataState.members.map(m=>`${HERO_NAMES[m.hero]} · Level ${m.progress.level}`).join('\n')}`,17));this.choice(240,365,'Return to the main menu',()=>this.continue());return;}
+  if(this.dataState.complete){add(this.panel(180,160,536,260));add(this.text(218,190,'The campaign is won.',25));add(this.text(218,239,`Treasury: ${this.dataState.gold} gold\n${this.dataState.members.map(m=>`${HERO_NAMES[m.hero]} · Level ${m.progress.level}`).join('\n')}`,17));this.shopCard(240,365,260,40,'Return to the main menu',()=>this.continue());this.updateFocus();return;}
   this.renderShop();
-  if(this.dataState.migrationNotice&&!this.dataState.migrationNotice.acknowledged)this.renderMigrationNotice();else if(this.replacement)this.renderReplacement();else if(this.purchase)this.renderPurchase();else if(this.equipment)this.renderEquipment();
+  if(this.dataState.migrationNotice&&!this.dataState.migrationNotice.acknowledged)this.renderMigrationNotice();else if(this.replacement)this.renderReplacement();else if(this.purchase)this.renderPurchase();
  }
  private renderDialogue():void{
   const dialogue=missionDialogue(this.dataState.missionIndex,this.dataState.party,this.dataState.campaignId),current=dialogue[this.line];
-  const activeSide=this.line%2;
+  const activeSide=Math.max(0,this.dataState.party.indexOf(current.hero))%2;
   const other=dialogue.find((entry,i)=>i!==this.line&&entry.hero!==current.hero)?.hero;
   const heroes=activeSide===0?[current.hero,other]:[other,current.hero];
   const add=(obj:Phaser.GameObjects.GameObject)=>{this.content!.add(obj);return obj;};
   const brief=missionBrief(this.dataState.missionIndex,this.dataState.campaignId);
   add(this.text(30,24,brief.title,19).setColor('#f4e7c7').setShadow(1,2,'#10212b',3));
   add(this.text(30,51,brief.objective,12).setColor('#eadab7').setWordWrapWidth(760));
-  heroes.forEach((hero,side)=>{if(!hero)return;const portrait=this.add.image(side===0?225:671,416,`portrait-${hero}`).setOrigin(.5,1);
-   const scale=Math.min(340/portrait.width,340/portrait.height);
+  heroes.forEach((hero,side)=>{if(!hero)return;const portrait=this.add.image(side===0?550:755,416,`portrait-${side===activeSide?'selected-':''}${hero}`).setOrigin(.5,1);
+   const scale=Math.min(220/portrait.width,310/portrait.height);
    portrait.setScale(scale).setAlpha(side===activeSide?1:.42).setTint(side===activeSide?0xffffff:0x8295a0).setData('dialogue-side',side).setData('speaker-active',side===activeSide);add(portrait);
   });
   add(this.panel(25,405,846,119));
@@ -80,44 +85,167 @@ export class CampaignScene extends Phaser.Scene {
   next.on('pointerdown',()=>this.advance());
   this.content!.setData('dialogue-speaker',current.hero).setData('dialogue-line',this.line);
  }
- private choice(x:number,y:number,label:string,action:()=>void,unaffordable=false,disabledReason?:string,icon?:string,value?:string,details?:string,height=30):void{
-  const index=this.rows.length,width=this.phase==='dialogue'||label==='Deploy →'?200:x>=500?270:x===66||x===208?132:310;const row=this.text(x,y,label,this.phase==='shop'&&(x===190||x>=500)?14:16).setFixedSize(width,height).setPadding(icon?32:8,5,8,5).setLineSpacing(height>30?16:0).setData('details',details??'').setData('unaffordable',unaffordable).setInteractive(new Phaser.Geom.Rectangle(0,0,width,height),Phaser.Geom.Rectangle.Contains);this.content!.add(row);if(value){this.content!.add(this.text(x+width-72,y+7,value.replace(' G',''),12).setColor(unaffordable?'#827258':'#80613a'));if(value.endsWith(' G'))this.content!.add(this.add.image(x+width-84,y+14,'gold').setDisplaySize(16,16).setAlpha(unaffordable?.45:1));}if(icon){const image=this.add.image(x+17,y+15,icon).setDisplaySize(18,18);image.setAlpha(unaffordable?.45:1);this.content!.add(image);}this.rows.push(row);const activate=()=>{if(unaffordable){this.message=disabledReason??'Not enough gold. Collect gold in the next mission.';this.feedback('reject');this.render();}else action();};this.choiceActions.push(activate);row.on('pointerover',()=>{this.focus=index;this.feedback('cursor');this.updateFocus();});row.on('pointerdown',activate);this.updateFocus();
+ private updateFocus():void {
+  const details=this.rows[this.focus]?.getData('weapon-details') as ShopWeaponDetails|undefined;
+  if(this.armoryStats?.active){
+   this.armoryStats.removeAll(true);
+   if(details){
+    const {stats,effect}=this.shopWeaponStats(details.weapon,details.member);
+    const end=this.statTiles(this.armoryStats,0,0,stats);
+    if(effect)this.armoryStats.add(this.text(end+4,2,effect,13).setWordWrapWidth(458-end));
+   }
+  }
+  if(this.detailsText?.active){
+   const hint=this.rows[this.focus]?.getData('details')??'';
+   this.detailsText.setText(details?'':hint||this.message);
+  }
+  this.rows.forEach((row,i)=>{
+   const focused=i===this.focus;
+   const primary=row.getData('primary');
+   row.setColor(row.getData('unaffordable')?'#827258':primary?'#fff0c6':focused?'#153e66':'#44351e');
+   row.setBackgroundColor(primary?(focused?'#2f6277':'#203e4d'):focused?'#fff2cd':row.getData('owned-selected')?'#f6e1ab':'#e6d2a9');
+  });
  }
- private updateFocus():void{if(this.detailsText?.active)this.detailsText.setText((this.rows[this.focus]?.getData('details')??'').replaceAll('Power ','Atk ').replaceAll('Range ','Rng ').replace('Added to bag; current weapon stays equipped.','Bag · equipped item unchanged').replace('Replaces equipped item after confirmation.','Replace equipped item · confirm')); this.rows.forEach((row,i)=>row.setColor(row.getData('unaffordable')?'#827258':i===this.focus?'#153e66':'#44351e').setBackgroundColor(i===this.focus?'#fff2cd':'#e6d2a9'));}
+ private shopWeaponStats(weapon:WeaponDefinition,member:CampaignMemberView,previous?:WeaponDefinition):{stats:ShopStat[];effect:string} {
+  const {effect,range,ready,crit}=weaponPreview(weapon,member);
+  const power:ShopStat=weapon.type==='staff'
+   ?{label:'Heal',value:`+${weapon.healingBonus??0}`}
+   :{label:'Atk',value:String(weapon.damage)};
+  const stats=[power,{label:'Rng',value:range},{label:'Rdy',value:previous?`${weaponPreview(previous,member).ready} → ${ready}`:ready}];
+  if(crit)stats.push({label:'Crit',value:crit});
+  return {stats,effect};
+ }
+ private statTiles(parent:Phaser.GameObjects.Container,x:number,y:number,stats:ShopStat[],size=14):number {
+  const height=size+7;
+  for(const {label,value} of stats){
+   const heading=this.text(0,0,label,size).setColor('#fff0c6').setOrigin(0,.5);
+   const amount=this.text(0,0,value,size).setOrigin(0,.5);
+   const labelWidth=heading.width+10,valueWidth=amount.width+12;
+   parent.add([
+    this.add.rectangle(x,y,labelWidth,height,0x49341f).setOrigin(0),
+    this.add.rectangle(x+labelWidth,y,valueWidth,height,0xf2dfb2).setOrigin(0),
+    heading.setPosition(x+5,y+height/2),
+    amount.setPosition(x+labelWidth+6,y+height/2),
+   ]);
+   x+=labelWidth+valueWidth+5;
+  }
+  return x;
+ }
  private advance():void{this.game.events.emit('effect','dialogue-advance',{volume:.22});const count=missionDialogue(this.dataState.missionIndex,this.dataState.party,this.dataState.campaignId).length;if(this.dataState.complete){this.continue();return;}if(++this.line>=count){this.phase='shop';this.focus=0;}this.render();}
  private selectHero(index:number):void{
   if(index===this.heroIndex)return;
-  this.heroIndex=index;this.focus=0;this.message='';this.armoryPage=0;this.replacement=undefined;this.equipment=undefined;this.purchase=undefined;this.feedback('cursor');this.render();
+  this.heroIndex=index;this.focus=0;this.message='';this.ownedSlot=undefined;this.replacement=undefined;this.purchase=undefined;this.feedback('cursor');this.render();
  }
  private renderPartyStrip():void{
-  const width=94,gap=12,start=66;
+  const width=64,gap=6,start=66;
   this.dataState.party.forEach((hero,index)=>{
    const x=start+index*(width+gap),selected=index===this.heroIndex;
-   const tile=this.add.container(x,425).setData('shop-party-hero',hero).setData('shop-party-selected',selected);
+   const tile=this.add.container(x,PREPARATIONS_FOOTER_BOTTOM-64).setData('shop-party-hero',hero).setData('shop-party-selected',selected);
    const frame=this.add.rectangle(0,0,width,64,selected?0x203e4d:0xd3bd94).setOrigin(0).setStrokeStyle(selected?2:1,selected?0xc9a251:0x9d875e);
-   const portrait=this.add.image(width/2,25,`portrait-face-${hero}`).setDisplaySize(42,42);
+   const portrait=this.add.image(width/2,25,`portrait-face-${hero}`).setDisplaySize(37,37);
    const label=hero==='robin'?'Robin (M)':hero==='robin-female'?'Robin (F)':HERO_NAMES[hero];
-   const name=this.text(width/2,48,label,12).setOrigin(.5,0).setColor(selected?'#f9ebc7':'#44351e');
+   const name=this.text(width/2,46,label,11).setOrigin(.5,0).setColor(selected?'#f9ebc7':'#44351e');
    const hit=this.add.zone(0,0,width,64).setOrigin(0).setInteractive({useHandCursor:true}).setData('shop-party-select',hero);
    hit.on('pointerdown',()=>this.selectHero(index));
    tile.add([frame,portrait,name,hit]);this.content!.add(tile);
   });
  }
- private renderShop():void{
-  const hero=this.dataState.party[this.heroIndex],member=this.dataState.members.find(m=>m.hero===hero);this.content!.add(this.panel(44,129,808,398));this.content!.add(this.text(66,147,'Preparations',23));this.content!.add(this.add.image(680,163,'gold').setDisplaySize(24,24));this.content!.add(this.text(700,151,`${this.dataState.gold}`,20).setColor('#183e57'));const portrait=this.add.image(121,277,`portrait-${hero}`);portrait.setScale(Math.min(125/portrait.width,140/portrait.height));this.content!.add(portrait);this.content!.add(this.text(66,354,CLASS_NAMES[hero],13).setWordWrapWidth(120));this.content!.add(this.text(190,191,`${HERO_NAMES[hero]} · LV ${member?.progress.level??1}`,22));
-  this.renderPartyStrip();
-  this.content!.add(this.text(198,216,'MANAGE EQUIPMENT · EQUIP / FORGE',10).setColor('#80613a'));this.content!.add(this.text(534,216,'ARMORY · BUY',10).setColor('#80613a'));
-  if(member){
-   this.choice(190,229,member.loadout.items.map((item,slot)=>`${slot===member.loadout.equippedSlot?'› ':''}${itemWeapon(item).name}`).join('\n'),()=>{this.equipment={hero,slot:member.loadout.equippedSlot};this.render();},false,undefined,undefined,undefined,'Choose equipment to equip or forge. No gold is needed to equip.',102);
-   const manage=this.rows[this.rows.length-1];manage.setPadding(32,5,8,5).setData('equipment-manage',true);
-   member.loadout.items.forEach((item,slot)=>this.content!.add(this.add.image(207,244+slot*34,itemWeapon(item).icon).setDisplaySize(18,18)));
-   const owned=new Set(member.loadout.items.map(i=>i.weaponId));const allOffers=(this.dataState.campaignId==='awakening-ten'?shopWeaponIds(this.dataState.missionIndex+1):['steel-lance','steel-axe','steel-bow','killing-edge','thunder','wind','heal','nosferatu']).filter(id=>!owned.has(id)&&canEquip(hero,{weaponId:id,uses:null})&&SHOP_PRICES[id]).sort((a,b)=>(WEAPONS[b].tier??1)-(WEAPONS[a].tier??1));
-   const pages=Math.max(1,Math.ceil(allOffers.length/3));this.armoryPage=Math.min(this.armoryPage,pages-1);const offers=allOffers.slice(this.armoryPage*3,this.armoryPage*3+3);
-   if(pages>1)this.choice(526,334,`More weapons →  ${this.armoryPage+1}/${pages}`,()=>{this.armoryPage=(this.armoryPage+1)%pages;this.feedback('cursor');this.render();});
-   offers.forEach((id,i)=>this.choice(526,229+i*34,WEAPONS[id].name,()=>{if(member.loadout.items.length===3){this.replacement={hero,itemId:id};this.render();}else this.game.events.emit('campaign-shop-buy',{hero,itemId:id});},this.dataState.gold<SHOP_PRICES[id],undefined,WEAPONS[id].icon,`${SHOP_PRICES[id]} G`,`${weaponSummary(WEAPONS[id],member)}\n${member.loadout.items.length<3?'Added to bag; current weapon stays equipped.':'Replaces equipped item after confirmation.'}`));if(!offers.length)this.content!.add(this.text(526,228,'All class weapons stocked.',13));
+ private shopCard(x:number,y:number,width:number,height:number,label:string,action:()=>void,icon?:string,price?:number,details='',muted=false):void {
+  const index=this.rows.length;
+  const row=this.text(x,y,label,price!==undefined?(label.split(' ').some(word=>word.length>10)?11:13):16).setFixedSize(width,height)
+   .setPadding(icon?40:0,icon?6:Math.max(4,(height-19)/2),icon?4:0,0)
+   .setAlign(icon?'left':'center').setWordWrapWidth(width-(icon?44:0))
+   .setInteractive(new Phaser.Geom.Rectangle(0,0,width,height),Phaser.Geom.Rectangle.Contains)
+   .setData('unaffordable',muted).setData('details',details);
+  this.content!.add(row);
+  if(icon)this.content!.add(this.add.image(x+20,y+(price===undefined?height/2:17),icon).setDisplaySize(29,29));
+  if(price!==undefined){
+   this.content!.add(this.add.image(x+13,y+height-9,'gold').setDisplaySize(10,10));
+   this.content!.add(this.text(x+22,y+height-15,String(price),11).setColor('#62471f'));
   }
-  this.detailsText=this.text(190,366,'',this.readableSize()).setWordWrapWidth(620).setData('weapon-preview',true);this.content!.add(this.detailsText);
-  this.content!.add(this.text(190,342,member?`Equipped: ${itemWeapon(member.loadout.items[member.loadout.equippedSlot]).name}`:'Select a companion to prepare.',13).setWordWrapWidth(310));this.content!.add(this.text(190,500,this.message,12).setWordWrapWidth(310));this.choice(526,493,'Change party',()=>{this.finished=true;this.feedback('confirm');this.game.events.emit('campaign-edit-party');});this.choice(600,449,'Deploy →',()=>this.continue());this.focus=Math.min(this.focus,Math.max(0,this.rows.length-1));this.updateFocus();
+  const select=()=>{this.focus=index;this.updateFocus();};
+  this.rows.push(row);
+  this.choiceActions.push(()=>{select();action();});
+  row.on('pointerover',select).on('pointerdown',this.choiceActions[index]);
+ }
+ private renderShop():void {
+  const hero=this.dataState.party[this.heroIndex];
+  const member=this.dataState.members.find(m=>m.hero===hero);
+  const add=(obj:Phaser.GameObjects.GameObject)=>this.content!.add(obj);
+  add(this.panel(44,129,808,PREPARATIONS_PANEL_BOTTOM-129));
+  add(this.text(66,144,'Preparations',22));
+  add(this.add.image(742,159,'gold').setDisplaySize(22,22));
+  add(this.text(760,146,String(this.dataState.gold),20).setColor('#183e57'));
+  this.shopCard(598,139,118,38,'Settings',()=>this.game.events.emit('ui-action','audio-options'));
+  add(this.text(66,179,`${HERO_NAMES[hero]} · LV ${member?.progress.level??1}`,18));
+  add(this.text(66,207,'Equipment',15));
+  add(this.text(365,177,'Armory',18));
+  this.renderPartyStrip();
+  if(member){
+   const {items,equippedSlot}=member.loadout;
+   const selected=Math.min(this.ownedSlot??equippedSlot,items.length-1);
+   items.forEach((item,slot)=>{
+    const weapon=itemWeapon(item);
+    this.shopCard(66,228+slot*39,280,36,`${weapon.name}${slot===equippedSlot?'  ✓':''}`,()=>{
+     this.ownedSlot=slot;
+     this.render();
+    },weapon.icon);
+    this.rows.at(-1)!.setData('owned-slot',slot);
+   });
+   const weapon=itemWeapon(items[selected]);
+   const level=items[selected].forge??0;
+   const cost=campaignForgeCost(this.dataState.campaignId,level);
+   const equipped=selected===equippedSlot;
+   const forgeDetails=level<3?forgeBenefit(weapon,itemWeapon({...items[selected],forge:level+1}))
+    .replace('Power ','Atk ').replace('Heal bonus ','Heal '):'Fully forged (+3)';
+   this.shopCard(66,348,132,40,equipped?'Equipped':'Equip',()=>{
+    if(!equipped)this.game.events.emit('campaign-shop-equip',{hero,slot:selected});
+   },undefined,undefined,'',equipped);
+   this.shopCard(204,348,142,40,level>=3?'Max forge':`Forge · ${cost} G`,()=>{
+    if(level<3&&this.dataState.gold>=cost)this.game.events.emit('campaign-shop-upgrade',{hero,slot:selected});
+    else this.feedback('reject');
+   },undefined,undefined,forgeDetails,level>=3||this.dataState.gold<cost);
+   const owned=new Set(items.map(item=>item.weaponId));
+   const stock=this.dataState.campaignId==='awakening-ten'
+    ?shopWeaponIds(this.dataState.missionIndex+1)
+    :['steel-lance','steel-axe','steel-bow','killing-edge','thunder','wind','heal','nosferatu'];
+   const offers=stock.filter(id=>!owned.has(id)&&canEquip(hero,{weaponId:id,uses:null})&&SHOP_PRICES[id])
+    .sort((a,b)=>(WEAPONS[b].tier??1)-(WEAPONS[a].tier??1));
+   offers.forEach((id,index)=>{
+    const offer=WEAPONS[id],price=SHOP_PRICES[id];
+    const columns=offers.length<=4?2:4;
+    const spacing=468/columns;
+    this.shopCard(365+index%columns*spacing,203+Math.floor(index/columns)*50,spacing-4,47,offer.name,()=>{
+     if(this.dataState.gold<price){this.feedback('reject');return;}
+     if(items.length===3){this.replacement={hero,itemId:id};this.render();}
+     else this.game.events.emit('campaign-shop-buy',{hero,itemId:id});
+    },offer.icon,price,'',this.dataState.gold<price);
+    this.rows.at(-1)!.setData('weapon-details',{weapon:offer,member});
+   });
+   if(!offers.length)add(this.text(365,210,'All class weapons stocked.',15));
+   const {stats,effect}=this.shopWeaponStats(weapon,member);
+   const twoRows=stats.length>3;
+   if(twoRows){
+    this.statTiles(this.content!,66,390,stats.slice(0,2),12);
+    this.statTiles(this.content!,66,411,stats.slice(2),12);
+   }else this.statTiles(this.content!,66,394,stats);
+   const forgeY=twoRows?432:419;
+   const end=this.statTiles(this.content!,66,forgeY,[{label:'Forge',value:forgeDetails}],twoRows?11:12);
+   if(effect)add(this.text(end+3,forgeY+2,effect,12).setWordWrapWidth(346-end-3));
+   this.armoryStats=this.add.container(365,452).setData('armory-stats',true);
+   add(this.armoryStats);
+   this.detailsText=this.text(365,452,'',12).setWordWrapWidth(462).setData('weapon-preview',true);
+   add(this.detailsText);
+   // The selected item remains visible while comparing armory stock.
+   this.rows.find(row=>row.getData('owned-slot')===selected)?.setData('owned-selected',true);
+  }
+  const footerButtonHeight=31;
+  const footerY=PREPARATIONS_FOOTER_BOTTOM-footerButtonHeight;
+  this.shopCard(365,footerY,180,footerButtonHeight,'Change party',()=>{this.finished=true;this.feedback('confirm');this.game.events.emit('campaign-edit-party');});
+  this.shopCard(649,footerY,180,footerButtonHeight,'Deploy →',()=>this.continue());
+  this.rows.at(-1)?.setData('primary',true);
+  this.focus=Math.min(this.focus,Math.max(0,this.rows.length-1));
+  this.updateFocus();
  }
  private readableSize():number {return Math.max(16,Math.ceil(12/Math.max(.1,this.game.canvas.getBoundingClientRect().width/896)));}
  private modalButton(x:number,y:number,width:number,label:string,action:()=>void,disabled=false):void {
@@ -134,30 +262,20 @@ export class CampaignScene extends Phaser.Scene {
   this.content!.add(this.text(168,190,isEquipped?`${HERO_NAMES[pending.hero]} has ${purchased.name} equipped.\nReady for the next battle.\nTreasury: ${this.dataState.gold} gold`:`Added to ${HERO_NAMES[pending.hero]}'s bag.\n${equipped.name} is still equipped.\nEquip ${purchased.name} for the next battle?\nTreasury: ${this.dataState.gold} gold`,size).setWordWrapWidth(604).setData('purchase-copy',true));
   this.rows=[];this.choiceActions=[];
   const close=()=>{this.purchase=undefined;this.focus=0;this.render();};
+  this.content!.add(this.add.image(752,158,purchased.icon).setDisplaySize(48,48));
   if(isEquipped)this.modalButton(268,374,360,'Continue',close);
   else {this.modalButton(168,374,280,'Keep current',close);this.modalButton(492,374,280,'Equip now',()=>{this.purchase=undefined;this.game.events.emit('campaign-shop-equip',{hero:pending.hero,slot});});}
-  this.focus=0;this.updateFocus();
- }
- private renderEquipment():void {
-  const pending=this.equipment!,member=this.dataState.members.find(m=>m.hero===pending.hero),item=member?.loadout.items[pending.slot];
-  if(!member||!item){this.equipment=undefined;return;}
-  const weapon=itemWeapon(item),level=item.forge??0,max=level>=3,cost=campaignForgeCost(this.dataState.campaignId,level),isEquipped=pending.slot===member.loadout.equippedSlot,size=this.readableSize();
-  this.content!.add(this.add.rectangle(448,272,896,544,0x10242c,.85).setInteractive());this.content!.add(this.panel(140,116,660,360).setData('equipment-frame',true));
-  this.content!.add(this.text(168,138,`${weapon.name} · ${pending.slot+1}/${member.loadout.items.length}`,Math.max(24,size)));
-  this.content!.add(this.text(168,190,`${isEquipped?'Equipped':`In bag · ${itemWeapon(member.loadout.items[member.loadout.equippedSlot]).name} equipped`} · ${HERO_NAMES[pending.hero]}\n${weaponSummary(weapon,member).replaceAll('Power ','Atk ').replaceAll('Range ','Rng ')}\n${max?'Fully forged (+3)':`Forge: ${forgeBenefit(weapon,itemWeapon({...item,forge:level+1}))} · ${cost} gold`}\nTreasury: ${this.dataState.gold} gold`,size).setWordWrapWidth(604).setData('equipment-copy',true));
-  this.rows=[];this.choiceActions=[];
-  const cycle=(direction:number)=>{this.equipment={hero:pending.hero,slot:(pending.slot+direction+member.loadout.items.length)%member.loadout.items.length};this.render();};
-  this.modalButton(168,374,112,'Prev',()=>cycle(-1),member.loadout.items.length<2);
-  this.modalButton(291,374,112,'Back',()=>{this.equipment=undefined;this.focus=0;this.render();});
-  this.modalButton(414,374,112,isEquipped?'Equipped':'Equip',()=>{this.equipment=undefined;this.game.events.emit('campaign-shop-equip',pending);},isEquipped);
-  this.modalButton(537,374,112,max?'Max':'Forge',()=>{this.equipment=undefined;this.game.events.emit('campaign-shop-upgrade',pending);},max||this.dataState.gold<cost);
-  this.modalButton(660,374,112,'Next',()=>cycle(1),member.loadout.items.length<2);
   this.focus=0;this.updateFocus();
  }
  private renderReplacement():void {
   const pending=this.replacement!,member=this.dataState.members.find(m=>m.hero===pending.hero)!,old=itemWeapon(member.loadout.items[member.loadout.equippedSlot]),next=WEAPONS[pending.itemId],size=this.readableSize();
   this.content!.add(this.add.rectangle(448,272,896,544,0x10242c,.85).setInteractive());this.content!.add(this.panel(140,116,660,360).setData('replacement-frame',true));this.content!.add(this.text(168,138,'Replace equipped item?',Math.max(24,size)));
-  this.content!.add(this.text(168,190,`${old.name} → ${next.name}\nReady ${(attackCooldown(member.progress,member.hero,old)*2.4/1000).toFixed(2)} → ${(attackCooldown(member.progress,member.hero,next)*2.4/1000).toFixed(2)}s\n${weaponSummary(next,member).replace(/ · Ready [\d.]+s/,'').replaceAll('Power ','Atk ').replaceAll('Range ','Rng ')}\n${SHOP_PRICES[pending.itemId]} gold · ${HERO_NAMES[pending.hero]}\nThe replaced item is removed.`,size).setWordWrapWidth(604).setData('replacement-copy',true));
+  const {stats,effect}=this.shopWeaponStats(next,member,old);
+  const copy=this.text(168,190,`${old.name} → ${next.name}\n${SHOP_PRICES[pending.itemId]} gold · ${HERO_NAMES[pending.hero]}\nThe replaced item is removed.`,size).setWordWrapWidth(604).setData('replacement-copy',true);
+  this.content!.add(copy);
+  const statY=copy.getBounds().bottom+12;
+  this.statTiles(this.content!,168,statY,stats,size);
+  if(effect)this.content!.add(this.text(168,statY+size+13,effect,size));
   this.rows=[];this.choiceActions=[];this.modalButton(168,374,280,'Cancel',()=>{this.replacement=undefined;this.render();});this.modalButton(492,374,280,'Replace',()=>{this.replacement=undefined;this.game.events.emit('campaign-shop-buy',pending);});this.focus=0;this.updateFocus();
  }
  private renderMigrationNotice():void {

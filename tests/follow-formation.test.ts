@@ -7,3 +7,14 @@ test('followers keep distinct stable slots while small reversals neither retarge
  const moved=f.anchor('sumia',1,{x:840,y:448},2200);assert.ok(moved.x>a.x&&moved.x<a.x+80);assert.equal(f.moving('sumia',{x:moved.x-100,y:moved.y},moved),true);assert.equal(f.moving('sumia',{x:moved.x-60,y:moved.y},moved),true);assert.equal(f.moving('sumia',{x:moved.x-40,y:moved.y},moved),false);
  const reverse=f.anchor('sumia',1,{x:640,y:448},2300);assert.ok(Math.abs(reverse.x-moved.x)<70,'reversal eases the anchor instead of flipping a slot');
 });
+
+test('idle companions drift at their own cadence within a bounded patrol area', () => {
+ const formation=new FollowFormation(),leader={x:500,y:500};
+ const first=formation.anchor('chrom',1,leader,0);
+ formation.anchor('lissa',1,leader,0);
+ const chrom=formation.anchor('chrom',1,leader,6300);
+ const lissa=formation.anchor('lissa',1,leader,6300);
+ assert.notDeepEqual(chrom,lissa);
+ assert.ok(Math.hypot(chrom.x-first.x,chrom.y-first.y)>10);
+ assert.ok(Math.hypot(chrom.x-first.x,chrom.y-first.y)<=60);
+});
