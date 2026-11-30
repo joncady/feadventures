@@ -75,6 +75,45 @@ test.describe('immediate equip choice',()=>{
  });
 });
 
+test.describe('compact Preparations actions',()=>{
+ test.use({viewport:{width:667,height:375},hasTouch:true,isMobile:true,deviceScaleFactor:2});
+ test('core actions reach 44 CSS pixels and remain reachable near their edges after resizing',async({page})=>{
+  await prepare(page);
+  await activate(page,'Iron Axe',true);
+  const actions=()=>page.evaluate(async()=>{
+   const entry=document.querySelector<HTMLScriptElement>('script[type="module"][src*="/src/main.ts"]')!.src;
+   const {game}=await import(entry);
+   const scene=game.scene.getScene('Campaign');
+   const canvas=game.canvas.getBoundingClientRect();
+   return scene.rows.filter((row:any)=>['Settings','Equip','Change party','Deploy →'].includes(row.text)||row.text.startsWith('Forge ·')).map((row:any)=>{
+    const bounds=row.getBounds();
+    return {label:row.text,height:row.input.hitArea.height*canvas.height/544,
+     width:row.input.hitArea.width*canvas.width/896,x:canvas.left+bounds.centerX*canvas.width/896,
+     edge:canvas.top+(bounds.bottom-4)*canvas.height/544};
+   }) as {label:string;height:number;width:number;x:number;edge:number}[];
+  });
+  const fits=async()=>{
+   const rows=await actions();
+   return rows.length===5&&rows.every(row=>row.height>=44&&row.width>=44);
+  };
+  await expect.poll(fits).toBe(true);
+  await page.setViewportSize({width:844,height:390});
+  await expect.poll(fits).toBe(true);
+  const settings=(await actions()).find(row=>row.label==='Settings')!;
+  await page.touchscreen.tap(settings.x,settings.edge);
+  const dialog=page.getByRole('dialog',{name:'Audio settings'});
+  await expect(dialog).toBeVisible();
+  await page.keyboard.press('Escape');
+  await expect(dialog).toBeHidden();
+  const changeParty=(await actions()).find(row=>row.label==='Change party')!;
+  await page.touchscreen.tap(changeParty.x,changeParty.edge);
+  await expect.poll(()=>page.evaluate(async()=>{
+   const entry=document.querySelector<HTMLScriptElement>('script[type="module"][src*="/src/main.ts"]')!.src;
+   const {game}=await import(entry);
+   return game.scene.isActive('Interface')&&!game.scene.isActive('Campaign');
+  })).toBe(true);
+ });
+});
 
 test('Escape dismisses the owned shop modal but passes through while Campaign is paused by developer overlay',async({page})=>{
  await prepare(page);await activate(page,'Fortify',false);

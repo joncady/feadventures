@@ -64,3 +64,40 @@ test('enemy downhill facing follows applied motion during a steering reversal', 
   {animation:'soldier-walk-down-right',frame:28,flipped:false},
  ]);
 });
+
+test('Aversa has a complete sprite and a grounded shadow in every atlas frame',async({page})=>{
+ await page.goto('/');
+ await expect(page.locator('#start')).toBeEnabled();
+ const frames=await page.evaluate(async()=>{
+  const entry=document.querySelector<HTMLScriptElement>('script[type="module"][src*="/src/main.ts"]')!.src;
+  const {game}=await import(entry);
+  const texture=game.textures.get('aversa');
+  const image=texture.getSourceImage();
+  const canvas=document.createElement('canvas');
+  canvas.width=image.width;
+  canvas.height=image.height;
+  const context=canvas.getContext('2d')!;
+  context.drawImage(image,0,0);
+  return texture.getFrameNames().map((name:string)=>{
+   const {cutX,cutY,cutWidth,cutHeight}=texture.get(name);
+   const pixels=context.getImageData(cutX,cutY,cutWidth,cutHeight).data;
+   const shadowPixels=Array<number>(cutHeight).fill(0);
+   let spriteAtTop=false;
+   for(let i=0;i<pixels.length;i+=4){
+    const y=Math.floor(i/4/cutWidth);
+    if(y<4&&pixels[i+3]===255)spriteAtTop=true;
+    if(pixels[i]===32&&pixels[i+1]===34&&pixels[i+2]===32&&pixels[i+3]===255){
+     shadowPixels[y]++;
+    }
+   }
+   // The outline uses the same dark color. Detect the wide shadow band.
+   const shadowAtBase=shadowPixels.slice(-9).some(count=>count>=16);
+   const strayShadow=shadowPixels.slice(0,-12).some(count=>count>=16);
+   return {name,width:cutWidth,height:cutHeight,spriteAtTop,shadowAtBase,strayShadow};
+  });
+ });
+ expect(frames).toHaveLength(40);
+ for(const {name,...frame} of frames){
+  expect(frame,`Aversa frame ${name}`).toEqual({width:50,height:50,spriteAtTop:true,shadowAtBase:true,strayShadow:false});
+ }
+});

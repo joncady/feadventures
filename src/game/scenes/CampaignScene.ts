@@ -10,6 +10,8 @@ import { SHOP_PRICES,campaignForgeCost,type LegacyEquipmentNotice } from '../sys
 import { missionBrief, missionDialogue } from '../data/campaign-dialogue';
 const PREPARATIONS_PANEL_BOTTOM = 527;
 const PREPARATIONS_FOOTER_BOTTOM = PREPARATIONS_PANEL_BOTTOM - 12;
+const SHOP_ACTION_MIN_CSS_HEIGHT = 44;
+const ARMORY_PREVIEW_WIDTH = 370;
 type ShopStat = {label:string;value:string};
 type ShopWeaponDetails = {weapon:WeaponDefinition;member:CampaignMemberView};
 export interface CampaignMemberView {hero:Hero;progress:Progress;loadout:Loadout;health:number;}
@@ -56,7 +58,10 @@ export class CampaignScene extends Phaser.Scene {
   this.content?.destroy(true);this.content=this.add.container();this.rows=[];this.choiceActions=[];
   const add=(obj:Phaser.GameObjects.GameObject)=>{this.content!.add(obj);return obj;};
   if(this.phase==='dialogue'&&!this.dataState.complete){this.renderDialogue();return;}
-  add(this.panel(44,32,808,80));const brief=missionBrief(this.dataState.missionIndex,this.dataState.campaignId);add(this.text(65,45,this.dataState.complete?'Campaign complete':brief.title,24));add(this.text(65,79,this.dataState.complete?'The roads are safe. Your companions fought together to the end.':brief.objective,13));
+  const complete=this.dataState.complete,brief=missionBrief(this.dataState.missionIndex,this.dataState.campaignId);
+  add(this.panel(44,complete?32:28,808,complete?80:98));
+  add(this.text(65,45,complete?'Campaign complete':brief.title,24));
+  add(this.text(65,79,complete?'The roads are safe. Your companions fought together to the end.':brief.objective,13).setWordWrapWidth(complete?680:570));
   if(this.dataState.victoryReason)add(this.text(65,115,this.dataState.victoryReason,12).setColor('#eadab7'));
   if(this.dataState.complete){add(this.panel(180,160,536,260));add(this.text(218,190,'The campaign is won.',25));add(this.text(218,239,`Treasury: ${this.dataState.gold} gold\n${this.dataState.members.map(m=>`${HERO_NAMES[m.hero]} · Level ${m.progress.level}`).join('\n')}`,17));this.shopCard(240,365,260,40,'Return to the main menu',()=>this.continue());this.updateFocus();return;}
   this.renderShop();
@@ -92,7 +97,7 @@ export class CampaignScene extends Phaser.Scene {
    if(details){
     const {stats,effect}=this.shopWeaponStats(details.weapon,details.member);
     const end=this.statTiles(this.armoryStats,0,0,stats);
-    if(effect)this.armoryStats.add(this.text(end+4,2,effect,13).setWordWrapWidth(458-end));
+    if(effect)this.armoryStats.add(this.text(end+4,2,effect,13).setWordWrapWidth(ARMORY_PREVIEW_WIDTH-end-4));
    }
   }
   if(this.detailsText?.active){
@@ -137,23 +142,27 @@ export class CampaignScene extends Phaser.Scene {
   this.heroIndex=index;this.focus=0;this.message='';this.ownedSlot=undefined;this.replacement=undefined;this.purchase=undefined;this.feedback('cursor');this.render();
  }
  private renderPartyStrip():void{
-  const width=64,gap=6,start=66;
+  const width=64,height=60,gap=6,start=66;
   this.dataState.party.forEach((hero,index)=>{
    const x=start+index*(width+gap),selected=index===this.heroIndex;
-   const tile=this.add.container(x,PREPARATIONS_FOOTER_BOTTOM-64).setData('shop-party-hero',hero).setData('shop-party-selected',selected);
-   const frame=this.add.rectangle(0,0,width,64,selected?0x203e4d:0xd3bd94).setOrigin(0).setStrokeStyle(selected?2:1,selected?0xc9a251:0x9d875e);
-   const portrait=this.add.image(width/2,25,`portrait-face-${hero}`).setDisplaySize(37,37);
+   const tile=this.add.container(x,PREPARATIONS_FOOTER_BOTTOM-height).setData('shop-party-hero',hero).setData('shop-party-selected',selected);
+   const frame=this.add.rectangle(0,0,width,height,selected?0x203e4d:0xd3bd94).setOrigin(0).setStrokeStyle(selected?2:1,selected?0xc9a251:0x9d875e);
+   const portrait=this.add.image(width/2,23,`portrait-face-${hero}`).setDisplaySize(37,37);
    const label=hero==='robin'?'Robin (M)':hero==='robin-female'?'Robin (F)':HERO_NAMES[hero];
-   const name=this.text(width/2,46,label,11).setOrigin(.5,0).setColor(selected?'#f9ebc7':'#44351e');
-   const hit=this.add.zone(0,0,width,64).setOrigin(0).setInteractive({useHandCursor:true}).setData('shop-party-select',hero);
+   const name=this.text(width/2,43,label,11).setOrigin(.5,0).setColor(selected?'#f9ebc7':'#44351e');
+   const hit=this.add.zone(0,0,width,height).setOrigin(0).setInteractive({useHandCursor:true}).setData('shop-party-select',hero);
    hit.on('pointerdown',()=>this.selectHero(index));
    tile.add([frame,portrait,name,hit]);this.content!.add(tile);
   });
  }
  private shopCard(x:number,y:number,width:number,height:number,label:string,action:()=>void,icon?:string,price?:number,details='',muted=false):void {
   const index=this.rows.length;
-  const row=this.text(x,y,label,price!==undefined?(label.split(' ').some(word=>word.length>10)?11:13):16).setFixedSize(width,height)
-   .setPadding(icon?40:0,icon?6:Math.max(4,(height-19)/2),icon?4:0,0)
+  const size=price!==undefined?(label.split(' ').some(word=>word.length>10)?11:13):icon?16:this.readableSize();
+  const row=this.text(x,y,label,size);
+  if(!icon&&row.width>width-16)row.setFontSize(Math.floor(size*(width-16)/row.width));
+  const textHeight=row.height;
+  row.setFixedSize(width,height)
+   .setPadding(icon?40:0,price!==undefined?6:Math.max(0,(height-textHeight)/2),icon?4:0,0)
    .setAlign(icon?'left':'center').setWordWrapWidth(width-(icon?44:0))
    .setInteractive(new Phaser.Geom.Rectangle(0,0,width,height),Phaser.Geom.Rectangle.Contains)
    .setData('unaffordable',muted).setData('details',details);
@@ -172,13 +181,17 @@ export class CampaignScene extends Phaser.Scene {
   const hero=this.dataState.party[this.heroIndex];
   const member=this.dataState.members.find(m=>m.hero===hero);
   const add=(obj:Phaser.GameObjects.GameObject)=>this.content!.add(obj);
+  const scale=this.game.canvas.getBoundingClientRect().height/544;
+  // Bound expansion so the fixed-world layout still fits short landscape canvases.
+  const actionHeight=Phaser.Math.Clamp(Math.ceil(SHOP_ACTION_MIN_CSS_HEIGHT/Math.max(.1,scale)),44,84);
+  const equipmentActionY=310;
   add(this.panel(44,129,808,PREPARATIONS_PANEL_BOTTOM-129));
-  add(this.text(66,144,'Preparations',22));
+  add(this.text(66,139,'Preparations',22));
   add(this.add.image(742,159,'gold').setDisplaySize(22,22));
   add(this.text(760,146,String(this.dataState.gold),20).setColor('#183e57'));
-  this.shopCard(598,139,118,38,'Settings',()=>this.game.events.emit('ui-action','audio-options'));
-  add(this.text(66,179,`${HERO_NAMES[hero]} · LV ${member?.progress.level??1}`,18));
-  add(this.text(66,207,'Equipment',15));
+  this.shopCard(649,77-actionHeight/2,180,actionHeight,'Settings',()=>this.game.events.emit('ui-action','audio-options'));
+  add(this.text(66,175,'Equipment',15));
+  add(this.text(346,175,`${HERO_NAMES[hero]} · LV ${member?.progress.level??1}`,15).setOrigin(1,0));
   add(this.text(365,177,'Armory',18));
   this.renderPartyStrip();
   if(member){
@@ -186,7 +199,7 @@ export class CampaignScene extends Phaser.Scene {
    const selected=Math.min(this.ownedSlot??equippedSlot,items.length-1);
    items.forEach((item,slot)=>{
     const weapon=itemWeapon(item);
-    this.shopCard(66,228+slot*39,280,36,`${weapon.name}${slot===equippedSlot?'  ✓':''}`,()=>{
+    this.shopCard(66,195+slot*38,280,36,`${weapon.name}${slot===equippedSlot?'  ✓':''}`,()=>{
      this.ownedSlot=slot;
      this.render();
     },weapon.icon);
@@ -198,10 +211,10 @@ export class CampaignScene extends Phaser.Scene {
    const equipped=selected===equippedSlot;
    const forgeDetails=level<3?forgeBenefit(weapon,itemWeapon({...items[selected],forge:level+1}))
     .replace('Power ','Atk ').replace('Heal bonus ','Heal '):'Fully forged (+3)';
-   this.shopCard(66,348,132,40,equipped?'Equipped':'Equip',()=>{
+   this.shopCard(66,equipmentActionY,132,actionHeight,equipped?'Equipped':'Equip',()=>{
     if(!equipped)this.game.events.emit('campaign-shop-equip',{hero,slot:selected});
    },undefined,undefined,'',equipped);
-   this.shopCard(204,348,142,40,level>=3?'Max forge':`Forge · ${cost} G`,()=>{
+   this.shopCard(204,equipmentActionY,142,actionHeight,level>=3?'Max forge':`Forge · ${cost} G`,()=>{
     if(level<3&&this.dataState.gold>=cost)this.game.events.emit('campaign-shop-upgrade',{hero,slot:selected});
     else this.feedback('reject');
    },undefined,undefined,forgeDetails,level>=3||this.dataState.gold<cost);
@@ -211,11 +224,12 @@ export class CampaignScene extends Phaser.Scene {
     :['steel-lance','steel-axe','steel-bow','killing-edge','thunder','wind','heal','nosferatu'];
    const offers=stock.filter(id=>!owned.has(id)&&canEquip(hero,{weaponId:id,uses:null})&&SHOP_PRICES[id])
     .sort((a,b)=>(WEAPONS[b].tier??1)-(WEAPONS[a].tier??1));
+   const columns=offers.length<=4?2:4;
+   const spacing=468/columns;
+   const rowStep=offers.length>16?44:50;
    offers.forEach((id,index)=>{
     const offer=WEAPONS[id],price=SHOP_PRICES[id];
-    const columns=offers.length<=4?2:4;
-    const spacing=468/columns;
-    this.shopCard(365+index%columns*spacing,203+Math.floor(index/columns)*50,spacing-4,47,offer.name,()=>{
+    this.shopCard(365+index%columns*spacing,203+Math.floor(index/columns)*rowStep,spacing-4,rowStep-3,offer.name,()=>{
      if(this.dataState.gold<price){this.feedback('reject');return;}
      if(items.length===3){this.replacement={hero,itemId:id};this.render();}
      else this.game.events.emit('campaign-shop-buy',{hero,itemId:id});
@@ -225,31 +239,31 @@ export class CampaignScene extends Phaser.Scene {
    if(!offers.length)add(this.text(365,210,'All class weapons stocked.',15));
    const {stats,effect}=this.shopWeaponStats(weapon,member);
    const twoRows=stats.length>3;
+   const statY=equipmentActionY+actionHeight+4;
    if(twoRows){
-    this.statTiles(this.content!,66,390,stats.slice(0,2),12);
-    this.statTiles(this.content!,66,411,stats.slice(2),12);
-   }else this.statTiles(this.content!,66,394,stats);
-   const forgeY=twoRows?432:419;
+    this.statTiles(this.content!,66,statY,stats.slice(0,2),11);
+    this.statTiles(this.content!,66,statY+18,stats.slice(2),11);
+   }else this.statTiles(this.content!,66,statY,stats);
+   const forgeY=statY+(twoRows?36:25);
    const end=this.statTiles(this.content!,66,forgeY,[{label:'Forge',value:forgeDetails}],twoRows?11:12);
    if(effect)add(this.text(end+3,forgeY+2,effect,12).setWordWrapWidth(346-end-3));
-   this.armoryStats=this.add.container(365,452).setData('armory-stats',true);
+   this.armoryStats=this.add.container(458,175).setData('armory-stats',true);
    add(this.armoryStats);
-   this.detailsText=this.text(365,452,'',12).setWordWrapWidth(462).setData('weapon-preview',true);
+   this.detailsText=this.text(458,177,'',12).setWordWrapWidth(ARMORY_PREVIEW_WIDTH).setData('weapon-preview',true);
    add(this.detailsText);
    // The selected item remains visible while comparing armory stock.
    this.rows.find(row=>row.getData('owned-slot')===selected)?.setData('owned-selected',true);
   }
-  const footerButtonHeight=31;
-  const footerY=PREPARATIONS_FOOTER_BOTTOM-footerButtonHeight;
-  this.shopCard(365,footerY,180,footerButtonHeight,'Change party',()=>{this.finished=true;this.feedback('confirm');this.game.events.emit('campaign-edit-party');});
-  this.shopCard(649,footerY,180,footerButtonHeight,'Deploy →',()=>this.continue());
+  const footerY=PREPARATIONS_FOOTER_BOTTOM-actionHeight;
+  this.shopCard(365,footerY,180,actionHeight,'Change party',()=>{this.finished=true;this.feedback('confirm');this.game.events.emit('campaign-edit-party');});
+  this.shopCard(649,footerY,180,actionHeight,'Deploy →',()=>this.continue());
   this.rows.at(-1)?.setData('primary',true);
   this.focus=Math.min(this.focus,Math.max(0,this.rows.length-1));
   this.updateFocus();
  }
  private readableSize():number {return Math.max(16,Math.ceil(12/Math.max(.1,this.game.canvas.getBoundingClientRect().width/896)));}
  private modalButton(x:number,y:number,width:number,label:string,action:()=>void,disabled=false):void {
-  const scale=Math.max(.1,this.game.canvas.getBoundingClientRect().width/896),height=Math.ceil(44/scale),size=this.readableSize(),index=this.rows.length;
+  const scale=Math.max(.1,this.game.canvas.getBoundingClientRect().width/896),height=Math.ceil(SHOP_ACTION_MIN_CSS_HEIGHT/scale),size=this.readableSize(),index=this.rows.length;
   const row=this.text(x,y,label,size).setFixedSize(width,height).setPadding(8,Math.max(5,Math.floor((height-size-4)/2)),8,5).setInteractive(new Phaser.Geom.Rectangle(0,0,width,height),Phaser.Geom.Rectangle.Contains).setData('modal-action',label).setData('unaffordable',disabled);
   this.content!.add(row);this.rows.push(row);const activate=()=>{if(disabled)this.feedback('reject');else action();};this.choiceActions.push(activate);row.on('pointerover',()=>{this.focus=index;this.updateFocus();});row.on('pointerdown',activate);
  }

@@ -955,13 +955,13 @@
     ],
     "sourceFrame": [
       32,
-      32
+      34
     ],
     "outputFrame": [
       50,
       50
     ],
-    "processing": "Exact red palette ten rows, magenta-only transparency, no movement flipping; Dark Flier flying block. Source action is a physical weapon swing, so idle frames reused for tome casting."
+    "processing": "Exact red palette ten rows, magenta-only transparency, no movement flipping; Dark Flier flying block with 35 px source row stride and aspect-preserving horizontal padding. Source action is a physical weapon swing, so idle frames reused for tome casting."
   },
   "aversaPortrait.png": {
     "source": "https://www.spriters-resource.com/3ds/fireemblemawakening/asset/63358/",
